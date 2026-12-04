@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Meeting Load Analysis: Measuring Time Lost to Meetings</title>
+  <meta name="author" content="Pavan">
+  <meta name="description" content="Meeting load analysis measures hours in meetings per person and what they cost. The metrics, data sources, a cost calculator, and how to read the result fairly." />
+  <link rel="canonical" href="https://workintelhub.com/blogs/meeting-load-analysis" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="WorkIntel Hub" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:url" content="https://workintelhub.com/blogs/meeting-load-analysis" />
+  <meta property="og:title" content="Meeting Load Analysis: Measuring Time Lost to Meetings" />
+  <meta property="og:description" content="Meeting load analysis measures hours in meetings per person and what they cost. The metrics, data sources, a cost calculator, and how to read the result fairly." />
+  <meta property="og:image" content="https://workintelhub.com/images/blog/meeting-load-analysis.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="article:published_time" content="2026-12-04T00:00:00+00:00" />
+  <meta property="article:modified_time" content="2026-12-04T00:00:00+00:00" />
+  <meta property="article:section" content="Productivity" />
+
+  <!-- Twitter / X -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Meeting Load Analysis: Measuring Time Lost to Meetings" />
+  <meta name="twitter:description" content="Meeting load analysis measures hours in meetings per person and what they cost. The metrics, data sources, a cost calculator, and how to read the result fairly." />
+  <meta name="twitter:image" content="https://workintelhub.com/images/blog/meeting-load-analysis.png" />
+
+  <!-- Icons & PWA -->
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <link rel="icon" type="image/png" sizes="96x96" href="/images/icon-96.png" />
+  <link rel="apple-touch-icon" href="/images/apple-touch-icon.png" />
+  <link rel="manifest" href="/site.webmanifest" />
+  <meta name="theme-color" content="#0b46e0" />
+
+  <link rel="alternate" type="application/rss+xml" title="WorkIntel Hub" href="https://workintelhub.com/feed.xml" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-C01G9V5B37"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-C01G9V5B37');
+  </script>
+
+  <!-- Structured data -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://workintelhub.com/#organization",
+      "sameAs": [
+        "https://www.linkedin.com/company/workintelhub/"
+      ],
+      "name": "WorkIntel Hub",
+      "url": "https://workintelhub.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://workintelhub.com/images/logo.png",
+        "width": 512,
+        "height": 512
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://workintelhub.com/authors/pavan#person",
+      "name": "Pavan",
+      "sameAs": [
+        "https://www.linkedin.com/in/telugu-durga-sai/"
+      ],
+      "url": "https://workintelhub.com/authors/pavan",
+      "jobTitle": "Editor, WorkIntel Hub",
+      "worksFor": {
+        "@id": "https://workintelhub.com/#organization"
+      }
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://workintelhub.com/blogs/meeting-load-analysis#article",
+      "headline": "Meeting Load Analysis: Measuring Time Lost to Meetings",
+      "description": "Meeting load analysis measures hours in meetings per person and what they cost. The metrics, data sources, a cost calculator, and how to read the result fairly.",
+      "image": "https://workintelhub.com/images/blog/meeting-load-analysis.png",
+      "datePublished": "2026-12-04T00:00:00+00:00",
+      "dateModified": "2026-12-04T00:00:00+00:00",
+      "author": {
+        "@id": "https://workintelhub.com/authors/pavan#person"
+      },
+      "publisher": {
+        "@id": "https://workintelhub.com/#organization"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://workintelhub.com/blogs/meeting-load-analysis"
+      },
+      "articleSection": "Productivity",
+      "inLanguage": "en-US"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://workintelhub.com/blogs/meeting-load-analysis#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://workintelhub.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Productivity",
+          "item": "https://workintelhub.com/topics/productivity"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Meeting Load Analysis: Measuring Time Lost to Meetings"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://workintelhub.com/blogs/meeting-load-analysis#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is meeting load analysis?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It is the measurement of how much time a person or team spends in meetings, how that time is distributed across the week, and what it costs in attendee time. It is built from calendar and call data and is usually reported per role and per recurring meeting series."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do you calculate the cost of meetings?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Multiply meetings per week by length in hours and by the number of attendees to get person-hours, then multiply by a loaded hourly cost per attendee. Every published dollar figure on meetings uses this arithmetic, so label the result an estimate."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How many hours of meetings is too many?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Slack's Workforce Index of 10,333 desk workers found that more than two hours of meetings a day is the point at which most feel overburdened, with about four hours of focus time the stated ideal. Typical knowledge workers spend five to ten hours a week in meetings."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can employee monitoring software track meeting time?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Only some of it. Agents that measure keyboard and mouse input treat a meeting with no typing as idle. Tools with calendar integration, such as ActivTrak's offline meeting time, and agentless analytics that read Microsoft 365 or Google Workspace data, can count meetings."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is it fair to compare employees by meeting hours?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not across roles. Managers and coordinators carry more meetings by design. Compare roles with roles, start with recurring meeting series rather than people, and use the analysis to change how meetings are designed."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Where can I find statistics on time spent in meetings?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Our meeting statistics page collects the telemetry and survey figures with their sources and fielding dates, including Microsoft's Work Trend Index, Atlassian's surveys, Slack's Workforce Index and the NBER study of 3.1 million users."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+  <!-- Google AdSense -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2670082311993794"
+     crossorigin="anonymous"></script>
+</head>
+<body>
+
+<!-- BUILD:header -->
+  <header class="site-header">
+    <nav class="nav">
+      <a class="logo" href="/"><img src="/images/logo.png" alt="WorkIntel Hub" width="320" height="81" /></a>
+      <ul class="nav-links">
+        <li><a href="/topics/productivity">Productivity</a></li>
+        <li><a href="/topics/time-tracking">Time Tracking</a></li>
+        <li><a href="/topics/time-management">Time Management</a></li>
+        <li><a href="/topics/employee-monitoring">Monitoring</a></li>
+        <li><a href="/topics/hr">HR</a></li>
+        <li><a href="/lists/">Lists</a></li>
+        <li><a href="/statistics/">Statistics</a></li>
+        <li><a href="/guides/">Guides</a></li>
+        <li><a href="/glossary/">Glossary</a></li>
+      </ul>
+      <div class="nav-actions">
+        <a class="btn btn-sm" href="/#subscribe">Subscribe</a>
+      </div>
+    </nav>
+  </header>
+<!-- /BUILD:header -->
+
+  <main>
+    <article class="article">
+      <a class="back-link" href="/blogs/">&larr; Back to all articles</a>
+      <span class="tag">Productivity</span>
+      <h1>Meeting Load Analysis: Measuring Time Lost to Meetings</h1>
+
+      <div class="byline">
+        <span class="avatar">P</span>
+        <span>
+          <a class="who" href="/authors/pavan" rel="author">Pavan</a><br />
+          <span class="when">December 4, 2026 &middot; 8 min read</span>
+        </span>
+      </div>
+
+      <figure class="hero-figure">
+        <img src="/images/blog/meeting-load-analysis.png" alt="A weekly calendar grid with stacked meeting blocks shaded darker on Tuesday and a small cost total beside it" width="1200" height="630" />
+      </figure>
+
+<p>
+        Meeting load analysis measures how many hours each person and team spends in meetings, how that time
+        is spread across the week, and what it costs: meetings times length times attendees, multiplied by a
+        loaded hourly rate. The source is calendar and call data, because most desktop monitoring agents
+        record a meeting with no typing as idle time.
+      </p>
+      <p>
+        This page is about the workflow: which metrics to compute, where the data comes from, how to read
+        the result without turning it into a ranking, and what to check when a tool claims to do it for
+        you. For the research on how much time people spend in meetings and how that has changed since
+        2020, see our <a href="/blogs/meeting-statistics">meeting statistics</a> page; the figures used here
+        come from it.
+      </p>
+
+      <nav class="toc" aria-label="Table of contents">
+        <h2>In this article</h2>
+        <ol>
+          <li><a href="#short-answer">The short answer</a></li>
+          <li><a href="#metrics">The metrics that matter</a></li>
+          <li><a href="#data-sources">Where the data comes from</a></li>
+          <li><a href="#calculator">Meeting load and cost calculator</a></li>
+          <li><a href="#benchmarks">What counts as a heavy load</a></li>
+          <li><a href="#reading">How to read the result fairly</a></li>
+          <li><a href="#privacy">Privacy: what calendar data reveals</a></li>
+          <li><a href="#evaluate">How to evaluate meeting analytics before you buy</a></li>
+          <li><a href="#mistakes">Common mistakes</a></li>
+          <li><a href="#key-takeaways">Key takeaways</a></li>
+          <li><a href="#faq">Frequently asked questions</a></li>
+        </ol>
+      </nav>
+
+      <h2 id="short-answer">The short answer</h2>
+<div class="verdict">
+        <p><strong>Measure person-hours, not meetings.</strong> A one-hour meeting with eight people costs eight hours. Count attendees, not invitations.</p>
+        <p><strong>Use calendar data, not activity data.</strong> Agents that read keyboard and mouse input treat a meeting as idle unless they integrate with the calendar.</p>
+        <p><strong>Read it at team level.</strong> Meeting load is a design problem in how a team works. A per-person league table of meeting hours tells you about roles, not effort.</p>
+      </div>
+      <h2 id="metrics">The metrics that matter</h2>
+<div class="table-scroll">
+        <table>
+          <thead><tr><th>Metric</th><th>How it is built</th><th>What it tells you</th></tr></thead>
+          <tbody>
+            <tr><td>Meeting hours per person per week</td><td>Sum of accepted meeting durations, per person</td><td>The headline load; compare by role</td></tr>
+            <tr><td>Share of the working week</td><td>Meeting hours divided by contracted hours</td><td>How much time is left for focused work</td></tr>
+            <tr><td>Person-hours per meeting series</td><td>Length times attendees times occurrences</td><td>Which recurring meetings cost the most</td></tr>
+            <tr><td>Average attendees and length</td><td>Mean across meetings</td><td>Whether meetings are growing wider or shorter</td></tr>
+            <tr><td>Back-to-back and fragmented days</td><td>Meetings with no gap; free blocks under an hour</td><td>Days with no room to work between calls</td></tr>
+            <tr><td>Out-of-hours meetings</td><td>Meetings outside each person's local working hours</td><td>Time zone strain on distributed teams</td></tr>
+            <tr><td>Focus time remaining</td><td>Free blocks of an hour or more</td><td>The capacity meetings leave behind</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>
+        Two of these deserve emphasis. Person-hours per series is the one that changes decisions, because it
+        surfaces the weekly status meeting with fifteen attendees that nobody would schedule from scratch.
+        And focus time remaining is the counterweight: Slack's
+        <a href="https://slack.com/blog/news/the-surprising-connection-between-after-hours-work-and-decreased-productivity" target="_blank" rel="noopener">Workforce Index</a>
+        of 10,333 desk workers found two hours of meetings a day is the point at which most feel overburdened,
+        with about four hours of focus time the stated ideal.
+      </p>
+      <h2 id="data-sources">Where the data comes from</h2>
+<p>
+        Three kinds of tool can produce meeting data, and they see different things.
+      </p>
+      <ul>
+        <li><strong>Calendar and collaboration analytics.</strong> These read calendar events and call
+        records from Microsoft 365 or Google Workspace without a desktop agent. Microsoft Viva Insights and
+        Prodoscore sit in this agentless group in our
+        <a href="/tools/best-productivity-monitoring-software">productivity monitoring software comparison</a>.
+        Scheduled time is easy to measure; meetings held ad hoc are harder.</li>
+        <li><strong>Monitoring agents with calendar integration.</strong> ActivTrak's offline meeting time
+        and calendar integrations count meetings that would otherwise appear as idle, and Hubstaff's
+        Insights add-on reports meeting time alongside utilization and focus.</li>
+        <li><strong>Monitoring agents without it.</strong> Most tools build their numbers from keyboard and
+        mouse input, so a call where someone listens and does not type falls out as idle before anything
+        else is calculated. Our page on
+        <a href="/blogs/productive-vs-unproductive-apps">how apps are classified as productive</a> explains
+        why meetings disappear from those scores.</li>
+      </ul>
+      <p>
+        Ad hoc meetings are a real gap. Microsoft's
+        <a href="https://www.microsoft.com/en-us/worklab/work-trend-index/breaking-down-infinite-workday" target="_blank" rel="noopener">June 2025 Work Trend Index</a>
+        telemetry found 57% of meetings were ad hoc with no calendar invitation. Calendar-only analysis
+        undercounts; call records narrow the gap.
+      </p>
+      <h2 id="calculator">Meeting load and cost calculator</h2>
+<p>
+        Enter one recurring set of meetings, for example a team's standing meetings in a typical week. Use a
+        loaded hourly cost (salary plus benefits and employer taxes, divided by hours worked); our
+        <a href="/blogs/employee-cost-calculator">employee cost calculator</a> works it out.
+      </p>
+      <div class="calc" id="ml">
+        <div class="calc__grid">
+          <div><label for="ml-count">Meetings per week</label><input id="ml-count" type="number" min="0" value="6" /></div>
+          <div><label for="ml-len">Average length (minutes)</label><input id="ml-len" type="number" min="0" value="45" /></div>
+          <div><label for="ml-att">Average attendees</label><input id="ml-att" type="number" min="1" value="7" /></div>
+          <div><label for="ml-rate">Loaded hourly cost per attendee ($)</label><input id="ml-rate" type="number" min="0" step="0.01" value="55" /></div>
+        </div>
+        <div class="calc__out" id="ml-out"></div>
+        <p class="calc__note">An estimate, not a measurement: it assumes every attendee is in every meeting and a 48-week working year. Cost of time is not the same as waste; only the share of meetings you would cancel or shrink is a saving.</p>
+      </div>
+      <script>
+      (function () {
+        function el(id) { return document.getElementById(id); }
+        function row(a, b) { return '<div class="calc__row"><span>' + a + '</span><span>' + b + '</span></div>'; }
+        function money(n) { return '$' + n.toLocaleString('en-US', {minimumFractionDigits: 0, maximumFractionDigits: 0}); }
+        function hrs(n) { return n.toLocaleString('en-US', {maximumFractionDigits: 1}) + ' h'; }
+        function calc() {
+          var c = Math.max(0, parseFloat(el('ml-count').value) || 0);
+          var len = Math.max(0, parseFloat(el('ml-len').value) || 0);
+          var att = Math.max(1, parseFloat(el('ml-att').value) || 1);
+          var rate = Math.max(0, parseFloat(el('ml-rate').value) || 0);
+          var each = c * len / 60;
+          var ph = each * att;
+          var week = ph * rate;
+          var html = row('Hours per attendee per week', hrs(each) + (each > 10 ? ' (above two hours a day)' : ''));
+          html += row('Person-hours per week', hrs(ph));
+          html += row('Cost of one meeting', money(len / 60 * att * rate));
+          html += row('Weekly cost of attendee time', money(week));
+          html += '<div class="calc__row calc__total"><span>Annual cost (48 weeks)</span><span>' + money(week * 48) + '</span></div>';
+          html += row('Cutting each meeting by 15 minutes saves', money(Math.min(len, 15) / 60 * c * att * rate * 48) + ' a year');
+          el('ml-out').innerHTML = html;
+        }
+        ['ml-count', 'ml-len', 'ml-att', 'ml-rate'].forEach(function (id) { el(id).addEventListener('input', calc); el(id).addEventListener('change', calc); });
+        calc();
+      })();
+      </script>
+      <p>
+        This is the same arithmetic behind every published dollar figure on meetings. As our statistics page
+        notes, each one is hours multiplied by compensation and headcount, and none is measured. Label your
+        result an estimate too.
+      </p>
+      <h2 id="benchmarks">What counts as a heavy load</h2>
+<p>
+        Benchmarks help you decide whether a number is high, as long as you know what each one measured.
+        These come from the sources cited on our <a href="/blogs/meeting-statistics">meeting statistics page</a>.
+      </p>
+      <ul>
+        <li><strong>Typical knowledge worker:</strong> five to ten hours a week is the honest range from the
+        telemetry and surveys combined.</li>
+        <li><strong>Heavy users:</strong> the heaviest quarter of Microsoft 365 users spend 7.5 hours a week
+        in meetings, according to Microsoft's
+        <a href="https://www.microsoft.com/en-us/worklab/work-trend-index/will-ai-fix-work" target="_blank" rel="noopener">2023 Work Trend Index</a>.</li>
+        <li><strong>Overload threshold:</strong> more than two hours a day, from Slack's survey above.</li>
+        <li><strong>Effectiveness:</strong> Atlassian's
+        <a href="https://www.atlassian.com/blog/workplace-woes-meetings" target="_blank" rel="noopener">2024 survey</a>
+        of 5,000 knowledge workers found 72% of meetings rated ineffective and 54% of respondents leaving
+        without clear next steps.</li>
+      </ul>
+      <p>
+        Shape matters as well as volume. DeFilippis and colleagues'
+        <a href="https://www.nber.org/papers/w27612" target="_blank" rel="noopener">NBER study</a> of 3.1
+        million users found meetings per person up 12.9% after lockdowns but 20.1% shorter, with the workday
+        48.5 minutes longer. A team can cut total meeting hours and still fragment its day.
+      </p>
+      <h2 id="reading">How to read the result fairly</h2>
+<ol class="steps">
+        <li><strong>Compare roles with roles.</strong> A manager with eight reports will always carry more meetings than an engineer. The question is whether each role's load is reasonable for the role.</li>
+        <li><strong>Start with series, not people.</strong> The fix is usually a recurring meeting that is too long, too wide or too frequent, which you change once for everyone in it.</li>
+        <li><strong>Look at the week's shape.</strong> Microsoft's 2025 telemetry found half of meetings fall between 9 and 11am and 1 and 3pm. Clustering meetings into those windows leaves the rest of the day whole.</li>
+        <li><strong>Count time zones.</strong> For distributed teams, out-of-hours meetings are the load that hurts most; the <a href="/tools/best-employee-monitoring-tools-for-remote-teams">monitoring tools for remote teams</a> we compared differ in how well they understand each person's local day.</li>
+        <li><strong>Test a change.</strong> In the <a href="https://sloanreview.mit.edu/article/the-surprising-impact-of-meeting-free-days/" target="_blank" rel="noopener">MIT Sloan Management Review study</a> of 76 companies, one meeting-free day a week improved autonomy, engagement and satisfaction and reduced stress. Pilot one with a team and measure before and after.</li>
+      </ol>
+      <h2 id="privacy">Privacy: what calendar data reveals</h2>
+<p>
+        Calendar data looks harmless and is not. Titles and attendee lists reveal medical appointments,
+        HR investigations, union meetings and job interviews. A meeting load analysis needs durations,
+        attendee counts and times, not titles or private events. Configure the tool to drop titles and
+        respect private flags, report at team level with a minimum group size, and say in your
+        <a href="/blogs/employee-monitoring-policy-template">monitoring policy</a> that calendar metadata is
+        analyzed and for what purpose. Hybrid teams add a fairness problem: the agent sees everything a remote
+        worker does at home and nothing in the office meeting room, so the remote worker can look less active
+        than a colleague who spent the afternoon in a meeting room the tool could not see. Our
+        <a href="/tools/best-employee-monitoring-tools-for-remote-teams">remote team monitoring software guide</a>
+        covers which tools partly correct for this.
+      </p>
+      <h2 id="evaluate">How to evaluate meeting analytics before you buy</h2>
+<ul>
+        <li>Does it read calendar and call data, or does it infer meetings from idle time?</li>
+        <li>Does it count ad hoc calls that never had an invitation?</li>
+        <li>Can it report person-hours per recurring series, not just hours per person?</li>
+        <li>Does it use each person's local working hours for out-of-hours and fragmentation metrics?</li>
+        <li>Can titles and private events be excluded, and is reporting team-level by default?</li>
+        <li>Is it included in the plan or an add-on? Meeting reports are an add-on on some tools, so check the tier you would actually buy.</li>
+      </ul>
+      <p>
+        Weigh the answers against the tools in our
+        <a href="/tools/best-productivity-monitoring-software">ranked list of productivity monitoring tools</a>,
+        where counting meetings and offline work is one test of a defensible score, and against the
+        <a href="/tools/desktime-alternatives">DeskTime alternatives guide</a>, which explains why teams whose
+        work happens in meetings score badly on a classification-only percentage. The
+        <a href="/tools/desktime-alternatives#why">reasons people leave DeskTime</a> include exactly that.
+      </p>
+      <h2 id="mistakes">Common mistakes</h2>
+<ol class="steps">
+        <li><strong>Calling all meeting time waste.</strong> Cost is not waste. Only the meetings you would cancel, shorten or shrink are savings.</li>
+        <li><strong>Counting invitations instead of attendance.</strong> Declined and ignored invitations inflate the load.</li>
+        <li><strong>Ranking people by meeting hours.</strong> It rewards those who decline everything and punishes those whose job is coordination.</li>
+        <li><strong>Relying on activity scores.</strong> An agent with no calendar data records meetings as idle and makes heavy-meeting roles look unproductive.</li>
+        <li><strong>Stopping at time.</strong> Meetings are one of three common sources of avoidable cost that usage data can surface. The others are idle software seats, covered in <a href="/blogs/software-license-usage-tracking">software license usage tracking</a>, and policy-driven friction such as overbroad <a href="/blogs/website-blocking-at-work">website blocking at work</a>.</li>
+      </ol>
+
+      <h2 id="key-takeaways">Key takeaways</h2>
+      <ul>
+        <li>Meeting load analysis measures meeting hours per person and team and prices them as meetings x length x attendees x loaded hourly cost.</li>
+        <li>Use calendar and call data; most monitoring agents record a meeting with no typing as idle unless they integrate with the calendar.</li>
+        <li>Person-hours per recurring series is the metric that changes decisions; focus time remaining is the counterweight.</li>
+        <li>Most desk workers feel overburdened above two hours of meetings a day, per Slack's survey of 10,333 workers.</li>
+        <li>57% of meetings were ad hoc with no invitation in Microsoft's 2025 telemetry, so calendar-only analysis undercounts.</li>
+        <li>Read results at team level, drop meeting titles and private events, and treat any dollar figure as an estimate.</li>
+      </ul>
+
+      <section class="faq" aria-labelledby="faq">
+        <h2 id="faq">Frequently asked questions</h2>
+        <details>
+          <summary>What is meeting load analysis?</summary>
+          <p>It is the measurement of how much time a person or team spends in meetings, how that time is distributed across the week, and what it costs in attendee time. It is built from calendar and call data and is usually reported per role and per recurring meeting series.</p>
+        </details>
+        <details>
+          <summary>How do you calculate the cost of meetings?</summary>
+          <p>Multiply meetings per week by length in hours and by the number of attendees to get person-hours, then multiply by a loaded hourly cost per attendee. Every published dollar figure on meetings uses this arithmetic, so label the result an estimate.</p>
+        </details>
+        <details>
+          <summary>How many hours of meetings is too many?</summary>
+          <p>Slack's Workforce Index of 10,333 desk workers found that more than two hours of meetings a day is the point at which most feel overburdened, with about four hours of focus time the stated ideal. Typical knowledge workers spend five to ten hours a week in meetings.</p>
+        </details>
+        <details>
+          <summary>Can employee monitoring software track meeting time?</summary>
+          <p>Only some of it. Agents that measure keyboard and mouse input treat a meeting with no typing as idle. Tools with calendar integration, such as ActivTrak's offline meeting time, and agentless analytics that read Microsoft 365 or Google Workspace data, can count meetings.</p>
+        </details>
+        <details>
+          <summary>Is it fair to compare employees by meeting hours?</summary>
+          <p>Not across roles. Managers and coordinators carry more meetings by design. Compare roles with roles, start with recurring meeting series rather than people, and use the analysis to change how meetings are designed.</p>
+        </details>
+        <details>
+          <summary>Where can I find statistics on time spent in meetings?</summary>
+          <p>Our meeting statistics page collects the telemetry and survey figures with their sources and fielding dates, including Microsoft's Work Trend Index, Atlassian's surveys, Slack's Workforce Index and the NBER study of 3.1 million users.</p>
+        </details>
+      </section>
+
+      <div class="related">
+        <h2>Related reading</h2>
+        <ul>
+          <li><a href="/blogs/meeting-statistics">Meeting Statistics (2026)</a></li>
+          <li><a href="/tools/best-productivity-monitoring-software">Best Productivity Monitoring Software</a></li>
+          <li><a href="/tools/best-employee-monitoring-tools-for-remote-teams">Best Employee Monitoring Tools for Remote Teams</a></li>
+          <li><a href="/tools/desktime-alternatives">DeskTime Alternatives</a></li>
+          <li><a href="/blogs/focus-blocks-busy-calendar">How to Carve Focus Blocks Out of a Busy Calendar</a></li>
+          <li><a href="/blogs/software-license-usage-tracking">Software License Usage Tracking: Finding Unused Seats</a></li>
+        </ul>
+      </div>
+
+      <a class="back-link" href="/blogs/">&larr; Back to all articles</a>
+    </article>
+  </main>
+
+<!-- BUILD:footer -->
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <a class="logo" href="/"><img src="/images/logo-light.png" alt="WorkIntel Hub" width="320" height="81" /></a>
+          <p class="footer-blurb">
+            Productivity, time tracking, time management, and employee monitoring,
+            covered end to end for the people who manage the work.
+          </p>
+          <p class="footer-social"><a href="https://www.linkedin.com/company/workintelhub/" target="_blank" rel="noopener me">Follow on LinkedIn</a></p>
+        </div>
+        <div>
+          <h2>Topics</h2>
+          <ul>
+            <li><a href="/topics/productivity">Productivity</a></li>
+            <li><a href="/topics/time-tracking">Time Tracking</a></li>
+            <li><a href="/topics/time-management">Time Management</a></li>
+            <li><a href="/topics/employee-monitoring">Employee Monitoring</a></li>
+            <li><a href="/topics/hr">HR</a></li>
+            <li><a href="/topics/for-employees">For employees</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Site</h2>
+          <ul>
+            <li><a href="/blogs/">All articles</a></li>
+            <li><a href="/lists/">Tool reviews</a></li>
+            <li><a href="/glossary/">Glossary</a></li>
+            <li><a href="/topics/">All topics</a></li>
+            <li><a href="/about">About</a></li>
+            <li><a href="/editorial-policy">Editorial policy</a></li>
+            <li><a href="/contact">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Legal</h2>
+          <ul>
+            <li><a href="/privacy-policy">Privacy</a></li>
+            <li><a href="/terms">Terms</a></li>
+            <li><a href="/feed.xml">RSS</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 WorkIntel Hub. All rights reserved.</p>
+        <p><a href="/privacy-policy">Privacy</a> &middot; <a href="/terms">Terms</a> &middot; <a href="/editorial-policy">Editorial standards</a></p>
+      </div>
+    </div>
+  </footer>
+<!-- /BUILD:footer -->
+
+</body>
+</html>

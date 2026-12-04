@@ -5,7 +5,7 @@
     <link>https://workintelhub.com/</link>
     <description>Practical guides on employee productivity, time tracking, time management, and employee monitoring.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 26 Nov 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://workintelhub.com/feed.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://workintelhub.com/images/logo.png</url>
@@ -13,6 +13,237 @@
       <link>https://workintelhub.com/</link>
     </image>
 
+    <item>
+      <title>Website Blocking at Work: Categories, Schedules and Exceptions</title>
+      <link>https://workintelhub.com/blogs/website-blocking-at-work</link>
+      <guid isPermaLink="true">https://workintelhub.com/blogs/website-blocking-at-work</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Website blocking at work stops a managed device or network reaching listed sites. How category lists, schedules and exceptions work, notice rules and mistakes.</description>
+    </item>
+    <item>
+      <title>USB Device Blocking: How to Control Removable Media at Work</title>
+      <link>https://workintelhub.com/blogs/usb-device-blocking</link>
+      <guid isPermaLink="true">https://workintelhub.com/blogs/usb-device-blocking</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <description>How USB device blocking works, the policy settings that matter (read-only, allow lists, encrypted drives), the privacy angle, and how to evaluate it.</description>
+    </item>
+    <item>
+      <title>Time Tracking Integrations: Payroll, Project and Calendar Links</title>
+      <link>https://workintelhub.com/blogs/time-tracking-integrations</link>
+      <guid isPermaLink="true">https://workintelhub.com/blogs/time-tracking-integrations</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Time tracking integrations send hours to payroll and invoices, pull tasks from project tools and fill timesheets from calendars. What each should sync.</description>
+    </item>
+    <item>
+      <title>Timesheet Approval Process: Steps, Deadlines and Audit Trail</title>
+      <link>https://workintelhub.com/blogs/timesheet-approval-process</link>
+      <guid isPermaLink="true">https://workintelhub.com/blogs/timesheet-approval-process</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <description>How timesheet approval works: submit, review, approve or return, lock and export. Deadlines that fit payroll, and what the audit trail must record.</description>
+    </item>
+    <item>
+      <title>Time Clock Kiosks: Shared-Tablet Clock-In for Hourly Teams</title>
+      <link>https://workintelhub.com/blogs/time-clock-kiosk</link>
+      <guid isPermaLink="true">https://workintelhub.com/blogs/time-clock-kiosk</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <description>A time clock kiosk turns one shared tablet into a punch station. How it identifies people, the settings that matter, biometric rules, and what to check.</description>
+    </item>
+    <item>
+      <title>Shadow IT Detection: Finding Unapproved Apps Without Spying</title>
+      <link>https://workintelhub.com/blogs/shadow-it-detection</link>
+      <guid isPermaLink="true">https://workintelhub.com/blogs/shadow-it-detection</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <description>How to detect shadow IT: the data sources that reveal unapproved apps, the settings that avoid capturing content, and what to do once you find them.</description>
+    </item>
+    <item>
+      <title>Pulse Surveys: Frequency, Questions and Reading the Results</title>
+      <link>https://workintelhub.com/blogs/pulse-surveys</link>
+      <guid isPermaLink="true">https://workintelhub.com/blogs/pulse-surveys</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <description>A pulse survey is a short, repeated survey of three to five items. How often to run one, which items to keep fixed, and how to tell a real change from noise.</description>
+    </item>
+    <item>
+      <title>PTO vs Sick Leave: Separate Banks or One Pool?</title>
+      <link>https://workintelhub.com/blogs/pto-vs-sick-leave</link>
+      <guid isPermaLink="true">https://workintelhub.com/blogs/pto-vs-sick-leave</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <description>One PTO pool or separate vacation and sick banks? How each meets state sick leave laws, what it does to payout at separation, and how to set it up.</description>
+    </item>
+    <item>
+      <title>Accrued PTO Liability: How to Calculate and Record It</title>
+      <link>https://workintelhub.com/blogs/accrued-pto-liability</link>
+      <guid isPermaLink="true">https://workintelhub.com/blogs/accrued-pto-liability</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Accrued PTO liability is unused hours times current pay rates plus employer payroll tax. The formula, a calculator, the usual entries and how to cap it.</description>
+    </item>
+    <item>
+      <title>PTO Blackout Dates: When They Are Lawful and How to Set Them</title>
+      <link>https://workintelhub.com/blogs/pto-blackout-dates</link>
+      <guid isPermaLink="true">https://workintelhub.com/blogs/pto-blackout-dates</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <description>PTO blackout dates are lawful for vacation if published early and applied evenly, never for protected leave. The legal limits and how to set them.</description>
+    </item>
+    <item>
+      <title>Project Time Tracking: Tracking Hours by Project and Client</title>
+      <link>https://workintelhub.com/blogs/project-time-tracking</link>
+      <guid isPermaLink="true">https://workintelhub.com/blogs/project-time-tracking</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Project time tracking records every hour against a client, project and task. How the structure, rates and approvals work, what to report, and what to check.</description>
+    </item>
+    <item>
+      <title>Project Budget Tracking: Hours and Cost Against Budget</title>
+      <link>https://workintelhub.com/blogs/project-budget-tracking</link>
+      <guid isPermaLink="true">https://workintelhub.com/blogs/project-budget-tracking</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Project budget tracking compares hours and cost logged with the budget and the work done. Budget types, burn rate, forecasting an overrun, and a calculator.</description>
+    </item>
+    <item>
+      <title>Overtime Tracking: Alerts, Approvals and Pre-Approval Rules</title>
+      <link>https://workintelhub.com/blogs/overtime-tracking</link>
+      <guid isPermaLink="true">https://workintelhub.com/blogs/overtime-tracking</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Overtime tracking counts hours per fixed workweek, alerts before the threshold and routes overtime for approval. What the rules allow and what tools must do.</description>
+    </item>
+    <item>
+      <title>Open Shift Management: Filling Shifts Fast Without Burning Out Staff</title>
+      <link>https://workintelhub.com/blogs/open-shift-management</link>
+      <guid isPermaLink="true">https://workintelhub.com/blogs/open-shift-management</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Open shift management posts an uncovered shift to qualified staff to claim. How it works, the rules that stop burnout and overtime, and the fair workweek angle.</description>
+    </item>
+    <item>
+      <title>Offline Time Tracking: How Trackers Record Without Internet</title>
+      <link>https://workintelhub.com/blogs/offline-time-tracking</link>
+      <guid isPermaLink="true">https://workintelhub.com/blogs/offline-time-tracking</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Offline time tracking records hours on the device and uploads them when the connection returns. How sync works, settings that matter and what to test.</description>
+    </item>
+    <item>
+      <title>Meeting Load Analysis: Measuring Time Lost to Meetings</title>
+      <link>https://workintelhub.com/blogs/meeting-load-analysis</link>
+      <guid isPermaLink="true">https://workintelhub.com/blogs/meeting-load-analysis</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Meeting load analysis measures hours in meetings per person and what they cost. The metrics, data sources, a cost calculator, and how to read the result fairly.</description>
+    </item>
+    <item>
+      <title>Software License Usage Tracking: Finding Unused Seats</title>
+      <link>https://workintelhub.com/blogs/software-license-usage-tracking</link>
+      <guid isPermaLink="true">https://workintelhub.com/blogs/software-license-usage-tracking</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <description>License usage tracking compares paid seats with real app use to find unused licenses. How the data works, the rules that matter, and a savings calculator.</description>
+    </item>
+    <item>
+      <title>Leave Approval Process: Rules, Conflicts and Coverage</title>
+      <link>https://workintelhub.com/blogs/leave-approval-process</link>
+      <guid isPermaLink="true">https://workintelhub.com/blogs/leave-approval-process</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <description>How a leave approval process should work: the checks before a decision, approval levels, clashing requests, minimum coverage and leave you cannot refuse.</description>
+    </item>
+    <item>
+      <title>Tardiness Tracking: Recording Late Arrivals Fairly</title>
+      <link>https://workintelhub.com/blogs/late-arrival-tracking</link>
+      <guid isPermaLink="true">https://workintelhub.com/blogs/late-arrival-tracking</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Tardiness tracking compares each clock-in with the schedule and flags late arrivals. How to set grace periods, avoid rounding traps, exclude protected leave.</description>
+    </item>
+    <item>
+      <title>Labor Cost Percentage: Formula, Targets and Scheduling to It</title>
+      <link>https://workintelhub.com/blogs/labor-cost-percentage</link>
+      <guid isPermaLink="true">https://workintelhub.com/blogs/labor-cost-percentage</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Labor cost percentage is labor cost divided by sales, times 100. The formula, what to include, setting your own target, and a calculator for hours that fit it.</description>
+    </item>
+    <item>
+      <title>How to Invoice Clients From Tracked Hours</title>
+      <link>https://workintelhub.com/blogs/how-to-invoice-tracked-hours</link>
+      <guid isPermaLink="true">https://workintelhub.com/blogs/how-to-invoice-tracked-hours</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Turn tracked hours into an invoice: agree rates and increments, approve and lock the period, build lines from time, avoid rounding disputes. With an estimator.</description>
+    </item>
+    <item>
+      <title>How to Detect Insider Threats: Signals Monitoring Can Catch</title>
+      <link>https://workintelhub.com/blogs/insider-threat-detection</link>
+      <guid isPermaLink="true">https://workintelhub.com/blogs/insider-threat-detection</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <description>How to detect insider threats: the behavioral signals monitoring can catch, how to baseline and score them, how to investigate fairly, and what to avoid.</description>
+    </item>
+    <item>
+      <title>Employee Self-Service Portals: What HR Can Hand Over</title>
+      <link>https://workintelhub.com/blogs/employee-self-service-portal</link>
+      <guid isPermaLink="true">https://workintelhub.com/blogs/employee-self-service-portal</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Employee self-service lets staff update details, request time off, sign forms and get pay stubs. What HR can hand over, what to keep, and how to test a portal.</description>
+    </item>
+    <item>
+      <title>HR Document Management: Storage, E-Signature and Retention</title>
+      <link>https://workintelhub.com/blogs/hr-document-management</link>
+      <guid isPermaLink="true">https://workintelhub.com/blogs/hr-document-management</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <description>HR document management stores employee files, collects e-signatures and applies retention rules. Federal retention periods with sources, and what to test.</description>
+    </item>
+    <item>
+      <title>Frontline Team Communication: Reaching Deskless Staff</title>
+      <link>https://workintelhub.com/blogs/frontline-team-communication</link>
+      <guid isPermaLink="true">https://workintelhub.com/blogs/frontline-team-communication</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Frontline team communication reaches staff with no desk or work email: shift-timed announcements, chat, acknowledgments. The features, pay rules and mistakes.</description>
+    </item>
+    <item>
+      <title>File Activity Monitoring: Tracking Copies, Uploads and Prints</title>
+      <link>https://workintelhub.com/blogs/file-activity-monitoring</link>
+      <guid isPermaLink="true">https://workintelhub.com/blogs/file-activity-monitoring</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <description>What file activity monitoring records (copies, uploads, prints, USB writes), how it differs from DLP, the settings that matter and how to evaluate it fairly.</description>
+    </item>
+    <item>
+      <title>Employee Self-View Dashboards: Letting Staff See Their Own Data</title>
+      <link>https://workintelhub.com/blogs/employee-self-view-dashboard</link>
+      <guid isPermaLink="true">https://workintelhub.com/blogs/employee-self-view-dashboard</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <description>A self-view dashboard shows staff the monitoring data their employer sees about them. What it should include, the settings, the law, and how to evaluate it.</description>
+    </item>
+    <item>
+      <title>Moonlighting and Overemployment: What Activity Data Can and Cannot Show</title>
+      <link>https://workintelhub.com/blogs/moonlighting-detection</link>
+      <guid isPermaLink="true">https://workintelhub.com/blogs/moonlighting-detection</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Can monitoring software detect moonlighting or overemployment? What activity data shows and misses, off-duty conduct laws, contract clauses and a fair process.</description>
+    </item>
+    <item>
+      <title>Employee Monitoring Alerts: Which Rules to Set and Which to Skip</title>
+      <link>https://workintelhub.com/blogs/employee-monitoring-alerts</link>
+      <guid isPermaLink="true">https://workintelhub.com/blogs/employee-monitoring-alerts</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Which employee monitoring alert rules are worth setting (data loss, after-hours work, tampering) and which to skip (idle time, keywords), plus settings and law.</description>
+    </item>
+    <item>
+      <title>Who Should See Monitoring Data? Role-Based Access Explained</title>
+      <link>https://workintelhub.com/blogs/monitoring-data-access-controls</link>
+      <guid isPermaLink="true">https://workintelhub.com/blogs/monitoring-data-access-controls</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Role-based access decides who can see employee monitoring data. A model access matrix by role, the settings that matter, audit logs, the law, and buying checks.</description>
+    </item>
+    <item>
+      <title>Digital Checklists and Forms for Frontline Teams</title>
+      <link>https://workintelhub.com/blogs/digital-checklists-frontline</link>
+      <guid isPermaLink="true">https://workintelhub.com/blogs/digital-checklists-frontline</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Digital checklists and forms replace paper for opening, closing, safety and incident work: how they work, key settings, record rules and buying checks.</description>
+    </item>
+    <item>
+      <title>Break Compliance Tracking: Prompts, Attestations and Premium Pay</title>
+      <link>https://workintelhub.com/blogs/break-compliance-tracking</link>
+      <guid isPermaLink="true">https://workintelhub.com/blogs/break-compliance-tracking</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Break compliance tracking records meal and rest breaks, prompts before deadlines, collects attestations and calculates premium pay, with California as the test.</description>
+    </item>
+    <item>
+      <title>Attrition Prediction: How Flight-Risk Models Work and Where They Fail</title>
+      <link>https://workintelhub.com/blogs/employee-attrition-prediction</link>
+      <guid isPermaLink="true">https://workintelhub.com/blogs/employee-attrition-prediction</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Attrition prediction scores how likely employees are to leave. How flight-risk models work, why most flagged people stay, and the bias and AI-law risks.</description>
+    </item>
     <item>
       <title>Workforce Scheduling vs Shift Scheduling: Which Tool You Need</title>
       <link>https://workintelhub.com/blogs/workforce-vs-shift-scheduling</link>

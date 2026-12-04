@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>How to Invoice Clients From Tracked Hours</title>
+  <meta name="author" content="Pavan">
+  <meta name="description" content="Turn tracked hours into an invoice: agree rates and increments, approve and lock the period, build lines from time, avoid rounding disputes. With an estimator." />
+  <link rel="canonical" href="https://workintelhub.com/blogs/how-to-invoice-tracked-hours" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="WorkIntel Hub" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:url" content="https://workintelhub.com/blogs/how-to-invoice-tracked-hours" />
+  <meta property="og:title" content="How to Invoice Clients From Tracked Hours" />
+  <meta property="og:description" content="Turn tracked hours into an invoice: agree rates and increments, approve and lock the period, build lines from time, avoid rounding disputes. With an estimator." />
+  <meta property="og:image" content="https://workintelhub.com/images/blog/how-to-invoice-tracked-hours.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="article:published_time" content="2026-12-04T00:00:00+00:00" />
+  <meta property="article:modified_time" content="2026-12-04T00:00:00+00:00" />
+  <meta property="article:section" content="Time Tracking" />
+
+  <!-- Twitter / X -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="How to Invoice Clients From Tracked Hours" />
+  <meta name="twitter:description" content="Turn tracked hours into an invoice: agree rates and increments, approve and lock the period, build lines from time, avoid rounding disputes. With an estimator." />
+  <meta name="twitter:image" content="https://workintelhub.com/images/blog/how-to-invoice-tracked-hours.png" />
+
+  <!-- Icons & PWA -->
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <link rel="icon" type="image/png" sizes="96x96" href="/images/icon-96.png" />
+  <link rel="apple-touch-icon" href="/images/apple-touch-icon.png" />
+  <link rel="manifest" href="/site.webmanifest" />
+  <meta name="theme-color" content="#0b46e0" />
+
+  <link rel="alternate" type="application/rss+xml" title="WorkIntel Hub" href="https://workintelhub.com/feed.xml" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-C01G9V5B37"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-C01G9V5B37');
+  </script>
+
+  <!-- Structured data -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://workintelhub.com/#organization",
+      "sameAs": [
+        "https://www.linkedin.com/company/workintelhub/"
+      ],
+      "name": "WorkIntel Hub",
+      "url": "https://workintelhub.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://workintelhub.com/images/logo.png",
+        "width": 512,
+        "height": 512
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://workintelhub.com/authors/pavan#person",
+      "name": "Pavan",
+      "sameAs": [
+        "https://www.linkedin.com/in/telugu-durga-sai/"
+      ],
+      "url": "https://workintelhub.com/authors/pavan",
+      "jobTitle": "Editor, WorkIntel Hub",
+      "worksFor": {
+        "@id": "https://workintelhub.com/#organization"
+      }
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://workintelhub.com/blogs/how-to-invoice-tracked-hours#article",
+      "headline": "How to Invoice Clients From Tracked Hours",
+      "description": "Turn tracked hours into an invoice: agree rates and increments, approve and lock the period, build lines from time, avoid rounding disputes. With an estimator.",
+      "image": "https://workintelhub.com/images/blog/how-to-invoice-tracked-hours.png",
+      "datePublished": "2026-12-04T00:00:00+00:00",
+      "dateModified": "2026-12-04T00:00:00+00:00",
+      "author": {
+        "@id": "https://workintelhub.com/authors/pavan#person"
+      },
+      "publisher": {
+        "@id": "https://workintelhub.com/#organization"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://workintelhub.com/blogs/how-to-invoice-tracked-hours"
+      },
+      "articleSection": "Time Tracking",
+      "inLanguage": "en-US"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://workintelhub.com/blogs/how-to-invoice-tracked-hours#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://workintelhub.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Time Tracking",
+          "item": "https://workintelhub.com/topics/time-tracking"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "How to Invoice Clients From Tracked Hours"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://workintelhub.com/blogs/how-to-invoice-tracked-hours#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How do I create an invoice from tracked hours?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Close and review the billing period, mark write-downs as non-billable, approve and lock the entries, then generate the invoice from the client's billable entries at the agreed rate and increment. Add expenses and tax, send it, and let the accounting sync post it."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I calculate an hourly invoice?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Multiply each person's billable hours, in decimals and in the agreed increment, by their rate, then add the lines, billable expenses and tax. Two hours and twenty minutes is 2.33 hours, or 2.3 in tenths."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Should I round time on client invoices?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Only as the engagement allows. Recording exact minutes and rounding to the nearest increment once is defensible; rounding every short entry up inflates the bill and is the most common cause of disputed invoices."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much detail should an hourly invoice show?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "At least date, person or role, a description, hours, rate and amount per line. Law and accounting firms usually show every entry; agencies often group by task. More detail means fewer queries."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can Toggl Track create invoices?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Toggl Track reports billable amounts but does not issue invoices or take payments, so the invoice is created in accounting software or another tool. Harvest, Clockify Standard, TimeCamp Starter and My Hours invoice from tracked time."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What if the client disputes hours on an invoice?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Show the underlying entries with their descriptions and dates. If an entry was wrong, correct it in the time tracker and reissue, so the timesheet and invoice still match; if it was right but the client will not pay, record the write-down."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+  <!-- Google AdSense -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2670082311993794"
+     crossorigin="anonymous"></script>
+</head>
+<body>
+
+<!-- BUILD:header -->
+  <header class="site-header">
+    <nav class="nav">
+      <a class="logo" href="/"><img src="/images/logo.png" alt="WorkIntel Hub" width="320" height="81" /></a>
+      <ul class="nav-links">
+        <li><a href="/topics/productivity">Productivity</a></li>
+        <li><a href="/topics/time-tracking">Time Tracking</a></li>
+        <li><a href="/topics/time-management">Time Management</a></li>
+        <li><a href="/topics/employee-monitoring">Monitoring</a></li>
+        <li><a href="/topics/hr">HR</a></li>
+        <li><a href="/lists/">Lists</a></li>
+        <li><a href="/statistics/">Statistics</a></li>
+        <li><a href="/guides/">Guides</a></li>
+        <li><a href="/glossary/">Glossary</a></li>
+      </ul>
+      <div class="nav-actions">
+        <a class="btn btn-sm" href="/#subscribe">Subscribe</a>
+      </div>
+    </nav>
+  </header>
+<!-- /BUILD:header -->
+
+  <main>
+    <article class="article">
+      <a class="back-link" href="/blogs/">&larr; Back to all articles</a>
+      <span class="tag">Time Tracking</span>
+      <h1>How to Invoice Clients From Tracked Hours</h1>
+
+      <div class="byline">
+        <span class="avatar">P</span>
+        <span>
+          <a class="who" href="/authors/pavan" rel="author">Pavan</a><br />
+          <span class="when">December 4, 2026 &middot; 9 min read</span>
+        </span>
+      </div>
+
+      <figure class="hero-figure">
+        <img src="/images/blog/how-to-invoice-tracked-hours.png" alt="An invoice with line items of hours multiplied by a rate and a total at the bottom" width="1200" height="630" />
+      </figure>
+
+<p>
+        To invoice clients from tracked hours, approve and lock the period's time entries, filter them to
+        the client's billable entries, multiply each by the agreed rate in the agreed increment, add
+        expenses, and send the invoice with enough detail that the client can check it. Time trackers
+        with invoicing build the line items from the locked entries for you; trackers without it export
+        a billable report that you key into your accounting software.
+      </p>
+      <p>
+        The arithmetic is simple. What makes invoices get paid in full is everything around it: terms the
+        client agreed before the work, descriptions that explain each entry, a review that catches
+        mistakes before the client does, and rounding that does not quietly add up. This page walks
+        through the workflow, the settings that change the total, and the mistakes behind most disputed
+        bills. The estimator shows what a month of tracked time turns into.
+      </p>
+
+      <nav class="toc" aria-label="Table of contents">
+        <h2>In this article</h2>
+        <ol>
+          <li><a href="#short-answer">The short answer</a></li>
+          <li><a href="#before">Before the first hour: agree the terms</a></li>
+          <li><a href="#workflow">From tracked time to invoice, step by step</a></li>
+          <li><a href="#line-items">What each line on the invoice should show</a></li>
+          <li><a href="#rounding">How rounding changes the bill</a></li>
+          <li><a href="#estimator">Invoice estimator</a></li>
+          <li><a href="#tools">Tools that invoice from tracked time, and tools that do not</a></li>
+          <li><a href="#mistakes">Mistakes behind most disputed invoices</a></li>
+          <li><a href="#key-takeaways">Key takeaways</a></li>
+          <li><a href="#faq">Frequently asked questions</a></li>
+        </ol>
+      </nav>
+
+      <h2 id="short-answer">The short answer</h2>
+<div class="verdict">
+        <p><strong>Invoice from approved, locked entries only,</strong> so the bill and the timesheet can never disagree.</p>
+        <p><strong>Agree the rate, the increment and what is billable in writing</strong> before the work starts. The engagement letter, not the timesheet, decides.</p>
+        <p><strong>Round once, consistently, and say how.</strong> Rounding every entry up is the most common cause of disputed bills.</p>
+      </div>
+      <h2 id="before">Before the first hour: agree the terms</h2>
+<p>
+        An invoice is only as defensible as the agreement behind it. Put these in the engagement letter or
+        statement of work:
+      </p>
+      <ul>
+        <li><strong>The rate,</strong> per person, role or project, and when it can change.</li>
+        <li><strong>The increment.</strong> Law and accounting mostly bill in six-minute tenths of an hour; agencies and consultancies often use fifteen minutes. Our <a href="/blogs/timesheet-conversion-chart">timesheet conversion chart</a> gives the decimal for every tenth and quarter.</li>
+        <li><strong>What is billable.</strong> Travel, research and administrative time are the usual arguments. Name them, because two firms can treat the same hour of travel differently and both be right, as long as the client was told.</li>
+        <li><strong>The basis:</strong> time and materials, time and materials with a cap, or a fixed fee. Under a fixed fee you still track hours, but for profitability rather than for the invoice.</li>
+        <li><strong>Invoice frequency and payment terms,</strong> such as monthly with 30 days to pay.</li>
+      </ul>
+      <p>
+        Then set the same values in the time tracker: billable rates on the project, the billable flag as
+        the default for client work, and descriptions as a required field. Our guide to
+        <a href="/blogs/project-time-tracking">project time tracking</a> covers that setup in detail.
+      </p>
+      <h2 id="workflow">From tracked time to invoice, step by step</h2>
+<ol class="steps">
+        <li><strong>Close the period.</strong> Remind everyone to finish their entries, then run a report of the client's time for the billing period, billable and non-billable together.</li>
+        <li><strong>Review the entries.</strong> Look for missing descriptions, entries on the wrong project, duplicate or overlapping entries, and timers left running overnight. Fix them at the source, in the time entry, not on the invoice.</li>
+        <li><strong>Decide write-downs.</strong> Hours that should not be billed, such as fixing your own mistake or getting a new person up to speed, are marked non-billable or written down now. Record them; they are the realization figure you will want later.</li>
+        <li><strong>Approve and lock.</strong> On tools with approvals, the project lead approves the week and the period is locked so it cannot change after invoicing.</li>
+        <li><strong>Generate the invoice.</strong> Choose how lines group: by project, by task, by person or one line per entry. More detail means fewer queries, and law firms usually show every entry.</li>
+        <li><strong>Add expenses and tax.</strong> Attach receipts for billable expenses. Tax treatment and the fields an invoice must carry depend on where you and the client are, so check them with your accountant once and save them as a template.</li>
+        <li><strong>Send, collect and sync.</strong> Send with a payment link if your tool supports one, and let the accounting sync post the invoice so nobody keys it twice.</li>
+      </ol>
+      <p>
+        Tools without invoicing follow the same steps up to the fifth, then export a billable report and
+        create the invoice in accounting software. That re-keying is the most common reason people leave
+        report-only trackers, as our <a href="/tools/toggl-alternatives">comparison of Toggl Track
+        alternatives by invoicing</a> sets out.
+      </p>
+      <h2 id="line-items">What each line on the invoice should show</h2>
+<div class="table-scroll">
+        <table>
+          <thead><tr><th>Field</th><th>Example</th><th>Why the client needs it</th></tr></thead>
+          <tbody>
+            <tr><td>Date</td><td>Nov 12</td><td>Matches the work to their own calendar</td></tr>
+            <tr><td>Person or role</td><td>Senior consultant</td><td>Explains why the rate differs between lines</td></tr>
+            <tr><td>Description</td><td>Draft data migration plan; call with finance team</td><td>The client decides whether to query a line from this</td></tr>
+            <tr><td>Hours</td><td>2.3</td><td>In the agreed increment, as decimals</td></tr>
+            <tr><td>Rate</td><td>$150.00</td><td>The agreed rate for that person or project</td></tr>
+            <tr><td>Amount</td><td>$345.00</td><td>Hours times rate, rounded to the cent</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>
+        Above the lines, the invoice needs a unique number, the issue date, the billing period, the
+        client and the project or purchase order reference; below, subtotals, expenses, tax, the total,
+        the due date and how to pay. Hours in decimals avoid the "2:20 or 2.20" confusion.
+      </p>
+      <h2 id="rounding">How rounding changes the bill</h2>
+<p>
+        Rounding is where honest invoices drift. Take ten four-minute calls in a month, forty minutes of
+        real work. Rounded up per entry to tenths, each becomes 0.1 hours and the client pays for a full
+        hour, half as much again as the work. Rounded per entry to quarter hours, it becomes 2.5 hours.
+        Rounded once on the monthly total to the nearest tenth, it is 0.7.
+      </p>
+      <p>
+        Three rules keep rounding defensible. Record exact minutes and round only on the invoice. Round
+        to the nearest increment rather than always up, unless the engagement says otherwise. And apply
+        the same rule to every client. Rounding client invoices is a contract matter; rounding the hours
+        an hourly employee is paid for is a separate question under wage law, covered in our guide to
+        <a href="/blogs/time-clock-rounding-rules">time clock rounding rules</a>.
+      </p>
+      <h2 id="estimator">Invoice estimator</h2>
+<div class="calc" id="ie">
+        <div class="calc__grid">
+          <div><label for="ie-hours">Hours tracked for the client this period</label><input id="ie-hours" type="number" min="0" step="0.1" value="62" /></div>
+          <div><label for="ie-entries">Number of time entries</label><input id="ie-entries" type="number" min="1" value="48" /></div>
+          <div><label for="ie-rate">Billing rate ($ per hour)</label><input id="ie-rate" type="number" min="0" value="120" /></div>
+          <div><label for="ie-nb">Non-billable share (%)</label><input id="ie-nb" type="number" min="0" max="100" value="15" /></div>
+          <div><label for="ie-inc">Rounding increment</label><select id="ie-inc"><option value="0">None (exact minutes)</option><option value="6" selected>6 minutes (0.1 h)</option><option value="15">15 minutes (0.25 h)</option></select></div>
+          <div><label for="ie-mode">Rounding rule, per entry</label><select id="ie-mode"><option value="near" selected>Nearest increment</option><option value="up">Always up</option></select></div>
+        </div>
+        <div class="calc__out" id="ie-out"></div>
+        <p class="calc__note">Rounding is estimated as an average: always-up rounding adds about half an increment per billable entry, and nearest rounding averages out to roughly nothing over many entries. Actual results depend on your entry lengths. Nothing typed here leaves your browser.</p>
+      </div>
+      <script>
+      (function () {
+        function el(id) { return document.getElementById(id); }
+        function num(id, d) { var v = parseFloat(el(id).value); return isNaN(v) ? d : v; }
+        function row(a, b) { return '<div class="calc__row"><span>' + a + '</span><span>' + b + '</span></div>'; }
+        function money(n) { return '$' + n.toLocaleString('en-US', {minimumFractionDigits: 2, maximumFractionDigits: 2}); }
+        function hrs(n) { return n.toLocaleString('en-US', {minimumFractionDigits: 2, maximumFractionDigits: 2}) + ' h'; }
+        function calc() {
+          var h = Math.max(0, num('ie-hours', 0)), n = Math.max(1, Math.round(num('ie-entries', 1)));
+          var rate = Math.max(0, num('ie-rate', 0)), nb = Math.min(100, Math.max(0, num('ie-nb', 0))) / 100;
+          var inc = parseInt(el('ie-inc').value, 10), mode = el('ie-mode').value;
+          var bill = h * (1 - nb), billEntries = Math.max(1, Math.round(n * (1 - nb)));
+          var adj = (inc > 0 && mode === 'up') ? billEntries * (inc / 60) / 2 : 0;
+          var inv = bill + adj, amount = inv * rate;
+          var html = row('Billable hours before rounding', hrs(bill));
+          html += row('Non-billable hours (not invoiced)', hrs(h - bill));
+          html += row('Rounding adjustment (estimated)', (adj > 0 ? '+' : '') + hrs(adj) + (adj > 0 ? ' (' + (adj / Math.max(bill, 0.0001) * 100).toFixed(1) + '% of billable)' : ''));
+          html += row('Hours on the invoice', hrs(inv));
+          html += '<div class="calc__row calc__total"><span>Invoice amount, before expenses and tax</span><span>' + money(amount) + '</span></div>';
+          html += row('Revenue per hour tracked', h > 0 ? money(amount / h) : 'n/a');
+          if (adj > 0) html += row('Rounding adds', money(adj * rate) + ' this period, which a client who checks will notice');
+          el('ie-out').innerHTML = html;
+        }
+        ['ie-hours', 'ie-entries', 'ie-rate', 'ie-nb', 'ie-inc', 'ie-mode'].forEach(function (id) { el(id).addEventListener('input', calc); el(id).addEventListener('change', calc); });
+        calc();
+      })();
+      </script>
+      <p>
+        The revenue-per-hour-tracked line is the one to watch. It falls as the non-billable share grows,
+        and it is the first of the three ratios (utilization, realization and collection) that our
+        <a href="/blogs/billable-hours-calculator">billable hours calculator</a> runs through to the cash
+        actually collected.
+      </p>
+      <h2 id="tools">Tools that invoice from tracked time, and tools that do not</h2>
+<p>
+        When choosing software for this workflow, the first question is whether the invoice is built
+        inside the tracker. From our October and November 2026 research, as examples:
+      </p>
+      <ul>
+        <li><strong>Invoicing included:</strong> Harvest on every plan, including its free plan of one seat and two projects, with Stripe payments and QuickBooks Online and Xero sync; Clockify from Standard; TimeCamp from Starter; My Hours from Basic; Everhour on Team; Hubstaff from Grow; and Kimai, the self-hosted open-source option.</li>
+        <li><strong>Reports only:</strong> Toggl Track, Timely and Timing report billable amounts or export them, and the invoice is made elsewhere.</li>
+        <li><strong>Free plans:</strong> Clockify, Toggl Track and TimeCamp keep billable rates or invoicing off their free tiers, while Harvest and Kimai include invoicing; our <a href="/tools/best-free-time-tracking-software">comparison of free time tracking plans</a> lists what each one holds back.</li>
+      </ul>
+      <p>
+        Beyond that, check how lines can be grouped, whether the invoice can be edited without changing
+        the underlying time, which payment processors connect and what they charge, and whether the
+        accounting sync is one-way or two-way. Our <a href="/tools/harvest-alternatives">Harvest
+        alternatives roundup</a> sorts eleven tools by exactly these questions, and the
+        <a href="/tools/best-free-time-tracking-software">free time tracker comparison</a> shows which
+        free plans include invoicing at all; most hold it back for paid tiers. If you switch tools,
+        disconnect the old accounting sync before connecting the new one, or duplicate entries will post,
+        a step the <a href="/tools/harvest-alternatives">guide to leaving Harvest</a> lists alongside
+        exporting every past invoice as PDF. Teams on a report-only timer can compare
+        <a href="/tools/toggl-alternatives">Toggl Track replacements that add invoicing</a>.
+      </p>
+      <h2 id="mistakes">Mistakes behind most disputed invoices</h2>
+<ul>
+        <li><strong>Invoicing unapproved time.</strong> Errors reach the client before anyone inside has looked.</li>
+        <li><strong>Vague descriptions.</strong> "Meeting" and "research" are the lines clients query and firms write off.</li>
+        <li><strong>Rounding every entry up.</strong> Small per entry, large per month, and obvious to anyone who adds it up.</li>
+        <li><strong>Billing what was never agreed.</strong> Travel or admin time billed without a clause in the engagement letter.</li>
+        <li><strong>Invoicing late.</strong> Collection falls as invoices age; the habit to build is invoicing within days of the period closing.</li>
+        <li><strong>Fixing the invoice, not the entry.</strong> Edits made only on the invoice leave the timesheet, the profitability report and the next invoice wrong.</li>
+      </ul>
+      <p>
+        On capped or fixed-fee work, the problem usually starts earlier than the invoice: the hours ran
+        past the budget weeks before anyone looked. Our guide to
+        <a href="/blogs/project-budget-tracking">tracking project hours and cost against budget</a> covers
+        how to catch that while there is still time to talk to the client.
+      </p>
+
+      <h2 id="key-takeaways">Key takeaways</h2>
+      <ul>
+        <li>Invoice from approved, locked time entries, so the timesheet and the invoice always match.</li>
+        <li>Agree the rate, increment, billable categories, basis and payment terms in writing before work starts.</li>
+        <li>Each line should show date, person or role, description, decimal hours, rate and amount.</li>
+        <li>Record exact minutes and round once, to the nearest increment; per-entry rounding up can add half an increment per entry.</li>
+        <li>Fix mistakes in the time entry, not on the invoice, and record write-downs to track realization.</li>
+        <li>Harvest, Clockify Standard, TimeCamp Starter, My Hours, Everhour, Hubstaff Grow and Kimai invoice from tracked time; Toggl Track, Timely and Timing only report.</li>
+      </ul>
+
+      <section class="faq" aria-labelledby="faq">
+        <h2 id="faq">Frequently asked questions</h2>
+        <details>
+          <summary>How do I create an invoice from tracked hours?</summary>
+          <p>Close and review the billing period, mark write-downs as non-billable, approve and lock the entries, then generate the invoice from the client's billable entries at the agreed rate and increment. Add expenses and tax, send it, and let the accounting sync post it.</p>
+        </details>
+        <details>
+          <summary>How do I calculate an hourly invoice?</summary>
+          <p>Multiply each person's billable hours, in decimals and in the agreed increment, by their rate, then add the lines, billable expenses and tax. Two hours and twenty minutes is 2.33 hours, or 2.3 in tenths.</p>
+        </details>
+        <details>
+          <summary>Should I round time on client invoices?</summary>
+          <p>Only as the engagement allows. Recording exact minutes and rounding to the nearest increment once is defensible; rounding every short entry up inflates the bill and is the most common cause of disputed invoices.</p>
+        </details>
+        <details>
+          <summary>How much detail should an hourly invoice show?</summary>
+          <p>At least date, person or role, a description, hours, rate and amount per line. Law and accounting firms usually show every entry; agencies often group by task. More detail means fewer queries.</p>
+        </details>
+        <details>
+          <summary>Can Toggl Track create invoices?</summary>
+          <p>No. Toggl Track reports billable amounts but does not issue invoices or take payments, so the invoice is created in accounting software or another tool. Harvest, Clockify Standard, TimeCamp Starter and My Hours invoice from tracked time.</p>
+        </details>
+        <details>
+          <summary>What if the client disputes hours on an invoice?</summary>
+          <p>Show the underlying entries with their descriptions and dates. If an entry was wrong, correct it in the time tracker and reissue, so the timesheet and invoice still match; if it was right but the client will not pay, record the write-down.</p>
+        </details>
+      </section>
+
+      <div class="related">
+        <h2>Related reading</h2>
+        <ul>
+          <li><a href="/tools/harvest-alternatives">Harvest Alternatives: Time and Invoicing Tools Compared</a></li>
+          <li><a href="/tools/toggl-alternatives">Toggl Track Alternatives by Price and Invoicing</a></li>
+          <li><a href="/tools/best-free-time-tracking-software">Best Free Time Tracking Software</a></li>
+          <li><a href="/blogs/project-time-tracking">Project Time Tracking: Hours by Project and Client</a></li>
+          <li><a href="/blogs/project-budget-tracking">Project Budget Tracking</a></li>
+          <li><a href="/blogs/billable-hours-calculator">Billable Hours Calculator</a></li>
+        </ul>
+      </div>
+
+      <a class="back-link" href="/blogs/">&larr; Back to all articles</a>
+    </article>
+  </main>
+
+<!-- BUILD:footer -->
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <a class="logo" href="/"><img src="/images/logo-light.png" alt="WorkIntel Hub" width="320" height="81" /></a>
+          <p class="footer-blurb">
+            Productivity, time tracking, time management, and employee monitoring,
+            covered end to end for the people who manage the work.
+          </p>
+          <p class="footer-social"><a href="https://www.linkedin.com/company/workintelhub/" target="_blank" rel="noopener me">Follow on LinkedIn</a></p>
+        </div>
+        <div>
+          <h2>Topics</h2>
+          <ul>
+            <li><a href="/topics/productivity">Productivity</a></li>
+            <li><a href="/topics/time-tracking">Time Tracking</a></li>
+            <li><a href="/topics/time-management">Time Management</a></li>
+            <li><a href="/topics/employee-monitoring">Employee Monitoring</a></li>
+            <li><a href="/topics/hr">HR</a></li>
+            <li><a href="/topics/for-employees">For employees</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Site</h2>
+          <ul>
+            <li><a href="/blogs/">All articles</a></li>
+            <li><a href="/lists/">Tool reviews</a></li>
+            <li><a href="/glossary/">Glossary</a></li>
+            <li><a href="/topics/">All topics</a></li>
+            <li><a href="/about">About</a></li>
+            <li><a href="/editorial-policy">Editorial policy</a></li>
+            <li><a href="/contact">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Legal</h2>
+          <ul>
+            <li><a href="/privacy-policy">Privacy</a></li>
+            <li><a href="/terms">Terms</a></li>
+            <li><a href="/feed.xml">RSS</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 WorkIntel Hub. All rights reserved.</p>
+        <p><a href="/privacy-policy">Privacy</a> &middot; <a href="/terms">Terms</a> &middot; <a href="/editorial-policy">Editorial standards</a></p>
+      </div>
+    </div>
+  </footer>
+<!-- /BUILD:footer -->
+
+</body>
+</html>

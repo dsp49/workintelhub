@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HR Document Management: Storage, E-Signature and Retention</title>
+  <meta name="author" content="Pavan">
+  <meta name="description" content="HR document management stores employee files, collects e-signatures and applies retention rules. Federal retention periods with sources, and what to test." />
+  <link rel="canonical" href="https://workintelhub.com/blogs/hr-document-management" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="WorkIntel Hub" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:url" content="https://workintelhub.com/blogs/hr-document-management" />
+  <meta property="og:title" content="HR Document Management: Storage, E-Signature and Retention" />
+  <meta property="og:description" content="HR document management stores employee files, collects e-signatures and applies retention rules. Federal retention periods with sources, and what to test." />
+  <meta property="og:image" content="https://workintelhub.com/images/blog/hr-document-management.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="article:published_time" content="2026-12-04T00:00:00+00:00" />
+  <meta property="article:modified_time" content="2026-12-04T00:00:00+00:00" />
+  <meta property="article:section" content="HR" />
+
+  <!-- Twitter / X -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="HR Document Management: Storage, E-Signature and Retention" />
+  <meta name="twitter:description" content="HR document management stores employee files, collects e-signatures and applies retention rules. Federal retention periods with sources, and what to test." />
+  <meta name="twitter:image" content="https://workintelhub.com/images/blog/hr-document-management.png" />
+
+  <!-- Icons & PWA -->
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <link rel="icon" type="image/png" sizes="96x96" href="/images/icon-96.png" />
+  <link rel="apple-touch-icon" href="/images/apple-touch-icon.png" />
+  <link rel="manifest" href="/site.webmanifest" />
+  <meta name="theme-color" content="#0b46e0" />
+
+  <link rel="alternate" type="application/rss+xml" title="WorkIntel Hub" href="https://workintelhub.com/feed.xml" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-C01G9V5B37"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-C01G9V5B37');
+  </script>
+
+  <!-- Structured data -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://workintelhub.com/#organization",
+      "sameAs": [
+        "https://www.linkedin.com/company/workintelhub/"
+      ],
+      "name": "WorkIntel Hub",
+      "url": "https://workintelhub.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://workintelhub.com/images/logo.png",
+        "width": 512,
+        "height": 512
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://workintelhub.com/authors/pavan#person",
+      "name": "Pavan",
+      "sameAs": [
+        "https://www.linkedin.com/in/telugu-durga-sai/"
+      ],
+      "url": "https://workintelhub.com/authors/pavan",
+      "jobTitle": "Editor, WorkIntel Hub",
+      "worksFor": {
+        "@id": "https://workintelhub.com/#organization"
+      }
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://workintelhub.com/blogs/hr-document-management#article",
+      "headline": "HR Document Management: Storage, E-Signature and Retention",
+      "description": "HR document management stores employee files, collects e-signatures and applies retention rules. Federal retention periods with sources, and what to test.",
+      "image": "https://workintelhub.com/images/blog/hr-document-management.png",
+      "datePublished": "2026-12-04T00:00:00+00:00",
+      "dateModified": "2026-12-04T00:00:00+00:00",
+      "author": {
+        "@id": "https://workintelhub.com/authors/pavan#person"
+      },
+      "publisher": {
+        "@id": "https://workintelhub.com/#organization"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://workintelhub.com/blogs/hr-document-management"
+      },
+      "articleSection": "HR",
+      "inLanguage": "en-US"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://workintelhub.com/blogs/hr-document-management#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://workintelhub.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "HR",
+          "item": "https://workintelhub.com/topics/hr"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "HR Document Management: Storage, E-Signature and Retention"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://workintelhub.com/blogs/hr-document-management#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How long do employers have to keep personnel files?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Under the EEOC's rule at 29 CFR 1602.14, personnel and employment records must be kept one year from the date of the record or the personnel action, whichever is later, and one year from the date of an involuntary termination. If a discrimination charge is filed, relevant records must be kept until it is finally resolved. Payroll records have a separate three-year federal rule, and some states require longer."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long do you keep a Form I-9?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "For as long as the person works for you, and then until the later of three years after the hire date or one year after employment ends, under 8 CFR 274a.2(b)(2)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do medical records have to be kept separately from the personnel file?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. The ADA regulations require medical information about applicants and employees to be kept on separate forms, in separate medical files, and treated as confidential, with narrow exceptions."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Are e-signatures valid for HR documents?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Generally yes. The ESIGN Act says a signature or record cannot be denied legal effect solely because it is electronic. Form I-9 has additional electronic signature standards, and some documents may have their own rules, so check unusual cases with counsel."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can HR records be stored only electronically?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, for federal purposes, provided the records are accurate, retrievable and can be produced in readable form. Electronic I-9 systems must meet specific integrity, indexing and security standards."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What should HR document management software include?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Templates that merge data from the employee record, e-signature with an audit trail, separate folders with their own permissions, retention rules with litigation holds, and a full export of documents as files."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+  <!-- Google AdSense -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2670082311993794"
+     crossorigin="anonymous"></script>
+</head>
+<body>
+
+<!-- BUILD:header -->
+  <header class="site-header">
+    <nav class="nav">
+      <a class="logo" href="/"><img src="/images/logo.png" alt="WorkIntel Hub" width="320" height="81" /></a>
+      <ul class="nav-links">
+        <li><a href="/topics/productivity">Productivity</a></li>
+        <li><a href="/topics/time-tracking">Time Tracking</a></li>
+        <li><a href="/topics/time-management">Time Management</a></li>
+        <li><a href="/topics/employee-monitoring">Monitoring</a></li>
+        <li><a href="/topics/hr">HR</a></li>
+        <li><a href="/lists/">Lists</a></li>
+        <li><a href="/statistics/">Statistics</a></li>
+        <li><a href="/guides/">Guides</a></li>
+        <li><a href="/glossary/">Glossary</a></li>
+      </ul>
+      <div class="nav-actions">
+        <a class="btn btn-sm" href="/#subscribe">Subscribe</a>
+      </div>
+    </nav>
+  </header>
+<!-- /BUILD:header -->
+
+  <main>
+    <article class="article">
+      <a class="back-link" href="/blogs/">&larr; Back to all articles</a>
+      <span class="tag">HR</span>
+      <h1>HR Document Management: Storage, E-Signature and Retention</h1>
+
+      <div class="byline">
+        <span class="avatar">P</span>
+        <span>
+          <a class="who" href="/authors/pavan" rel="author">Pavan</a><br />
+          <span class="when">December 4, 2026 &middot; 8 min read</span>
+        </span>
+      </div>
+
+      <figure class="hero-figure">
+        <img src="/images/blog/hr-document-management.png" alt="A stack of documents with a signature line, representing HR document storage and e-signature" width="1200" height="630" />
+      </figure>
+
+<p>
+        HR document management is the part of an HR system that generates, signs, stores and
+        eventually deletes employee documents: offer letters, onboarding forms, handbook
+        acknowledgments, reviews, leave paperwork and termination records. Done well, it keeps each
+        document in the right file with the right access, captures signatures with an audit trail,
+        and holds each record for as long as the law requires: one year for most personnel records
+        under EEOC rules, two to three years for wage and hour records, and the longer of three
+        years from hire or one year after termination for Form I-9.
+      </p>
+      <p>
+        This page explains how the feature works, the federal retention periods with their
+        sources, the file separations the law expects, and how to test a vendor's document module.
+        Nearly every product in our <a href="/tools/best-hr-software">HR software comparison</a>
+        stores documents; how well each handles templates, signatures and retention is what
+        separates them.
+      </p>
+
+      <nav class="toc" aria-label="Table of contents">
+        <h2>In this article</h2>
+        <ol>
+          <li><a href="#how">How HR document management works</a></li>
+          <li><a href="#files">One employee, several files</a></li>
+          <li><a href="#esign">E-signature: what makes it hold up</a></li>
+          <li><a href="#retention">Federal retention periods</a></li>
+          <li><a href="#holds">Litigation holds and destruction</a></li>
+          <li><a href="#evaluate">How to evaluate a document module</a></li>
+          <li><a href="#mistakes">Common mistakes</a></li>
+          <li><a href="#key-takeaways">Key takeaways</a></li>
+          <li><a href="#faq">Frequently asked questions</a></li>
+        </ol>
+      </nav>
+
+      <h2 id="how">How HR document management works</h2>
+<p>
+        The feature has four jobs. <strong>Generation:</strong> templates that merge fields from the
+        employee record (name, title, pay, start date) into an offer letter or a policy, so nobody
+        retypes data. <strong>Signature:</strong> sending the document to one or more signers in
+        order, capturing the signature and keeping a record of who signed, when and from where.
+        <strong>Storage:</strong> filing the signed document against the employee, in a folder
+        with its own access rules. <strong>Retention:</strong> knowing when each document can be
+        destroyed, and stopping that when a claim is pending.
+      </p>
+      <p>
+        Most HRIS products do the first three. Retention is where they differ most: many store
+        everything forever by default, which is simple, and a liability of its own, since every
+        document you keep is a document you may have to produce and secure.
+      </p>
+      <h2 id="files">One employee, several files</h2>
+<p>
+        A single "personnel file" is a paper-era idea. The law expects some records to be kept apart,
+        and an electronic system should reproduce that with separate folders and separate
+        permissions.
+      </p>
+      <div class="table-scroll">
+        <table>
+          <thead><tr><th>File</th><th>Contains</th><th>Who should see it</th></tr></thead>
+          <tbody>
+            <tr><td>Personnel file</td><td>Offer, job history, pay changes, reviews, discipline, acknowledgments, termination</td><td>HR; the manager for their own team, field by field</td></tr>
+            <tr><td>Medical file</td><td>Doctor's notes, accommodation requests and medical information, leave certifications</td><td>HR only, under a confidentiality rule</td></tr>
+            <tr><td>Form I-9 file</td><td>Form I-9 and any copies of identity and work authorization documents</td><td>HR or whoever completes I-9s</td></tr>
+            <tr><td>Payroll and tax file</td><td>W-4, state withholding forms, direct deposit, garnishment orders</td><td>Payroll</td></tr>
+            <tr><td>Investigation file</td><td>Complaints and investigation notes</td><td>The investigator and counsel</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>
+        The medical separation is a legal requirement, not a preference. The ADA regulations require
+        information about an employee's medical condition or history to be "collected and maintained
+        on separate forms and in separate medical files and be treated as a confidential medical
+        record", with narrow exceptions for supervisors who need to know about restrictions and
+        accommodations, first aid staff and government investigators
+        (<a href="https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XIV/part-1630/section-1630.14" target="_blank" rel="noopener">29 CFR 1630.14</a>).
+        Keeping I-9s in their own folder is a practice rather than a rule, but a sound one: if an
+        inspection asks for I-9s, you produce the I-9 folder and nothing else.
+      </p>
+      <h2 id="esign">E-signature: what makes it hold up</h2>
+<p>
+        Electronic signatures on HR documents are valid in general. The
+        <a href="https://www.govinfo.gov/content/pkg/USCODE-2023-title15/html/USCODE-2023-title15-chap96-subchapI-sec7001.htm" target="_blank" rel="noopener">ESIGN Act, 15 U.S.C. 7001(a)</a>
+        provides that a signature, contract or other record "may not be denied legal effect,
+        validity, or enforceability solely because it is in electronic form". What decides whether a
+        signature holds up in a dispute is the evidence around it: who signed, when, which version of
+        the document, and whether it could have been changed afterwards.
+      </p>
+      <p>
+        Form I-9 is the one HR document with a detailed federal standard. If it is signed
+        electronically, the system must include a method to show the signer read the attestation,
+        attach the signature at the time of the transaction, create and keep a record verifying the
+        signer's identity, and give a printed confirmation on request. A system that stores I-9s
+        electronically must also have controls against unauthorized alteration or deletion, an
+        indexing system, the ability to print legible copies, and a security program that records
+        the date, the person and the action every time a record is created or changed. All of this
+        is in
+        <a href="https://www.ecfr.gov/current/title-8/chapter-I/subchapter-B/part-274a/subpart-A/section-274a.2" target="_blank" rel="noopener">8 CFR 274a.2(e) to (i)</a>.
+        Ask the vendor to show you that audit record, not to describe it.
+      </p>
+      <p>
+        For everyday documents, the <a href="/blogs/employee-handbook-acknowledgement">handbook
+        acknowledgment</a> is the most common e-signature in HR and a good first test: send it, sign
+        it on a phone, then find the audit record and the signed version from the employee's file.
+      </p>
+      <h2 id="retention">Federal retention periods</h2>
+<p>
+        No federal law sets a single retention period for "the personnel file". Each record has its
+        own, set by the law that requires it. The main federal periods:
+      </p>
+      <div class="table-scroll">
+        <table>
+          <thead><tr><th>Record</th><th>Keep for</th><th>Source</th></tr></thead>
+          <tbody>
+            <tr><td>Personnel and employment records: applications, accommodation requests, hiring, promotion, demotion, transfer, layoff, termination, pay and training selection</td><td>1 year from the record or the personnel action, whichever is later; 1 year from termination for an involuntary termination</td><td><a href="https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XIV/part-1602/subpart-C/section-1602.14" target="_blank" rel="noopener">29 CFR 1602.14</a></td></tr>
+            <tr><td>The same records, when a discrimination charge or action is filed</td><td>Until final disposition of the charge or action</td><td>29 CFR 1602.14</td></tr>
+            <tr><td>Payroll records, employment contracts, collective bargaining agreements</td><td>3 years</td><td><a href="https://www.ecfr.gov/current/title-29/subtitle-B/chapter-V/subchapter-A/part-516/subpart-A/section-516.5" target="_blank" rel="noopener">29 CFR 516.5</a></td></tr>
+            <tr><td>Time cards, wage rate tables, records of additions to or deductions from wages</td><td>2 years</td><td><a href="https://www.ecfr.gov/current/title-29/subtitle-B/chapter-V/subchapter-A/part-516/subpart-A/section-516.6" target="_blank" rel="noopener">29 CFR 516.6</a></td></tr>
+            <tr><td>Form I-9</td><td>3 years after hire or 1 year after termination, whichever is later</td><td><a href="https://www.ecfr.gov/current/title-8/chapter-I/subchapter-B/part-274a/subpart-A/section-274a.2" target="_blank" rel="noopener">8 CFR 274a.2(b)(2)</a>; <a href="https://www.uscis.gov/i-9-central/form-i-9-resources/handbook-for-employers-m-274/100-retaining-form-i-9" target="_blank" rel="noopener">USCIS guidance</a></td></tr>
+            <tr><td>FMLA records</td><td>3 years</td><td>29 CFR 825.500</td></tr>
+            <tr><td>Employment tax records</td><td>4 years</td><td>26 CFR 31.6001-1</td></tr>
+            <tr><td>OSHA injury and illness logs</td><td>5 years after the year covered</td><td>29 CFR 1904.33</td></tr>
+            <tr><td>Benefit plan records supporting filings</td><td>6 years</td><td>29 U.S.C. 1027</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>
+        The I-9 rule works out simply in practice. USCIS puts it this way: for someone who worked
+        under two years, keep the form three years after the first day of employment; for someone
+        who worked longer, keep it one year after they leave. Keep it for the whole of employment
+        either way.
+      </p>
+      <p>
+        States add their own periods, and several are longer: six years for wage and hour records in
+        New York and New Jersey, five for wage-rate records in Illinois. Our guide to
+        <a href="/blogs/payroll-record-retention-by-state">payroll record retention by state</a>
+        has the full table and a schedule that satisfies every rule at once. The EEOC's one year is
+        also a minimum, not a recommendation; most counsel keep personnel records longer to cover
+        the period in which a claim can be brought.
+      </p>
+      <h2 id="holds">Litigation holds and destruction</h2>
+<p>
+        A retention schedule tells the system when a document may be deleted. A litigation hold
+        tells it not to. Once a claim is threatened or reasonably anticipated, destroying relevant
+        records, even on an otherwise lawful schedule, is spoliation, and the EEOC rule above
+        expressly extends retention until a charge is resolved. A document module that applies
+        retention automatically needs a way to place a hold on one employee, a team or a date range,
+        and to show who placed it.
+      </p>
+      <p>
+        Deletion should be documented: what was destroyed, when and under which rule. Records
+        containing Social Security numbers and bank details also fall under state data-disposal
+        laws. And a deletion request under a privacy law such as California's does not override a
+        retention period the law requires; the privacy notice should say how long employment records
+        are kept.
+      </p>
+      <h2 id="evaluate">How to evaluate a document module</h2>
+<ol class="steps">
+        <li><strong>Check what is in the plan.</strong> E-signature and templates are often add-ons. Ask whether they are included in the plan being quoted, as the <a href="/blogs/hr-software-requirements-checklist">HR software requirements checklist</a> does.</li>
+        <li><strong>Build one real template.</strong> Your actual offer letter, with merged fields and a conditional clause. See whether HR can maintain it without the vendor.</li>
+        <li><strong>Sign on a phone.</strong> Then find the signed copy and its audit record from the employee's profile.</li>
+        <li><strong>Test folder permissions.</strong> Log in as a manager and confirm the medical and I-9 folders are invisible.</li>
+        <li><strong>Set one retention rule and one hold.</strong> If the product cannot do either, you are the retention system.</li>
+        <li><strong>Export everything.</strong> Documents as files, with their names and dates, not only records. Our <a href="/tools/best-hr-software">guide to choosing an HR platform</a> puts data export first among the things most comparisons leave out.</li>
+      </ol>
+      <p>
+        Among the products we compare, BambooHR includes e-signature in its Core plan, Gusto
+        includes document e-signature in every plan but describes its document and policy tooling as
+        basic, and Zoho People lists document management as a module, according to the vendor
+        information on our HR software page. Employees usually meet these features through the
+        <a href="/blogs/employee-self-service-portal">employee self-service portal</a>, so test the
+        two together.
+      </p>
+      <h2 id="mistakes">Common mistakes</h2>
+<ul>
+        <li><strong>One folder for everything.</strong> Medical information in the general personnel file breaks the ADA rule that it be kept in a separate, confidential file, and every manager with access to the file can read it.</li>
+        <li><strong>Keeping everything forever.</strong> Simple, but every unneeded document is one more to secure and to produce in a dispute.</li>
+        <li><strong>Deleting on schedule during a dispute.</strong> Automatic retention without a hold mechanism turns a routine purge into spoliation.</li>
+        <li><strong>Losing documents in a migration.</strong> Export documents as files, with dates and signature records, before the old contract ends. Records exported as database rows without the signed PDFs are not the record.</li>
+        <li><strong>Treating I-9s like other files.</strong> They have their own retention rule, their own electronic-signature standard and their own inspection procedure.</li>
+      </ul>
+
+      <h2 id="key-takeaways">Key takeaways</h2>
+      <ul>
+        <li>HR document management generates documents from templates, collects e-signatures, files documents with access controls and applies retention rules.</li>
+        <li>Medical information must be kept in separate, confidential medical files under 29 CFR 1630.14; keeping I-9s in their own folder is sound practice.</li>
+        <li>Electronic signatures are valid under the ESIGN Act; electronic Form I-9s must meet the signature, audit-trail and security standards in 8 CFR 274a.2.</li>
+        <li>Federal minimums: 1 year for most personnel records (29 CFR 1602.14), 3 years for payroll records, 2 for time cards, and 3 years after hire or 1 after termination for I-9s.</li>
+        <li>Several states require longer, up to six years for wage and hour records in New York and New Jersey.</li>
+        <li>A retention schedule needs a litigation hold; deleting on schedule during a dispute is spoliation.</li>
+      </ul>
+
+      <section class="faq" aria-labelledby="faq">
+        <h2 id="faq">Frequently asked questions</h2>
+        <details>
+          <summary>How long do employers have to keep personnel files?</summary>
+          <p>Under the EEOC's rule at 29 CFR 1602.14, personnel and employment records must be kept one year from the date of the record or the personnel action, whichever is later, and one year from the date of an involuntary termination. If a discrimination charge is filed, relevant records must be kept until it is finally resolved. Payroll records have a separate three-year federal rule, and some states require longer.</p>
+        </details>
+        <details>
+          <summary>How long do you keep a Form I-9?</summary>
+          <p>For as long as the person works for you, and then until the later of three years after the hire date or one year after employment ends, under 8 CFR 274a.2(b)(2).</p>
+        </details>
+        <details>
+          <summary>Do medical records have to be kept separately from the personnel file?</summary>
+          <p>Yes. The ADA regulations require medical information about applicants and employees to be kept on separate forms, in separate medical files, and treated as confidential, with narrow exceptions.</p>
+        </details>
+        <details>
+          <summary>Are e-signatures valid for HR documents?</summary>
+          <p>Generally yes. The ESIGN Act says a signature or record cannot be denied legal effect solely because it is electronic. Form I-9 has additional electronic signature standards, and some documents may have their own rules, so check unusual cases with counsel.</p>
+        </details>
+        <details>
+          <summary>Can HR records be stored only electronically?</summary>
+          <p>Yes, for federal purposes, provided the records are accurate, retrievable and can be produced in readable form. Electronic I-9 systems must meet specific integrity, indexing and security standards.</p>
+        </details>
+        <details>
+          <summary>What should HR document management software include?</summary>
+          <p>Templates that merge data from the employee record, e-signature with an audit trail, separate folders with their own permissions, retention rules with litigation holds, and a full export of documents as files.</p>
+        </details>
+      </section>
+
+      <div class="related">
+        <h2>Related reading</h2>
+        <ul>
+          <li><a href="/tools/best-hr-software">Best HR Software: 10 Platforms Compared</a></li>
+          <li><a href="/blogs/payroll-record-retention-by-state">Payroll Record Retention by State</a></li>
+          <li><a href="/blogs/employee-self-service-portal">Employee Self-Service Portals</a></li>
+          <li><a href="/blogs/hr-software-requirements-checklist">HR Software Requirements Checklist</a></li>
+          <li><a href="/blogs/employee-handbook-acknowledgement">Employee Handbook Acknowledgement</a></li>
+          <li><a href="/blogs/new-hire-forms-checklist">New Hire Forms Checklist</a></li>
+        </ul>
+      </div>
+
+      <a class="back-link" href="/blogs/">&larr; Back to all articles</a>
+    </article>
+  </main>
+
+<!-- BUILD:footer -->
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <a class="logo" href="/"><img src="/images/logo-light.png" alt="WorkIntel Hub" width="320" height="81" /></a>
+          <p class="footer-blurb">
+            Productivity, time tracking, time management, and employee monitoring,
+            covered end to end for the people who manage the work.
+          </p>
+          <p class="footer-social"><a href="https://www.linkedin.com/company/workintelhub/" target="_blank" rel="noopener me">Follow on LinkedIn</a></p>
+        </div>
+        <div>
+          <h2>Topics</h2>
+          <ul>
+            <li><a href="/topics/productivity">Productivity</a></li>
+            <li><a href="/topics/time-tracking">Time Tracking</a></li>
+            <li><a href="/topics/time-management">Time Management</a></li>
+            <li><a href="/topics/employee-monitoring">Employee Monitoring</a></li>
+            <li><a href="/topics/hr">HR</a></li>
+            <li><a href="/topics/for-employees">For employees</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Site</h2>
+          <ul>
+            <li><a href="/blogs/">All articles</a></li>
+            <li><a href="/lists/">Tool reviews</a></li>
+            <li><a href="/glossary/">Glossary</a></li>
+            <li><a href="/topics/">All topics</a></li>
+            <li><a href="/about">About</a></li>
+            <li><a href="/editorial-policy">Editorial policy</a></li>
+            <li><a href="/contact">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Legal</h2>
+          <ul>
+            <li><a href="/privacy-policy">Privacy</a></li>
+            <li><a href="/terms">Terms</a></li>
+            <li><a href="/feed.xml">RSS</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 WorkIntel Hub. All rights reserved.</p>
+        <p><a href="/privacy-policy">Privacy</a> &middot; <a href="/terms">Terms</a> &middot; <a href="/editorial-policy">Editorial standards</a></p>
+      </div>
+    </div>
+  </footer>
+<!-- /BUILD:footer -->
+
+</body>
+</html>

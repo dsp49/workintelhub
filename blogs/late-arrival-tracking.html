@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tardiness Tracking: Recording Late Arrivals Fairly</title>
+  <meta name="author" content="Pavan">
+  <meta name="description" content="Tardiness tracking compares each clock-in with the schedule and flags late arrivals. How to set grace periods, avoid rounding traps, exclude protected leave." />
+  <link rel="canonical" href="https://workintelhub.com/blogs/late-arrival-tracking" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="WorkIntel Hub" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:url" content="https://workintelhub.com/blogs/late-arrival-tracking" />
+  <meta property="og:title" content="Tardiness Tracking: Recording Late Arrivals Fairly" />
+  <meta property="og:description" content="Tardiness tracking compares each clock-in with the schedule and flags late arrivals. How to set grace periods, avoid rounding traps, exclude protected leave." />
+  <meta property="og:image" content="https://workintelhub.com/images/blog/late-arrival-tracking.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="article:published_time" content="2026-12-04T00:00:00+00:00" />
+  <meta property="article:modified_time" content="2026-12-04T00:00:00+00:00" />
+  <meta property="article:section" content="Time Tracking" />
+
+  <!-- Twitter / X -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Tardiness Tracking: Recording Late Arrivals Fairly" />
+  <meta name="twitter:description" content="Tardiness tracking compares each clock-in with the schedule and flags late arrivals. How to set grace periods, avoid rounding traps, exclude protected leave." />
+  <meta name="twitter:image" content="https://workintelhub.com/images/blog/late-arrival-tracking.png" />
+
+  <!-- Icons & PWA -->
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <link rel="icon" type="image/png" sizes="96x96" href="/images/icon-96.png" />
+  <link rel="apple-touch-icon" href="/images/apple-touch-icon.png" />
+  <link rel="manifest" href="/site.webmanifest" />
+  <meta name="theme-color" content="#0b46e0" />
+
+  <link rel="alternate" type="application/rss+xml" title="WorkIntel Hub" href="https://workintelhub.com/feed.xml" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-C01G9V5B37"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-C01G9V5B37');
+  </script>
+
+  <!-- Structured data -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://workintelhub.com/#organization",
+      "sameAs": [
+        "https://www.linkedin.com/company/workintelhub/"
+      ],
+      "name": "WorkIntel Hub",
+      "url": "https://workintelhub.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://workintelhub.com/images/logo.png",
+        "width": 512,
+        "height": 512
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://workintelhub.com/authors/pavan#person",
+      "name": "Pavan",
+      "sameAs": [
+        "https://www.linkedin.com/in/telugu-durga-sai/"
+      ],
+      "url": "https://workintelhub.com/authors/pavan",
+      "jobTitle": "Editor, WorkIntel Hub",
+      "worksFor": {
+        "@id": "https://workintelhub.com/#organization"
+      }
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://workintelhub.com/blogs/late-arrival-tracking#article",
+      "headline": "Tardiness Tracking: Recording Late Arrivals Fairly",
+      "description": "Tardiness tracking compares each clock-in with the schedule and flags late arrivals. How to set grace periods, avoid rounding traps, exclude protected leave.",
+      "image": "https://workintelhub.com/images/blog/late-arrival-tracking.png",
+      "datePublished": "2026-12-04T00:00:00+00:00",
+      "dateModified": "2026-12-04T00:00:00+00:00",
+      "author": {
+        "@id": "https://workintelhub.com/authors/pavan#person"
+      },
+      "publisher": {
+        "@id": "https://workintelhub.com/#organization"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://workintelhub.com/blogs/late-arrival-tracking"
+      },
+      "articleSection": "Time Tracking",
+      "inLanguage": "en-US"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://workintelhub.com/blogs/late-arrival-tracking#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://workintelhub.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Time Tracking",
+          "item": "https://workintelhub.com/topics/time-tracking"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Tardiness Tracking: Recording Late Arrivals Fairly"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://workintelhub.com/blogs/late-arrival-tracking#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is a grace period for clocking in?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A window after the scheduled start, often a few minutes, inside which a punch is not marked late. It should affect the attendance record only. Pay should run from the actual punch, whether that falls inside the grace period or not."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can an employer dock pay for being late?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "An employer can generally pay hourly employees only for time worked, so minutes not worked need not be paid. Docking more than the minutes actually missed, for example fifteen minutes for a three-minute delay, takes pay for time worked and is the one-directional pattern federal rounding rules reject."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is the 7-minute rule a grace period?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. The 7-minute rule is the arithmetic of quarter-hour rounding: punches 1 to 7 minutes past the quarter round down and 8 to 14 round up, at both ends of the shift. It governs pay calculation. A grace period governs whether a punch is marked late."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can late arrivals count against an employee on FMLA leave?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not if the late arrival is covered by FMLA leave, including intermittent leave for treatment or a flare-up of a serious health condition. Counting it is interference with FMLA rights."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How many tardies before termination?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It depends on the policy. Point systems commonly give half a point for minor lateness and terminate at 8 to 10 points in a rolling twelve months. Consistent application and excluding protected absences matter more than the number."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Should early clock-ins offset late arrivals?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Pay for both as worked: early minutes spent working are paid, late minutes not worked are not. Whether an early arrival offsets a late one on the attendance record is a policy choice, but it must be applied the same way to everyone."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+  <!-- Google AdSense -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2670082311993794"
+     crossorigin="anonymous"></script>
+</head>
+<body>
+
+<!-- BUILD:header -->
+  <header class="site-header">
+    <nav class="nav">
+      <a class="logo" href="/"><img src="/images/logo.png" alt="WorkIntel Hub" width="320" height="81" /></a>
+      <ul class="nav-links">
+        <li><a href="/topics/productivity">Productivity</a></li>
+        <li><a href="/topics/time-tracking">Time Tracking</a></li>
+        <li><a href="/topics/time-management">Time Management</a></li>
+        <li><a href="/topics/employee-monitoring">Monitoring</a></li>
+        <li><a href="/topics/hr">HR</a></li>
+        <li><a href="/lists/">Lists</a></li>
+        <li><a href="/statistics/">Statistics</a></li>
+        <li><a href="/guides/">Guides</a></li>
+        <li><a href="/glossary/">Glossary</a></li>
+      </ul>
+      <div class="nav-actions">
+        <a class="btn btn-sm" href="/#subscribe">Subscribe</a>
+      </div>
+    </nav>
+  </header>
+<!-- /BUILD:header -->
+
+  <main>
+    <article class="article">
+      <a class="back-link" href="/blogs/">&larr; Back to all articles</a>
+      <span class="tag">Time Tracking</span>
+      <h1>Tardiness Tracking: Recording Late Arrivals Fairly</h1>
+
+      <div class="byline">
+        <span class="avatar">P</span>
+        <span>
+          <a class="who" href="/authors/pavan" rel="author">Pavan</a><br />
+          <span class="when">December 4, 2026 &middot; 8 min read</span>
+        </span>
+      </div>
+
+      <figure class="hero-figure">
+        <img src="/images/blog/late-arrival-tracking.png" alt="A document with lines of text, representing a tardiness record" width="1200" height="630" />
+      </figure>
+
+<p>
+        Tardiness tracking is the attendance feature that compares each employee's clock-in with their
+        scheduled start, marks the punches that came after it as late, and keeps a running record for
+        coaching or an attendance policy. Done well, it pays people for exactly the time they worked and
+        records lateness separately, so the attendance record and the paycheck never punish the same
+        minutes twice.
+      </p>
+      <p>
+        Three things decide whether it is fair: how the grace period is set, how it interacts with any
+        rounding of punches, and whether absences the law protects are kept out of the count. This page
+        covers how the feature works, those three issues, the settings that matter, and what to check
+        when you buy it.
+      </p>
+
+      <nav class="toc" aria-label="Table of contents">
+        <h2>In this article</h2>
+        <ol>
+          <li><a href="#short-answer">The short answer</a></li>
+          <li><a href="#how-it-works">How tardiness tracking works</a></li>
+          <li><a href="#what-counts">What counts as late</a></li>
+          <li><a href="#grace">Grace periods: for the record, not the pay</a></li>
+          <li><a href="#rounding">How rounding distorts lateness</a></li>
+          <li><a href="#protected">Absences that can never count</a></li>
+          <li><a href="#settings">The settings that matter</a></li>
+          <li><a href="#buying">How to evaluate tardiness tracking when buying</a></li>
+          <li><a href="#mistakes">Common mistakes</a></li>
+          <li><a href="#key-takeaways">Key takeaways</a></li>
+          <li><a href="#faq">Frequently asked questions</a></li>
+        </ol>
+      </nav>
+
+      <h2 id="short-answer">The short answer</h2>
+<div class="verdict">
+        <p><strong>Pay to the minute, record lateness separately.</strong> A grace period should change the attendance record, not the paycheck.</p>
+        <p><strong>Never let rounding cut one way.</strong> A policy that forgives lateness but never pays earliness, or docks more than the minutes missed, is the employer-favoring pattern a May 2026 Department of Labor opinion letter called unlawful.</p>
+        <p><strong>Protected lateness is not lateness.</strong> Intermittent FMLA leave, ADA accommodations and state sick leave can arrive as a late start, and none of it may count against the employee.</p>
+      </div>
+      <h2 id="how-it-works">How tardiness tracking works</h2>
+<ol class="steps">
+        <li><strong>A schedule exists in the system.</strong> Without a scheduled start, there is nothing to be late against. Software that only records punches cannot flag tardiness.</li>
+        <li><strong>The employee punches in.</strong> From a phone, a <a href="/blogs/time-clock-kiosk">shared time clock kiosk</a>, a wall clock or, in office tools, automatically at login.</li>
+        <li><strong>The system compares the two.</strong> If the punch is later than the scheduled start plus any grace period, the shift is marked late, with the number of minutes.</li>
+        <li><strong>Someone is told.</strong> A manager alert, a daily exceptions report, or both.</li>
+        <li><strong>The event enters a record.</strong> A tardy count, an occurrence or points under an attendance policy, with a reason code and a flag for protected absences.</li>
+      </ol>
+      <p>
+        Many tools apply the same comparison to early departures and to late returns from a break.
+        In office settings, desktop-based attendance tools record late starts against the shift without
+        a clock-in action; in our <a href="/tools/best-employee-attendance-tracking-software">attendance tracking software comparison</a>,
+        Time Champ works this way, while Sling adds no-show tracking on its Business plan.
+      </p>
+      <h2 id="what-counts">What counts as late</h2>
+<p>
+        Write the definition down before configuring anything, because the software will apply it
+        literally. Four decisions cover most cases.
+      </p>
+      <ul>
+        <li><strong>Late against which schedule?</strong> The schedule as published, or as changed? If a manager moved the shift by text and nobody updated the system, the employee is not late. In cities with predictive scheduling laws, late changes made by the employer can also owe the employee premium pay; our <a href="/blogs/predictive-scheduling-laws-by-state">predictive scheduling laws</a> page covers those rules.</li>
+        <li><strong>Late by how much?</strong> One minute, or beyond a grace period. See below.</li>
+        <li><strong>Late arrival versus partial absence.</strong> Many policies set a point beyond which a late arrival is treated as a partial absence instead. Pick one threshold, write it down and apply it to everyone.</li>
+        <li><strong>Called in or not?</strong> A late arrival reported before the shift is a different event from one nobody heard about. Reason codes let the record show the difference.</li>
+      </ul>
+      <h2 id="grace">Grace periods: for the record, not the pay</h2>
+<p>
+        A grace period is a window after the scheduled start, often a few minutes, inside which a punch
+        is not counted as late. It exists because a fair policy should not discipline someone for the
+        queue at the clock or a slow elevator.
+      </p>
+      <p>
+        The trouble starts when the grace period changes pay. Under
+        <a href="https://www.ecfr.gov/current/title-29/section-785.48" target="_blank" rel="noopener">29 CFR 785.48(b)</a>,
+        rounding is accepted only if, over time, it does not fail to pay employees for all the time
+        they actually worked. On May 28, 2026 the Wage and Hour Division's opinion letter FLSA2026-8
+        found a hospital's practice unlawful because it rounded early clock-ins forward to the
+        scheduled start but did not permit early clock-outs, so it could only ever benefit the employer.
+        Our <a href="/blogs/time-clock-rounding-rules">time clock rounding rules</a> guide lists the
+        patterns that are one-directional in practice, and one is a grace period that forgives lateness
+        but does not pay earliness.
+      </p>
+      <p>
+        The cleanest design separates the two jobs:
+      </p>
+      <div class="table-scroll">
+        <table>
+          <thead><tr><th>Question</th><th>Answered by</th><th>Rule</th></tr></thead>
+          <tbody>
+            <tr><td>How much do we pay?</td><td>The exact punch</td><td>Pay every minute from the punch to the out-punch, whether early or late</td></tr>
+            <tr><td>Was the employee late?</td><td>The punch against the schedule, minus the grace period</td><td>Mark late only beyond the grace period; record the actual minutes</td></tr>
+            <tr><td>What happens next?</td><td>The attendance policy</td><td>Count the tardy, check whether it was protected, then apply the policy</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>
+        With that split, an employee who punches in three minutes late is paid from the punch and is
+        not marked late if the grace period is five minutes. One who punches in eight minutes late is
+        paid from the punch and marked late by eight minutes. Nobody loses pay for minutes they worked,
+        and the attendance record still reflects a pattern.
+      </p>
+      <h2 id="rounding">How rounding distorts lateness</h2>
+<p>
+        Under quarter-hour rounding, the seven-minute rule, a punch 1 to 7 minutes past the quarter
+        rounds down and 8 to 14 minutes rounds up. An employee who clocks in at 8:07 is paid from
+        8:00; one who clocks in at 8:08 is paid from 8:15. Two problems follow for tardiness.
+      </p>
+      <ul>
+        <li><strong>Lateness hidden or invented.</strong> If the system marks tardiness from the rounded time, the 8:07 arrival disappears and the 8:08 arrival becomes fifteen minutes late. Tardiness should always be measured from the actual punch.</li>
+        <li><strong>Docking more than was missed.</strong> Paying the 8:08 arrival from 8:15 docks seven minutes the employee was present. Under a symmetrical policy the arithmetic is meant to average out, but a policy whose effect is to dock late arrivals while not paying early ones is the one-directional pattern the regulation and the 2026 letter reject.</li>
+      </ul>
+      <p>
+        The simplest fix is not to round at all. Every current timekeeping system can record and pay
+        to the minute, and doing so removes the argument entirely.
+      </p>
+      <h2 id="protected">Absences that can never count</h2>
+<p>
+        No-fault attendance policies are lawful, but a late arrival the law protects is not an
+        occurrence. Our <a href="/blogs/attendance-point-system">attendance point system guide</a> sets
+        out the categories; the ones that most often appear as lateness rather than full-day absence
+        are these.
+      </p>
+      <ul>
+        <li><strong>Intermittent FMLA leave.</strong> A treatment appointment or a flare-up of a serious health condition can mean a late start. Counting it is interference with FMLA rights, including where a medical emergency stopped the employee following the call-in procedure, a situation <a href="https://www.law.cornell.edu/cfr/text/29/825.303" target="_blank" rel="noopener">29 CFR 825.303</a> addresses.</li>
+        <li><strong>ADA accommodation.</strong> A modified start time can be an accommodation. An employee who says a condition is behind the late arrivals has started the interactive process.</li>
+        <li><strong>State and local paid sick leave.</strong> Most state laws prohibit counting protected sick time against the employee. <a href="https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=246.5.&amp;lawCode=LAB" target="_blank" rel="noopener">California Labor Code 246.5</a>, for example, bars discriminating against an employee for using accrued sick days.</li>
+        <li><strong>Other statutory leave.</strong> Pregnancy-related absence under the Pregnant Workers Fairness Act, military leave, jury and witness duty, voting leave and workers' compensation.</li>
+      </ul>
+      <p>
+        The software safeguard is a protected flag on each late event that zeroes its weight, set by HR
+        rather than by whoever approves timesheets, and a review of the record before any step under
+        the policy is taken.
+      </p>
+      <h2 id="settings">The settings that matter</h2>
+<div class="table-scroll">
+        <table>
+          <thead><tr><th>Setting</th><th>What to choose</th></tr></thead>
+          <tbody>
+            <tr><td>Late threshold and grace period</td><td>A short grace period applied to the attendance record only; pay from the actual punch</td></tr>
+            <tr><td>Rounding</td><td>Off</td></tr>
+            <tr><td>Early clock-in</td><td>Allowed or warned, and paid if work is done; blocking early punches while counting late ones is one-directional</td></tr>
+            <tr><td>Manager alerts</td><td>A daily exceptions list rather than an alert per minute</td></tr>
+            <tr><td>Reason codes</td><td>Called in, schedule changed, transport, protected leave, other</td></tr>
+            <tr><td>Protected flag</td><td>Set by HR; removes the event from counts and thresholds</td></tr>
+            <tr><td>Expiry</td><td>A rolling twelve months, so an old bad quarter does not follow someone forever</td></tr>
+            <tr><td>Employee view</td><td>Employees see each late mark within days, with a window to dispute it</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>
+        Lateness and breaks interact: a late return from a meal can be tardiness under your policy and,
+        where the meal was short, a state law problem too. Our page on
+        <a href="/blogs/break-compliance-tracking">break compliance tracking</a> covers that side.
+      </p>
+      <h2 id="buying">How to evaluate tardiness tracking when buying</h2>
+<ul>
+        <li><strong>Does it measure lateness from the actual punch</strong> even if pay rules round?</li>
+        <li><strong>Can the grace period apply to attendance only,</strong> without changing paid time?</li>
+        <li><strong>Does it handle schedule edits,</strong> so a shift moved by a manager does not produce a false late mark?</li>
+        <li><strong>Can HR mark an event as protected</strong> so it never counts toward a threshold?</li>
+        <li><strong>Does it report early departures and late returns from break</strong> with the same rules?</li>
+        <li><strong>Can employees see and dispute</strong> their own record?</li>
+      </ul>
+      <p>
+        Our <a href="/tools/best-employee-attendance-tracking-software">ranked list of attendance tracking tools</a>
+        shows which ones schedule, flag lateness and track no-shows, and the
+        <a href="/tools/best-clock-in-clock-out-apps">clock in and clock out app review</a> covers the
+        clocks that feed them.
+      </p>
+      <h2 id="mistakes">Common mistakes</h2>
+<ul>
+        <li><strong>Docking pay in blocks.</strong> Deducting fifteen minutes for a three-minute delay takes pay for time worked.</li>
+        <li><strong>Counting every late mark automatically.</strong> "The system decides" is not a defense when the system counted a protected absence.</li>
+        <li><strong>Selective enforcement.</strong> A policy applied to some people and not others becomes evidence of discrimination.</li>
+        <li><strong>Ignoring the pattern.</strong> Repeated lateness on one team or one shift often points to a start time people cannot make. Fixing the schedule removes the reason, and the reason some employees ask a colleague to clock them in.</li>
+        <li><strong>Unpaid early work.</strong> Blocking early punches does not make pre-shift work unpaid; it makes it unrecorded.</li>
+      </ul>
+
+      <h2 id="key-takeaways">Key takeaways</h2>
+      <ul>
+        <li>Tardiness tracking compares each clock-in with the scheduled start and marks punches beyond any grace period as late.</li>
+        <li>Pay from the actual punch and apply the grace period to the attendance record only, so the same minutes are not punished twice.</li>
+        <li>Measure lateness from the actual punch, never from a rounded time; the safest rounding setting is none.</li>
+        <li>A practice that forgives lateness but never pays earliness is one-directional, the pattern a May 2026 Department of Labor opinion letter found unlawful under 29 CFR 785.48(b).</li>
+        <li>Intermittent FMLA leave, ADA accommodations, state sick leave and other statutory leave can appear as late arrivals and must never count.</li>
+        <li>Give employees visibility and a dispute window, use rolling expiry, and look for scheduling problems behind patterns.</li>
+      </ul>
+
+      <section class="faq" aria-labelledby="faq">
+        <h2 id="faq">Frequently asked questions</h2>
+        <details>
+          <summary>What is a grace period for clocking in?</summary>
+          <p>A window after the scheduled start, often a few minutes, inside which a punch is not marked late. It should affect the attendance record only. Pay should run from the actual punch, whether that falls inside the grace period or not.</p>
+        </details>
+        <details>
+          <summary>Can an employer dock pay for being late?</summary>
+          <p>An employer can generally pay hourly employees only for time worked, so minutes not worked need not be paid. Docking more than the minutes actually missed, for example fifteen minutes for a three-minute delay, takes pay for time worked and is the one-directional pattern federal rounding rules reject.</p>
+        </details>
+        <details>
+          <summary>Is the 7-minute rule a grace period?</summary>
+          <p>No. The 7-minute rule is the arithmetic of quarter-hour rounding: punches 1 to 7 minutes past the quarter round down and 8 to 14 round up, at both ends of the shift. It governs pay calculation. A grace period governs whether a punch is marked late.</p>
+        </details>
+        <details>
+          <summary>Can late arrivals count against an employee on FMLA leave?</summary>
+          <p>Not if the late arrival is covered by FMLA leave, including intermittent leave for treatment or a flare-up of a serious health condition. Counting it is interference with FMLA rights.</p>
+        </details>
+        <details>
+          <summary>How many tardies before termination?</summary>
+          <p>It depends on the policy. Point systems commonly give half a point for minor lateness and terminate at 8 to 10 points in a rolling twelve months. Consistent application and excluding protected absences matter more than the number.</p>
+        </details>
+        <details>
+          <summary>Should early clock-ins offset late arrivals?</summary>
+          <p>Pay for both as worked: early minutes spent working are paid, late minutes not worked are not. Whether an early arrival offsets a late one on the attendance record is a policy choice, but it must be applied the same way to everyone.</p>
+        </details>
+      </section>
+
+      <div class="related">
+        <h2>Related reading</h2>
+        <ul>
+          <li><a href="/tools/best-employee-attendance-tracking-software">Best Employee Attendance Tracking Software</a></li>
+          <li><a href="/tools/best-clock-in-clock-out-apps">Best Clock In Clock Out Apps</a></li>
+          <li><a href="/blogs/time-clock-kiosk">Time Clock Kiosks: Shared-Tablet Clock-In</a></li>
+          <li><a href="/blogs/break-compliance-tracking">Break Compliance Tracking</a></li>
+          <li><a href="/blogs/attendance-point-system">Attendance Point System</a></li>
+          <li><a href="/blogs/time-clock-rounding-rules">Time Clock Rounding Rules</a></li>
+        </ul>
+      </div>
+
+      <a class="back-link" href="/blogs/">&larr; Back to all articles</a>
+    </article>
+  </main>
+
+<!-- BUILD:footer -->
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <a class="logo" href="/"><img src="/images/logo-light.png" alt="WorkIntel Hub" width="320" height="81" /></a>
+          <p class="footer-blurb">
+            Productivity, time tracking, time management, and employee monitoring,
+            covered end to end for the people who manage the work.
+          </p>
+          <p class="footer-social"><a href="https://www.linkedin.com/company/workintelhub/" target="_blank" rel="noopener me">Follow on LinkedIn</a></p>
+        </div>
+        <div>
+          <h2>Topics</h2>
+          <ul>
+            <li><a href="/topics/productivity">Productivity</a></li>
+            <li><a href="/topics/time-tracking">Time Tracking</a></li>
+            <li><a href="/topics/time-management">Time Management</a></li>
+            <li><a href="/topics/employee-monitoring">Employee Monitoring</a></li>
+            <li><a href="/topics/hr">HR</a></li>
+            <li><a href="/topics/for-employees">For employees</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Site</h2>
+          <ul>
+            <li><a href="/blogs/">All articles</a></li>
+            <li><a href="/lists/">Tool reviews</a></li>
+            <li><a href="/glossary/">Glossary</a></li>
+            <li><a href="/topics/">All topics</a></li>
+            <li><a href="/about">About</a></li>
+            <li><a href="/editorial-policy">Editorial policy</a></li>
+            <li><a href="/contact">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Legal</h2>
+          <ul>
+            <li><a href="/privacy-policy">Privacy</a></li>
+            <li><a href="/terms">Terms</a></li>
+            <li><a href="/feed.xml">RSS</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 WorkIntel Hub. All rights reserved.</p>
+        <p><a href="/privacy-policy">Privacy</a> &middot; <a href="/terms">Terms</a> &middot; <a href="/editorial-policy">Editorial standards</a></p>
+      </div>
+    </div>
+  </footer>
+<!-- /BUILD:footer -->
+
+</body>
+</html>

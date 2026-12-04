@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Attrition Prediction: How Flight-Risk Models Work and Where They Fail</title>
+  <meta name="author" content="Pavan">
+  <meta name="description" content="Attrition prediction scores how likely employees are to leave. How flight-risk models work, why most flagged people stay, and the bias and AI-law risks." />
+  <link rel="canonical" href="https://workintelhub.com/blogs/employee-attrition-prediction" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="WorkIntel Hub" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:url" content="https://workintelhub.com/blogs/employee-attrition-prediction" />
+  <meta property="og:title" content="Attrition Prediction: How Flight-Risk Models Work and Where They Fail" />
+  <meta property="og:description" content="Attrition prediction scores how likely employees are to leave. How flight-risk models work, why most flagged people stay, and the bias and AI-law risks." />
+  <meta property="og:image" content="https://workintelhub.com/images/blog/employee-attrition-prediction.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="article:published_time" content="2026-12-04T00:00:00+00:00" />
+  <meta property="article:modified_time" content="2026-12-04T00:00:00+00:00" />
+  <meta property="article:section" content="HR" />
+
+  <!-- Twitter / X -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Attrition Prediction: How Flight-Risk Models Work and Where They Fail" />
+  <meta name="twitter:description" content="Attrition prediction scores how likely employees are to leave. How flight-risk models work, why most flagged people stay, and the bias and AI-law risks." />
+  <meta name="twitter:image" content="https://workintelhub.com/images/blog/employee-attrition-prediction.png" />
+
+  <!-- Icons & PWA -->
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <link rel="icon" type="image/png" sizes="96x96" href="/images/icon-96.png" />
+  <link rel="apple-touch-icon" href="/images/apple-touch-icon.png" />
+  <link rel="manifest" href="/site.webmanifest" />
+  <meta name="theme-color" content="#0b46e0" />
+
+  <link rel="alternate" type="application/rss+xml" title="WorkIntel Hub" href="https://workintelhub.com/feed.xml" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-C01G9V5B37"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-C01G9V5B37');
+  </script>
+
+  <!-- Structured data -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://workintelhub.com/#organization",
+      "sameAs": [
+        "https://www.linkedin.com/company/workintelhub/"
+      ],
+      "name": "WorkIntel Hub",
+      "url": "https://workintelhub.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://workintelhub.com/images/logo.png",
+        "width": 512,
+        "height": 512
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://workintelhub.com/authors/pavan#person",
+      "name": "Pavan",
+      "sameAs": [
+        "https://www.linkedin.com/in/telugu-durga-sai/"
+      ],
+      "url": "https://workintelhub.com/authors/pavan",
+      "jobTitle": "Editor, WorkIntel Hub",
+      "worksFor": {
+        "@id": "https://workintelhub.com/#organization"
+      }
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://workintelhub.com/blogs/employee-attrition-prediction#article",
+      "headline": "Attrition Prediction: How Flight-Risk Models Work and Where They Fail",
+      "description": "Attrition prediction scores how likely employees are to leave. How flight-risk models work, why most flagged people stay, and the bias and AI-law risks.",
+      "image": "https://workintelhub.com/images/blog/employee-attrition-prediction.png",
+      "datePublished": "2026-12-04T00:00:00+00:00",
+      "dateModified": "2026-12-04T00:00:00+00:00",
+      "author": {
+        "@id": "https://workintelhub.com/authors/pavan#person"
+      },
+      "publisher": {
+        "@id": "https://workintelhub.com/#organization"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://workintelhub.com/blogs/employee-attrition-prediction"
+      },
+      "articleSection": "HR",
+      "inLanguage": "en-US"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://workintelhub.com/blogs/employee-attrition-prediction#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://workintelhub.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "HR",
+          "item": "https://workintelhub.com/topics/hr"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Attrition Prediction: How Flight-Risk Models Work and Where They Fail"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://workintelhub.com/blogs/employee-attrition-prediction#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is attrition prediction?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A statistical or machine-learning model that estimates how likely employees are to leave within a set period, based on patterns in the records of people who left before, such as tenure, pay position, time since promotion, manager changes and engagement."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How accurate are flight-risk models?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It depends on the data and the threshold, and vendors rarely publish comparable figures. Because only a small share of employees leave in any period, even a good model usually flags more people who stay than people who leave. Ask for precision and recall on a period the model was not trained on."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is it legal to predict which employees will quit?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Prediction itself is not banned. Using a score in decisions about pay, promotion or dismissal brings in anti-discrimination law and, in some places, AI laws such as Colorado's SB 26-189 from January 1, 2027, Illinois's Human Rights Act amendment and California's automated decision system regulations."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does NYC Local Law 144 apply to attrition models?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Local Law 144 covers automated tools used for hiring and promotion decisions. A score used only to plan retention conversations is outside it; a score that substantially assists promotion decisions could be inside it. Check with counsel for your use."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What data do attrition models use?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Commonly exits, tenure, pay against the range, promotions, manager changes, performance ratings, engagement results and absence. Inputs that correlate with protected characteristics, such as leave use or location, need particular care."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Should managers see individual flight-risk scores?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Generally no. Scores are probabilities with many false positives, and a manager who sees one may treat the person differently. Report segments above a minimum size and act on the drivers."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+  <!-- Google AdSense -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2670082311993794"
+     crossorigin="anonymous"></script>
+</head>
+<body>
+
+<!-- BUILD:header -->
+  <header class="site-header">
+    <nav class="nav">
+      <a class="logo" href="/"><img src="/images/logo.png" alt="WorkIntel Hub" width="320" height="81" /></a>
+      <ul class="nav-links">
+        <li><a href="/topics/productivity">Productivity</a></li>
+        <li><a href="/topics/time-tracking">Time Tracking</a></li>
+        <li><a href="/topics/time-management">Time Management</a></li>
+        <li><a href="/topics/employee-monitoring">Monitoring</a></li>
+        <li><a href="/topics/hr">HR</a></li>
+        <li><a href="/lists/">Lists</a></li>
+        <li><a href="/statistics/">Statistics</a></li>
+        <li><a href="/guides/">Guides</a></li>
+        <li><a href="/glossary/">Glossary</a></li>
+      </ul>
+      <div class="nav-actions">
+        <a class="btn btn-sm" href="/#subscribe">Subscribe</a>
+      </div>
+    </nav>
+  </header>
+<!-- /BUILD:header -->
+
+  <main>
+    <article class="article">
+      <a class="back-link" href="/blogs/">&larr; Back to all articles</a>
+      <span class="tag">HR</span>
+      <h1>Attrition Prediction: How Flight-Risk Models Work and Where They Fail</h1>
+
+      <div class="byline">
+        <span class="avatar">P</span>
+        <span>
+          <a class="who" href="/authors/pavan" rel="author">Pavan</a><br />
+          <span class="when">December 4, 2026 &middot; 8 min read</span>
+        </span>
+      </div>
+
+      <figure class="hero-figure">
+        <img src="/images/blog/employee-attrition-prediction.png" alt="A document with a rising line chart, representing an employee attrition risk model" width="1200" height="630" />
+      </figure>
+
+<p>
+        Attrition prediction is a model that estimates how likely each employee, or each group of
+        employees, is to leave within a set period, using patterns from people who left before:
+        tenure, pay against the range, time since the last promotion, manager changes, engagement
+        results and similar signals. It is useful for showing where turnover risk is concentrated
+        and why. It is unreliable as a verdict on an individual, and once a score influences a
+        decision about pay, promotion or dismissal it can fall under state AI laws.
+      </p>
+      <p>
+        This page explains how flight-risk models are built, how to read their accuracy, where they
+        fail, the legal and bias risks, and how to evaluate the feature when it comes bundled in a
+        platform. Predictive attrition is a headline feature of the enterprise tools in our
+        <a href="/tools/best-people-analytics-software">people analytics software review</a>, and
+        the same questions apply whichever platform produces the score.
+      </p>
+
+      <nav class="toc" aria-label="Table of contents">
+        <h2>In this article</h2>
+        <ol>
+          <li><a href="#how">How a flight-risk model works</a></li>
+          <li><a href="#accuracy">Reading the accuracy: most flagged people stay</a></li>
+          <li><a href="#fail">Where flight-risk models fail</a></li>
+          <li><a href="#law">Bias and AI-law risks</a></li>
+          <li><a href="#use">Using predictions well</a></li>
+          <li><a href="#evaluate">How to evaluate the feature when buying</a></li>
+          <li><a href="#key-takeaways">Key takeaways</a></li>
+          <li><a href="#faq">Frequently asked questions</a></li>
+        </ol>
+      </nav>
+
+      <h2 id="how">How a flight-risk model works</h2>
+<ol class="steps">
+        <li><strong>Define the outcome.</strong> Usually voluntary exits within the next six or twelve months. Mixing in layoffs, retirements and transfers teaches the model the wrong thing. The <a href="/glossary/turnover-rate">turnover rate</a> entry covers the voluntary and involuntary split every model starts from.</li>
+        <li><strong>Assemble history.</strong> Several years of records for everyone who was employed, with the people who left marked. Prediction is the third level of people analytics maturity for this reason: it needs clean history, which our guide to <a href="/blogs/what-is-people-analytics">what people analytics is</a> sets out.</li>
+        <li><strong>Choose the inputs.</strong> Typical features: tenure, pay position in the range, time since last raise or promotion, manager tenure and recent manager change, team turnover, commute or work location, performance rating, engagement survey results, absence. The <a href="/tools/best-people-analytics-software">people analytics platforms we compare</a> list exits, tenure, pay, promotions, manager changes and engagement as the data their turnover analysis needs.</li>
+        <li><strong>Train and test.</strong> The model learns which combinations preceded exits in the past, then is tested on a period it has not seen.</li>
+        <li><strong>Score and explain.</strong> Each employee or segment gets a probability, and a good platform shows which factors drove it. Explainability is a selling point for some vendors; One Model, for example, describes its attrition models as explainable.</li>
+      </ol>
+      <h2 id="accuracy">Reading the accuracy: most flagged people stay</h2>
+<p>
+        Leaving is a rare event in any given month, and that makes every flight-risk list noisier
+        than it looks. In 2025 the US quits rate averaged 2.0% a month, according to the BLS figures
+        in our <a href="/blogs/employee-turnover-statistics">employee turnover statistics</a>. A model
+        can be good, in the sense of ranking people much better than chance, and still produce a
+        "high risk" list on which most names stay.
+      </p>
+      <p>
+        Two numbers matter. <strong>Precision</strong> is the share of flagged people who actually
+        leave. <strong>Recall</strong> is the share of leavers the model flagged. A vendor who quotes
+        "accuracy" alone may be quoting a figure inflated by the many people who were correctly
+        predicted to stay. Try your own numbers below; the defaults are illustrative, not a benchmark.
+      </p>
+      <div class="calc" id="ap">
+        <div class="calc__grid">
+          <div><label for="ap-head">Employees scored</label><input id="ap-head" type="number" min="1" value="1000" /></div>
+          <div><label for="ap-rate">Voluntary leavers expected in the period (%)</label><input id="ap-rate" type="number" min="0" max="100" step="0.5" value="12" /></div>
+          <div><label for="ap-flag">Employees the model flags as high risk</label><input id="ap-flag" type="number" min="0" value="100" /></div>
+          <div><label for="ap-prec">Share of flagged who actually leave (precision, %)</label><input id="ap-prec" type="number" min="0" max="100" value="40" /></div>
+        </div>
+        <div class="calc__out" id="ap-out"></div>
+        <p class="calc__note">Illustrative arithmetic only. Ask the vendor for precision and recall measured on a period the model was not trained on, at the threshold you will actually use.</p>
+      </div>
+      <script>
+      (function () {
+        function el(id) { return document.getElementById(id); }
+        function row(a, b) { return '<div class="calc__row"><span>' + a + '</span><span>' + b + '</span></div>'; }
+        function calc() {
+          var n = Math.max(1, parseInt(el('ap-head').value, 10) || 1);
+          var rate = Math.min(100, Math.max(0, parseFloat(el('ap-rate').value) || 0));
+          var flag = Math.min(n, Math.max(0, parseInt(el('ap-flag').value, 10) || 0));
+          var prec = Math.min(100, Math.max(0, parseFloat(el('ap-prec').value) || 0));
+          var leavers = Math.round(n * rate / 100);
+          var hit = Math.min(leavers, Math.round(flag * prec / 100));
+          var html = row('Expected leavers', leavers);
+          html += row('Flagged people who leave', hit);
+          html += row('Flagged people who stay', flag - hit);
+          html += row('Leavers the list misses', leavers - hit);
+          html += '<div class="calc__row calc__total"><span>Share of leavers caught (recall)</span><span>' + (leavers ? Math.round(100 * hit / leavers) : 0) + '%</span></div>';
+          if (flag && prec < 50) html += row('Read this', 'Most people on the list will stay; treat it as a list for conversations, not decisions');
+          el('ap-out').innerHTML = html;
+        }
+        ['ap-head', 'ap-rate', 'ap-flag', 'ap-prec'].forEach(function (id) { el(id).addEventListener('input', calc); });
+        calc();
+      })();
+      </script>
+      <h2 id="fail">Where flight-risk models fail</h2>
+<ul>
+        <li><strong>Small populations.</strong> A team of fifteen has too few exits to learn from. Models are built on the whole organization and then applied to groups where they have little evidence.</li>
+        <li><strong>The market moves.</strong> A model trained on 2022, when the quits rate was 2.8% a month, learned a job market that no longer exists; by 2025 it was 2.0%. Retrain and retest on recent periods.</li>
+        <li><strong>The reason is outside the data.</strong> Health, family, relocation and a better offer do not appear in the HRIS. Gallup's exit research, cited in our turnover statistics, found 42% of voluntary leavers said their manager or organization could have done something to keep them. For the majority who did not say so, a risk flag would not have changed much.</li>
+        <li><strong>The score changes the outcome.</strong> An employee flagged as likely to leave can be passed over for a project or a promotion because "they are leaving anyway", which makes the prediction come true.</li>
+        <li><strong>Proxies for protected characteristics.</strong> Tenure and career stage correlate with age; leave and absence can reflect disability, pregnancy or caregiving; location can stand in for race. A model can discriminate without ever seeing a protected attribute.</li>
+        <li><strong>Surveys stop being honest.</strong> If employees learn that engagement answers feed an individual risk score, the answers change. Keep survey data aggregated, as our guide to <a href="/blogs/pulse-surveys">pulse surveys</a> explains.</li>
+      </ul>
+      <h2 id="law">Bias and AI-law risks</h2>
+<p>
+        No law bans attrition prediction. The risk comes from what the score is used for.
+        Anti-discrimination law applies to outcomes whatever tool produced them: Title VII, the ADA
+        and the Age Discrimination in Employment Act cover a pay, promotion or dismissal decision
+        shaped by a biased model in the same way as one made by a biased manager. On top of that:
+      </p>
+      <div class="table-scroll">
+        <table>
+          <thead><tr><th>Rule</th><th>Where an attrition score could fall in</th></tr></thead>
+          <tbody>
+            <tr><td>New York City Local Law 144</td><td>Covers <a href="/glossary/aedt">automated employment decision tools</a> used for hiring and promotion: bias audit, published summary, notice. A score used only to plan retention conversations is outside it; one that feeds a promotion shortlist is much closer.</td></tr>
+            <tr><td>Colorado SB 26-189 (from January 1, 2027)</td><td>Covers technology that materially influences decisions about hiring, promotion, pay or dismissal. A flight-risk score that decides who gets a retention raise or who goes on a layoff list is inside it: notice before use, an explanation within 30 days of an adverse outcome, data correction and meaningful human review, three years of records. Our <a href="/blogs/colorado-ai-act-employers">Colorado AI Act guide</a> has the sections.</td></tr>
+            <tr><td>Illinois Human Rights Act (from January 1, 2026)</td><td>No use of AI with a discriminatory effect in promotion, discharge, discipline and other decisions; no zip codes as a proxy for protected class; notice to employees.</td></tr>
+            <tr><td>California automated decision system regulations (from October 1, 2025)</td><td>Discriminatory automated decision systems are unlawful for employers with five or more employees; four years of records; anti-bias testing relevant to a defense.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>
+        The full state-by-state picture is in our guide to
+        <a href="/blogs/ai-hiring-laws-by-state">AI hiring and employment laws by state</a>. The
+        practical rule the review platforms already give is the safe one: use attrition scores at
+        population level, as a prompt for a conversation, never as the basis for a decision about one
+        person. If a score does inform a decision, document the human review and keep the records.
+      </p>
+      <h2 id="use">Using predictions well</h2>
+<p>
+        The value of an attrition model is in the drivers, not the names. "Engineers two years past
+        their last promotion, under a manager who joined this year, leave at three times the
+        company rate" is something a leader can fix with a promotion review and manager support.
+        A list of forty names invites quiet, inconsistent treatment of individuals.
+      </p>
+      <ul>
+        <li><strong>Report segments above a minimum size,</strong> never individual scores to line managers.</li>
+        <li><strong>Pair the model with conversations.</strong> In Gallup's exit research 45% of leavers said no manager or leader had discussed their satisfaction, performance or future in the three months before they left. <a href="/blogs/stay-interview-questions">Stay interviews</a> offered to a whole segment do more than a risk flag.</li>
+        <li><strong>Decide the intervention before you see the scores,</strong> and measure whether it changed exits against a comparable group.</li>
+        <li><strong>Test for disparate impact</strong> in who gets flagged and in who receives interventions, by sex, race and age band, before rollout and periodically after.</li>
+      </ul>
+      <h2 id="evaluate">How to evaluate the feature when buying</h2>
+<p>
+        Predictive attrition is offered by the enterprise platforms in our
+        <a href="/tools/best-workforce-analytics-software">workforce analytics software guide</a>
+        (Visier lists it among its core features) and is lighter or absent in the mid-market tools.
+        Ask every vendor, in writing:
+      </p>
+      <ol class="steps">
+        <li>What outcome is predicted, over what window, and are involuntary exits excluded?</li>
+        <li>What precision and recall does the model achieve on a held-out period of our own data, at the threshold the product uses?</li>
+        <li>Which inputs does it use, can we exclude any, and does it show the drivers for each score?</li>
+        <li>Has it been tested for disparate impact by sex, race and age, and will you share the results?</li>
+        <li>What documentation will you provide for notices and explanations under Colorado's law and similar rules?</li>
+        <li>Who can see individual scores, and can we restrict the product to segment-level views?</li>
+      </ol>
+      <p>
+        If your organization is under a few hundred people, a descriptive turnover analysis by
+        manager, tenure band and job family will usually tell you more than a model; the
+        <a href="/tools/best-workforce-analytics-software">workforce analytics comparison</a> and the
+        <a href="/tools/best-people-analytics-software">people analytics platform shortlist</a> both
+        make that point about when a platform pays.
+      </p>
+
+      <h2 id="key-takeaways">Key takeaways</h2>
+      <ul>
+        <li>Attrition prediction estimates the probability that employees leave within a period, from patterns in past exits.</li>
+        <li>Because leaving is rare in any month, most people on a high-risk list usually stay; ask for precision and recall, not accuracy.</li>
+        <li>Models fail on small groups, on changed job markets, on reasons outside the data, and through proxies for age, disability and race.</li>
+        <li>Anti-discrimination law covers decisions shaped by a score; Colorado's law from January 1, 2027 covers tools that materially influence pay, promotion or dismissal decisions.</li>
+        <li>Use the drivers at segment level to plan interventions; never let a score decide anything about one person.</li>
+      </ul>
+
+      <section class="faq" aria-labelledby="faq">
+        <h2 id="faq">Frequently asked questions</h2>
+        <details>
+          <summary>What is attrition prediction?</summary>
+          <p>A statistical or machine-learning model that estimates how likely employees are to leave within a set period, based on patterns in the records of people who left before, such as tenure, pay position, time since promotion, manager changes and engagement.</p>
+        </details>
+        <details>
+          <summary>How accurate are flight-risk models?</summary>
+          <p>It depends on the data and the threshold, and vendors rarely publish comparable figures. Because only a small share of employees leave in any period, even a good model usually flags more people who stay than people who leave. Ask for precision and recall on a period the model was not trained on.</p>
+        </details>
+        <details>
+          <summary>Is it legal to predict which employees will quit?</summary>
+          <p>Prediction itself is not banned. Using a score in decisions about pay, promotion or dismissal brings in anti-discrimination law and, in some places, AI laws such as Colorado's SB 26-189 from January 1, 2027, Illinois's Human Rights Act amendment and California's automated decision system regulations.</p>
+        </details>
+        <details>
+          <summary>Does NYC Local Law 144 apply to attrition models?</summary>
+          <p>Local Law 144 covers automated tools used for hiring and promotion decisions. A score used only to plan retention conversations is outside it; a score that substantially assists promotion decisions could be inside it. Check with counsel for your use.</p>
+        </details>
+        <details>
+          <summary>What data do attrition models use?</summary>
+          <p>Commonly exits, tenure, pay against the range, promotions, manager changes, performance ratings, engagement results and absence. Inputs that correlate with protected characteristics, such as leave use or location, need particular care.</p>
+        </details>
+        <details>
+          <summary>Should managers see individual flight-risk scores?</summary>
+          <p>Generally no. Scores are probabilities with many false positives, and a manager who sees one may treat the person differently. Report segments above a minimum size and act on the drivers.</p>
+        </details>
+      </section>
+
+      <div class="related">
+        <h2>Related reading</h2>
+        <ul>
+          <li><a href="/tools/best-people-analytics-software">Best People Analytics Software</a></li>
+          <li><a href="/tools/best-workforce-analytics-software">Best Workforce Analytics Software</a></li>
+          <li><a href="/blogs/ai-hiring-laws-by-state">AI Hiring Laws by State</a></li>
+          <li><a href="/blogs/colorado-ai-act-employers">The Colorado AI Act for Employers</a></li>
+          <li><a href="/glossary/aedt">Automated Employment Decision Tool (AEDT)</a></li>
+          <li><a href="/blogs/pulse-surveys">Pulse Surveys</a></li>
+        </ul>
+      </div>
+
+      <a class="back-link" href="/blogs/">&larr; Back to all articles</a>
+    </article>
+  </main>
+
+<!-- BUILD:footer -->
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <a class="logo" href="/"><img src="/images/logo-light.png" alt="WorkIntel Hub" width="320" height="81" /></a>
+          <p class="footer-blurb">
+            Productivity, time tracking, time management, and employee monitoring,
+            covered end to end for the people who manage the work.
+          </p>
+          <p class="footer-social"><a href="https://www.linkedin.com/company/workintelhub/" target="_blank" rel="noopener me">Follow on LinkedIn</a></p>
+        </div>
+        <div>
+          <h2>Topics</h2>
+          <ul>
+            <li><a href="/topics/productivity">Productivity</a></li>
+            <li><a href="/topics/time-tracking">Time Tracking</a></li>
+            <li><a href="/topics/time-management">Time Management</a></li>
+            <li><a href="/topics/employee-monitoring">Employee Monitoring</a></li>
+            <li><a href="/topics/hr">HR</a></li>
+            <li><a href="/topics/for-employees">For employees</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Site</h2>
+          <ul>
+            <li><a href="/blogs/">All articles</a></li>
+            <li><a href="/lists/">Tool reviews</a></li>
+            <li><a href="/glossary/">Glossary</a></li>
+            <li><a href="/topics/">All topics</a></li>
+            <li><a href="/about">About</a></li>
+            <li><a href="/editorial-policy">Editorial policy</a></li>
+            <li><a href="/contact">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Legal</h2>
+          <ul>
+            <li><a href="/privacy-policy">Privacy</a></li>
+            <li><a href="/terms">Terms</a></li>
+            <li><a href="/feed.xml">RSS</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 WorkIntel Hub. All rights reserved.</p>
+        <p><a href="/privacy-policy">Privacy</a> &middot; <a href="/terms">Terms</a> &middot; <a href="/editorial-policy">Editorial standards</a></p>
+      </div>
+    </div>
+  </footer>
+<!-- /BUILD:footer -->
+
+</body>
+</html>

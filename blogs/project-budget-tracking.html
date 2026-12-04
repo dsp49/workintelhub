@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Project Budget Tracking: Hours and Cost Against Budget</title>
+  <meta name="author" content="Pavan">
+  <meta name="description" content="Project budget tracking compares hours and cost logged with the budget and the work done. Budget types, burn rate, forecasting an overrun, and a calculator." />
+  <link rel="canonical" href="https://workintelhub.com/blogs/project-budget-tracking" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="WorkIntel Hub" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:url" content="https://workintelhub.com/blogs/project-budget-tracking" />
+  <meta property="og:title" content="Project Budget Tracking: Hours and Cost Against Budget" />
+  <meta property="og:description" content="Project budget tracking compares hours and cost logged with the budget and the work done. Budget types, burn rate, forecasting an overrun, and a calculator." />
+  <meta property="og:image" content="https://workintelhub.com/images/blog/project-budget-tracking.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="article:published_time" content="2026-12-04T00:00:00+00:00" />
+  <meta property="article:modified_time" content="2026-12-04T00:00:00+00:00" />
+  <meta property="article:section" content="Time Tracking" />
+
+  <!-- Twitter / X -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Project Budget Tracking: Hours and Cost Against Budget" />
+  <meta name="twitter:description" content="Project budget tracking compares hours and cost logged with the budget and the work done. Budget types, burn rate, forecasting an overrun, and a calculator." />
+  <meta name="twitter:image" content="https://workintelhub.com/images/blog/project-budget-tracking.png" />
+
+  <!-- Icons & PWA -->
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <link rel="icon" type="image/png" sizes="96x96" href="/images/icon-96.png" />
+  <link rel="apple-touch-icon" href="/images/apple-touch-icon.png" />
+  <link rel="manifest" href="/site.webmanifest" />
+  <meta name="theme-color" content="#0b46e0" />
+
+  <link rel="alternate" type="application/rss+xml" title="WorkIntel Hub" href="https://workintelhub.com/feed.xml" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-C01G9V5B37"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-C01G9V5B37');
+  </script>
+
+  <!-- Structured data -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://workintelhub.com/#organization",
+      "sameAs": [
+        "https://www.linkedin.com/company/workintelhub/"
+      ],
+      "name": "WorkIntel Hub",
+      "url": "https://workintelhub.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://workintelhub.com/images/logo.png",
+        "width": 512,
+        "height": 512
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://workintelhub.com/authors/pavan#person",
+      "name": "Pavan",
+      "sameAs": [
+        "https://www.linkedin.com/in/telugu-durga-sai/"
+      ],
+      "url": "https://workintelhub.com/authors/pavan",
+      "jobTitle": "Editor, WorkIntel Hub",
+      "worksFor": {
+        "@id": "https://workintelhub.com/#organization"
+      }
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://workintelhub.com/blogs/project-budget-tracking#article",
+      "headline": "Project Budget Tracking: Hours and Cost Against Budget",
+      "description": "Project budget tracking compares hours and cost logged with the budget and the work done. Budget types, burn rate, forecasting an overrun, and a calculator.",
+      "image": "https://workintelhub.com/images/blog/project-budget-tracking.png",
+      "datePublished": "2026-12-04T00:00:00+00:00",
+      "dateModified": "2026-12-04T00:00:00+00:00",
+      "author": {
+        "@id": "https://workintelhub.com/authors/pavan#person"
+      },
+      "publisher": {
+        "@id": "https://workintelhub.com/#organization"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://workintelhub.com/blogs/project-budget-tracking"
+      },
+      "articleSection": "Time Tracking",
+      "inLanguage": "en-US"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://workintelhub.com/blogs/project-budget-tracking#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://workintelhub.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Time Tracking",
+          "item": "https://workintelhub.com/topics/time-tracking"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Project Budget Tracking: Hours and Cost Against Budget"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://workintelhub.com/blogs/project-budget-tracking#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How do you track a project budget?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Set a budget in hours or money on the project, attach billable or cost rates, log all time and expenses against it, and compare spending with percent complete each week. Divide cost so far by percent complete to forecast the final cost."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do you calculate project burn rate?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Divide what has been spent (hours times rate, plus expenses) by the number of weeks elapsed. Divide the remaining budget by the burn rate to see how many weeks of budget are left at the current pace."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do you forecast a project overrun?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Divide cost to date by the share of work complete to get a projected final cost, then subtract the budget. A project that has spent $22,500 and is 45 percent complete projects to $50,000; on a $40,000 budget that is a $10,000 overrun."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the difference between a fee budget and a cost budget?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A fee budget values hours at billable rates and tracks what the client will be charged. A cost budget values them at cost rates and tracks what the work costs you. Fixed-fee projects need a cost budget; time and materials work needs at least a fee budget."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "When should a project budget alert trigger?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "At two points: an early threshold, such as half the budget, that prompts a percent-complete check, and a late one, such as 80 or 90 percent, that prompts a conversation with the client or sponsor."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much contingency should a project budget include?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Our project estimate templates suggest about ten percent for repeat work with firm quotes, fifteen to twenty percent for typical projects, and more for novel work, held as a separate line."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+  <!-- Google AdSense -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2670082311993794"
+     crossorigin="anonymous"></script>
+</head>
+<body>
+
+<!-- BUILD:header -->
+  <header class="site-header">
+    <nav class="nav">
+      <a class="logo" href="/"><img src="/images/logo.png" alt="WorkIntel Hub" width="320" height="81" /></a>
+      <ul class="nav-links">
+        <li><a href="/topics/productivity">Productivity</a></li>
+        <li><a href="/topics/time-tracking">Time Tracking</a></li>
+        <li><a href="/topics/time-management">Time Management</a></li>
+        <li><a href="/topics/employee-monitoring">Monitoring</a></li>
+        <li><a href="/topics/hr">HR</a></li>
+        <li><a href="/lists/">Lists</a></li>
+        <li><a href="/statistics/">Statistics</a></li>
+        <li><a href="/guides/">Guides</a></li>
+        <li><a href="/glossary/">Glossary</a></li>
+      </ul>
+      <div class="nav-actions">
+        <a class="btn btn-sm" href="/#subscribe">Subscribe</a>
+      </div>
+    </nav>
+  </header>
+<!-- /BUILD:header -->
+
+  <main>
+    <article class="article">
+      <a class="back-link" href="/blogs/">&larr; Back to all articles</a>
+      <span class="tag">Time Tracking</span>
+      <h1>Project Budget Tracking: Hours and Cost Against Budget</h1>
+
+      <div class="byline">
+        <span class="avatar">P</span>
+        <span>
+          <a class="who" href="/authors/pavan" rel="author">Pavan</a><br />
+          <span class="when">December 4, 2026 &middot; 9 min read</span>
+        </span>
+      </div>
+
+      <figure class="hero-figure">
+        <img src="/images/blog/project-budget-tracking.png" alt="A budget bar partly filled with logged hours and a dashed line projecting past the budget limit" width="1200" height="630" />
+      </figure>
+
+<p>
+        Project budget tracking compares the hours and money already logged against a project with its
+        budget and, crucially, with how much of the work is done. A project that has used 60 percent of
+        its budget is fine at 70 percent complete and in trouble at 40 percent, and only the second
+        comparison tells you which.
+      </p>
+      <p>
+        In a time tracker the feature is simple: a budget in hours or money on each project, a running
+        total of logged time multiplied by a rate, and an alert when spending passes a threshold. This
+        page explains the kinds of budget, how burn rate and percent complete combine into a forecast,
+        which settings make the alerts useful, what to check when buying, and the mistakes that let
+        overruns surface at month end. The calculator projects the final cost and overrun from four
+        numbers.
+      </p>
+
+      <nav class="toc" aria-label="Table of contents">
+        <h2>In this article</h2>
+        <ol>
+          <li><a href="#short-answer">The short answer</a></li>
+          <li><a href="#budget-types">Hours, fee and cost: three kinds of project budget</a></li>
+          <li><a href="#how-it-works">How budget tracking works in a time tracker</a></li>
+          <li><a href="#forecast">Burn rate, percent complete and the forecast</a></li>
+          <li><a href="#calculator">Burn-rate and overrun calculator</a></li>
+          <li><a href="#alerts">Settings and alerts that arrive in time</a></li>
+          <li><a href="#buying">How to evaluate budget tracking when buying</a></li>
+          <li><a href="#mistakes">Mistakes that let overruns surface late</a></li>
+          <li><a href="#key-takeaways">Key takeaways</a></li>
+          <li><a href="#faq">Frequently asked questions</a></li>
+        </ol>
+      </nav>
+
+      <h2 id="short-answer">The short answer</h2>
+<div class="verdict">
+        <p><strong>Budget used means nothing without percent complete.</strong> Divide cost so far by percent complete to forecast the final cost.</p>
+        <p><strong>Pick the budget type that matches the contract:</strong> hours for retainers, fee at billable rates for time and materials, cost at cost rates for fixed fees.</p>
+        <p><strong>Hold contingency as its own line,</strong> and set alerts early enough to talk to the client before the money is gone.</p>
+      </div>
+      <h2 id="budget-types">Hours, fee and cost: three kinds of project budget</h2>
+<div class="table-scroll">
+        <table>
+          <thead><tr><th>Budget type</th><th>Measured as</th><th>Best for</th><th>What it hides</th></tr></thead>
+          <tbody>
+            <tr><td>Hours budget</td><td>Hours logged against hours estimated</td><td>Retainers, internal projects, teams without rates</td><td>A senior hour and a junior hour count the same</td></tr>
+            <tr><td>Fee budget</td><td>Hours times billable rates against the agreed fee or cap</td><td>Time and materials, capped time and materials</td><td>Whether the work is profitable</td></tr>
+            <tr><td>Cost budget</td><td>Hours times cost rates, plus expenses, against the cost estimate</td><td>Fixed fees, internal cost control, profitability</td><td>Nothing, if cost rates are realistic; but they reveal pay, so restrict access</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>
+        The contract usually chooses for you. On time and materials the client's exposure is the fee, so
+        track the fee. On a fixed fee the client's price does not move and your margin does, so track
+        cost. Many firms track both: the fee against the client's budget and the cost against their own.
+      </p>
+      <p>
+        The budget is only as good as the estimate behind it. Our
+        <a href="/blogs/project-estimate-template">project estimate templates</a> build it bottom-up from
+        work packages with three-point ranges, and size contingency at about ten percent for repeat work
+        with firm quotes and fifteen to twenty percent for typical projects. Hold that contingency as a
+        separate line and draw on it by recorded decision, not by spreading it across tasks where it
+        disappears.
+      </p>
+      <h2 id="how-it-works">How budget tracking works in a time tracker</h2>
+<ol class="steps">
+        <li><strong>Set the budget on the project,</strong> in hours or money, either for the whole project or per task or phase. Task-level budgets show which part of the work is overrunning.</li>
+        <li><strong>Attach rates.</strong> Billable rates for a fee budget, cost rates for a cost budget. Without them, money budgets are guesses.</li>
+        <li><strong>Log time against the project.</strong> Every approved entry draws the budget down. Expenses draw it down too, where the tool supports them.</li>
+        <li><strong>Watch the progress bar and the alerts.</strong> Most tools that track budgets show spent against budget and can warn at a threshold.</li>
+        <li><strong>Compare with progress.</strong> The tool knows what has been spent; only the project lead knows how much is done. Update percent complete weekly.</li>
+      </ol>
+      <p>
+        All of this depends on clean project data: the right project on every entry and no client work
+        logged under internal codes. Our guide to <a href="/blogs/project-time-tracking">project time
+        tracking</a> covers that setup.
+      </p>
+      <h2 id="forecast">Burn rate, percent complete and the forecast</h2>
+<p>
+        Three numbers turn a budget bar into a forecast:
+      </p>
+      <ul>
+        <li><strong>Spent:</strong> hours logged times the rate, plus expenses.</li>
+        <li><strong>Percent complete:</strong> the share of the work done, judged from deliverables or completed tasks, not from hours.</li>
+        <li><strong>Projected final cost:</strong> spent divided by percent complete. It assumes the rest of the project runs at the same efficiency as the part already done.</li>
+      </ul>
+      <p>
+        Worked example. A project has a $40,000 budget at a blended rate of $125 an hour, which is 320
+        hours. The team has logged 180 hours, so $22,500 is spent, 56 percent of the budget. The project
+        lead judges the work 45 percent complete. Projected final cost is $22,500 divided by 0.45, or
+        $50,000: a $10,000 overrun, 25 percent over budget, with 220 more hours of work at the current
+        pace against 140 hours of budget left.
+      </p>
+      <p>
+        Burn rate adds the calendar. If those 180 hours took six weeks, the project burns 30 hours, or
+        $3,750, a week, and the remaining $17,500 runs out in under five weeks. If the plan has eight weeks
+        to go, you know now, not in week eleven.
+      </p>
+      <p>
+        The ratio of percent complete to percent of budget used is a quick health check: 1.0 is on
+        budget, below 1.0 is burning faster than the work is getting done. In the example it is 0.45
+        divided by 0.5625, or 0.8.
+      </p>
+      <h2 id="calculator">Burn-rate and overrun calculator</h2>
+<div class="calc" id="bb">
+        <div class="calc__grid">
+          <div><label for="bb-budget">Project budget ($)</label><input id="bb-budget" type="number" min="0" value="40000" /></div>
+          <div><label for="bb-hours">Hours logged so far</label><input id="bb-hours" type="number" min="0" step="0.5" value="180" /></div>
+          <div><label for="bb-rate">Rate ($ per hour, blended billable or cost)</label><input id="bb-rate" type="number" min="0" value="125" /></div>
+          <div><label for="bb-pct">Work complete (%)</label><input id="bb-pct" type="number" min="1" max="100" value="45" /></div>
+          <div><label for="bb-weeks">Weeks elapsed (optional)</label><input id="bb-weeks" type="number" min="0" step="0.5" value="6" /></div>
+          <div><label for="bb-exp">Expenses to date ($, optional)</label><input id="bb-exp" type="number" min="0" value="0" /></div>
+        </div>
+        <div class="calc__out" id="bb-out"></div>
+        <p class="calc__note">The projection assumes the remaining work runs at the efficiency shown so far. Percent complete should come from deliverables, not hours. Nothing typed here leaves your browser.</p>
+      </div>
+      <script>
+      (function () {
+        function el(id) { return document.getElementById(id); }
+        function num(id, d) { var v = parseFloat(el(id).value); return isNaN(v) ? d : v; }
+        function row(a, b) { return '<div class="calc__row"><span>' + a + '</span><span>' + b + '</span></div>'; }
+        function money(n) { return (n < 0 ? '-$' : '$') + Math.abs(n).toLocaleString('en-US', {minimumFractionDigits: 0, maximumFractionDigits: 0}); }
+        function fmt(n, d) { return n.toLocaleString('en-US', {minimumFractionDigits: d, maximumFractionDigits: d}); }
+        function calc() {
+          var budget = Math.max(0, num('bb-budget', 0)), hours = Math.max(0, num('bb-hours', 0));
+          var rate = Math.max(0, num('bb-rate', 0)), pct = Math.min(100, Math.max(1, num('bb-pct', 1))) / 100;
+          var weeks = Math.max(0, num('bb-weeks', 0)), exp = Math.max(0, num('bb-exp', 0));
+          var spent = hours * rate + exp, used = budget > 0 ? spent / budget : 0;
+          var proj = spent / pct, over = proj - budget;
+          var html = row('Spent so far', money(spent) + (budget > 0 ? ' (' + fmt(used * 100, 1) + '% of budget)' : ''));
+          html += row('Work complete', fmt(pct * 100, 0) + '%');
+          html += row('Efficiency (complete ÷ budget used)', used > 0 ? fmt(pct / used, 2) + (pct / used >= 1 ? ', on or under budget' : ', burning faster than progress') : 'n/a');
+          html += row('Projected final cost', money(proj));
+          html += '<div class="calc__row calc__total"><span>' + (over > 0 ? 'Projected overrun' : 'Projected under budget') + '</span><span>' + money(Math.abs(over)) + (budget > 0 ? ' (' + fmt(Math.abs(over) / budget * 100, 1) + '%)' : '') + '</span></div>';
+          if (rate > 0) html += row('Hours still needed at this pace / hours of budget left', fmt((proj - spent) / rate, 0) + ' h / ' + fmt(Math.max(0, budget - spent) / rate, 0) + ' h');
+          if (weeks > 0) {
+            var burn = spent / weeks;
+            html += row('Burn rate', money(burn) + ' a week (' + fmt(hours / weeks, 1) + ' h)');
+            html += row('Budget runs out in', budget > spent ? fmt((budget - spent) / burn, 1) + ' weeks at this rate' : 'already spent');
+          }
+          el('bb-out').innerHTML = html;
+        }
+        ['bb-budget', 'bb-hours', 'bb-rate', 'bb-pct', 'bb-weeks', 'bb-exp'].forEach(function (id) { el(id).addEventListener('input', calc); el(id).addEventListener('change', calc); });
+        calc();
+      })();
+      </script>
+      <h2 id="alerts">Settings and alerts that arrive in time</h2>
+<ul>
+        <li><strong>Two thresholds, not one.</strong> An early warning (for example at half the budget) prompts a percent-complete check; a late one (for example at 80 or 90 percent) prompts a client conversation. A single alert at 100 percent is a notification that it is too late.</li>
+        <li><strong>Alert the person who can act.</strong> The project lead, and on client work the account owner, not only an administrator.</li>
+        <li><strong>Budget by task or phase on long projects.</strong> A whole-project bar hides the phase that is overrunning behind the one that is under.</li>
+        <li><strong>Count unapproved time.</strong> If the report only shows approved entries, the bar lags by up to a week. Look at both.</li>
+        <li><strong>Restrict cost rates.</strong> Cost budgets are built from what people are paid. Let project leads see the budget figure without seeing individual cost rates where the tool allows it.</li>
+      </ul>
+      <h2 id="buying">How to evaluate budget tracking when buying</h2>
+<p>
+        Budget tracking is often the feature that pushes a team onto a higher plan, so check the tier
+        before the logo. From our October 2026 research, as examples: Clockify puts budgets on Pro, a tier
+        above approvals and invoicing; Toggl Track has project estimates on Starter and labor cost,
+        profitability and fixed-fee projects on Premium at $16 per user on annual billing; Harvest puts
+        billable and cost rates on Teams and profitability on Enterprise; TimeCamp adds budgets on Premium;
+        and Everhour puts estimates and budgets on the task inside Asana, Jira and ClickUp, where the people
+        doing the work can see them.
+      </p>
+      <p>
+        That last point matters more than any chart. Budgets that live in a dashboard nobody opens surface
+        overruns at month end, which is one of the reasons people leave Toggl that our
+        <a href="/tools/toggl-alternatives">Toggl Track alternatives guide</a> lists, with the tools that
+        fix it. If the budget also has to end in an invoice, the
+        <a href="/tools/harvest-alternatives">Harvest alternatives comparison</a> covers which tools carry
+        budgets and billing in one plan. Free plans rarely include budgets: TimeCamp, for example, keeps
+        them for paid tiers, which our <a href="/tools/best-free-time-tracking-software">review of free
+        time tracking plans</a> lists tool by tool.
+      </p>
+      <ol class="steps">
+        <li><strong>Can budgets be set in hours and in money, per project and per task?</strong></li>
+        <li><strong>Are there separate billable and cost rates, and can cost rates be hidden?</strong></li>
+        <li><strong>Do alerts go to the people you choose, at thresholds you choose?</strong></li>
+        <li><strong>Does the report show expenses and unapproved time?</strong></li>
+        <li><strong>Can it handle fixed-fee projects,</strong> where the fee is set and profitability is the measure?</li>
+      </ol>
+      <p>
+        Trial each shortlisted tool on one live project rather than a demo. The
+        <a href="/tools/best-free-time-tracking-software">free plan comparison</a> and the
+        <a href="/tools/harvest-alternatives">time and invoicing tool rankings</a> both give trial lengths.
+        Teams leaving a timer they like for budget reasons should start with the
+        <a href="/tools/toggl-alternatives">alternatives to Toggl sorted by price and invoicing</a>.
+      </p>
+      <h2 id="mistakes">Mistakes that let overruns surface late</h2>
+<ul>
+        <li><strong>Reading budget used as progress.</strong> Sixty percent spent says nothing about whether sixty percent is done.</li>
+        <li><strong>Judging percent complete from hours.</strong> It turns the forecast into a circle: hours spent are always on plan by definition.</li>
+        <li><strong>Spreading contingency into tasks.</strong> It disappears, and the overrun moves to the end where it is a surprise.</li>
+        <li><strong>Client work under internal codes.</strong> The budget looks healthy because the hours went somewhere else; utilization falls instead, a pattern our <a href="/blogs/resource-utilization-rate">resource utilization guide</a> covers.</li>
+        <li><strong>Waiting for the invoice.</strong> On time and materials work, the first time a client sees the overrun should not be the bill. Raise it at the early threshold; our guide on <a href="/blogs/how-to-invoice-tracked-hours">invoicing clients from tracked hours</a> covers the bill itself.</li>
+        <li><strong>No actuals kept.</strong> Closed projects' final hours are the best estimate for the next one. Export them before you archive the project.</li>
+      </ul>
+
+      <h2 id="key-takeaways">Key takeaways</h2>
+      <ul>
+        <li>Project budget tracking compares hours and cost logged with the budget and with percent complete.</li>
+        <li>Use an hours budget for retainers, a fee budget at billable rates for time and materials, and a cost budget at cost rates for fixed fees.</li>
+        <li>Projected final cost is cost so far divided by percent complete; the difference from the budget is the forecast overrun.</li>
+        <li>Burn rate (cost per week) tells you when the remaining budget runs out at the current pace.</li>
+        <li>Hold contingency as a separate line, about 10 percent for repeat work and 15 to 20 percent for typical projects, and set two alert thresholds.</li>
+        <li>Budgets often sit on higher plans: Clockify Pro, Toggl Track Premium for profitability, Harvest Enterprise for profitability, TimeCamp Premium.</li>
+      </ul>
+
+      <section class="faq" aria-labelledby="faq">
+        <h2 id="faq">Frequently asked questions</h2>
+        <details>
+          <summary>How do you track a project budget?</summary>
+          <p>Set a budget in hours or money on the project, attach billable or cost rates, log all time and expenses against it, and compare spending with percent complete each week. Divide cost so far by percent complete to forecast the final cost.</p>
+        </details>
+        <details>
+          <summary>How do you calculate project burn rate?</summary>
+          <p>Divide what has been spent (hours times rate, plus expenses) by the number of weeks elapsed. Divide the remaining budget by the burn rate to see how many weeks of budget are left at the current pace.</p>
+        </details>
+        <details>
+          <summary>How do you forecast a project overrun?</summary>
+          <p>Divide cost to date by the share of work complete to get a projected final cost, then subtract the budget. A project that has spent $22,500 and is 45 percent complete projects to $50,000; on a $40,000 budget that is a $10,000 overrun.</p>
+        </details>
+        <details>
+          <summary>What is the difference between a fee budget and a cost budget?</summary>
+          <p>A fee budget values hours at billable rates and tracks what the client will be charged. A cost budget values them at cost rates and tracks what the work costs you. Fixed-fee projects need a cost budget; time and materials work needs at least a fee budget.</p>
+        </details>
+        <details>
+          <summary>When should a project budget alert trigger?</summary>
+          <p>At two points: an early threshold, such as half the budget, that prompts a percent-complete check, and a late one, such as 80 or 90 percent, that prompts a conversation with the client or sponsor.</p>
+        </details>
+        <details>
+          <summary>How much contingency should a project budget include?</summary>
+          <p>Our project estimate templates suggest about ten percent for repeat work with firm quotes, fifteen to twenty percent for typical projects, and more for novel work, held as a separate line.</p>
+        </details>
+      </section>
+
+      <div class="related">
+        <h2>Related reading</h2>
+        <ul>
+          <li><a href="/tools/toggl-alternatives">Toggl Track Alternatives</a></li>
+          <li><a href="/tools/harvest-alternatives">Harvest Alternatives: Time and Invoicing Tools Compared</a></li>
+          <li><a href="/tools/best-free-time-tracking-software">Best Free Time Tracking Software</a></li>
+          <li><a href="/blogs/project-time-tracking">Project Time Tracking</a></li>
+          <li><a href="/blogs/how-to-invoice-tracked-hours">How to Invoice Clients From Tracked Hours</a></li>
+          <li><a href="/blogs/project-estimate-template">Project Estimate Templates</a></li>
+        </ul>
+      </div>
+
+      <a class="back-link" href="/blogs/">&larr; Back to all articles</a>
+    </article>
+  </main>
+
+<!-- BUILD:footer -->
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <a class="logo" href="/"><img src="/images/logo-light.png" alt="WorkIntel Hub" width="320" height="81" /></a>
+          <p class="footer-blurb">
+            Productivity, time tracking, time management, and employee monitoring,
+            covered end to end for the people who manage the work.
+          </p>
+          <p class="footer-social"><a href="https://www.linkedin.com/company/workintelhub/" target="_blank" rel="noopener me">Follow on LinkedIn</a></p>
+        </div>
+        <div>
+          <h2>Topics</h2>
+          <ul>
+            <li><a href="/topics/productivity">Productivity</a></li>
+            <li><a href="/topics/time-tracking">Time Tracking</a></li>
+            <li><a href="/topics/time-management">Time Management</a></li>
+            <li><a href="/topics/employee-monitoring">Employee Monitoring</a></li>
+            <li><a href="/topics/hr">HR</a></li>
+            <li><a href="/topics/for-employees">For employees</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Site</h2>
+          <ul>
+            <li><a href="/blogs/">All articles</a></li>
+            <li><a href="/lists/">Tool reviews</a></li>
+            <li><a href="/glossary/">Glossary</a></li>
+            <li><a href="/topics/">All topics</a></li>
+            <li><a href="/about">About</a></li>
+            <li><a href="/editorial-policy">Editorial policy</a></li>
+            <li><a href="/contact">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Legal</h2>
+          <ul>
+            <li><a href="/privacy-policy">Privacy</a></li>
+            <li><a href="/terms">Terms</a></li>
+            <li><a href="/feed.xml">RSS</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 WorkIntel Hub. All rights reserved.</p>
+        <p><a href="/privacy-policy">Privacy</a> &middot; <a href="/terms">Terms</a> &middot; <a href="/editorial-policy">Editorial standards</a></p>
+      </div>
+    </div>
+  </footer>
+<!-- /BUILD:footer -->
+
+</body>
+</html>
