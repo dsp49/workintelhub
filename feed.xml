@@ -5,7 +5,7 @@
     <link>https://workintelhub.com/</link>
     <description>Practical guides on employee productivity, time tracking, time management, and employee monitoring.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 04 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://workintelhub.com/feed.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://workintelhub.com/images/logo.png</url>
@@ -13,6 +13,223 @@
       <link>https://workintelhub.com/</link>
     </image>
 
+    <item>
+      <title>AI Prompts for Managers: 30 Prompts That Work in ChatGPT, Claude or Gemini</title>
+      <link>https://workintelhub.com/blogs/ai-prompts-for-managers</link>
+      <guid isPermaLink="true">https://workintelhub.com/blogs/ai-prompts-for-managers</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <description>30 copy-ready AI prompts for managers: one-on-ones, feedback drafts, planning, meeting summaries and status reports. Works in ChatGPT, Claude or Gemini.</description>
+    </item>
+    <item>
+      <title>Can I Use Free ChatGPT for Work?</title>
+      <link>https://workintelhub.com/blogs/can-i-use-free-chatgpt-for-work</link>
+      <guid isPermaLink="true">https://workintelhub.com/blogs/can-i-use-free-chatgpt-for-work</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Yes, OpenAI&#x27;s terms allow it, but your employer&#x27;s policy decides, and free plans handle data differently from business plans. What you can safely paste in.</description>
+    </item>
+    <item>
+      <title>Can I Get Fired for Using ChatGPT at Work?</title>
+      <link>https://workintelhub.com/blogs/can-i-get-fired-for-using-chatgpt-at-work</link>
+      <guid isPermaLink="true">https://workintelhub.com/blogs/can-i-get-fired-for-using-chatgpt-at-work</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Yes, in most US jobs, if it breaks a written policy or leaks confidential data. The use is rarely the problem; what you paste and submit unchecked is.</description>
+    </item>
+    <item>
+      <title>Claude vs Gemini for Work: Plans, Limits and Which Fits (December 2026)</title>
+      <link>https://workintelhub.com/blogs/claude-vs-gemini</link>
+      <guid isPermaLink="true">https://workintelhub.com/blogs/claude-vs-gemini</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Gemini comes inside Google Workspace plans from $7 a user; Claude is a separate $20 to $25 seat. How the two compare on limits, connectors and data controls.</description>
+    </item>
+    <item>
+      <title>Claude vs ChatGPT for Work: Plans, Limits and Which Fits (December 2026)</title>
+      <link>https://workintelhub.com/blogs/claude-vs-chatgpt</link>
+      <guid isPermaLink="true">https://workintelhub.com/blogs/claude-vs-chatgpt</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Claude and ChatGPT team seats cost the same $25 a month. The real differences are context limits, admin controls, connectors and Enterprise pricing.</description>
+    </item>
+    <item>
+      <title>ChatGPT vs Gemini for Work: Plans, Limits and Which Fits (December 2026)</title>
+      <link>https://workintelhub.com/blogs/chatgpt-vs-gemini</link>
+      <guid isPermaLink="true">https://workintelhub.com/blogs/chatgpt-vs-gemini</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <description>ChatGPT connects to Microsoft 365, Google and Slack as a separate seat; Gemini lives inside Google Workspace. Plans, limits and admin controls compared.</description>
+    </item>
+    <item>
+      <title>Should Employees Be Allowed to Use ChatGPT at Work?</title>
+      <link>https://workintelhub.com/blogs/should-employees-be-allowed-to-use-chatgpt-at-work</link>
+      <guid isPermaLink="true">https://workintelhub.com/blogs/should-employees-be-allowed-to-use-chatgpt-at-work</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <description>For most employers, yes, on a business plan with clear data rules. A ban rarely stops use; free accounts leak data. How to choose, with a table.</description>
+    </item>
+    <item>
+      <title>Do ChatGPT, Claude and Gemini Train on Your Data? Settings by Plan</title>
+      <link>https://workintelhub.com/blogs/do-ai-chatbots-train-on-your-data</link>
+      <guid isPermaLink="true">https://workintelhub.com/blogs/do-ai-chatbots-train-on-your-data</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <description>On personal plans, usually yes unless you switch it off. On business plans, no by default. The training, opt-out and retention settings for each plan.</description>
+    </item>
+    <item>
+      <title>Custom GPTs vs Claude Projects vs Gemini Gems: Reusable Assistants Compared</title>
+      <link>https://workintelhub.com/blogs/custom-gpts-vs-claude-projects-vs-gemini-gems</link>
+      <guid isPermaLink="true">https://workintelhub.com/blogs/custom-gpts-vs-claude-projects-vs-gemini-gems</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Custom GPTs retire on December 11, 2026 and Gems move to skills. What each reusable assistant does, file limits, team sharing, plans and admin controls.</description>
+    </item>
+    <item>
+      <title>ChatGPT, Claude and Gemini Pricing for Teams (December 2026)</title>
+      <link>https://workintelhub.com/blogs/ai-assistant-pricing-for-teams</link>
+      <guid isPermaLink="true">https://workintelhub.com/blogs/ai-assistant-pricing-for-teams</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <description>ChatGPT Business and Claude Team start at $20 a seat on annual billing; Gemini comes inside Google Workspace from $7. All business plans, plus a calculator.</description>
+    </item>
+    <item>
+      <title>Can My Employer See My Zoom Private Chats?</title>
+      <link>https://workintelhub.com/blogs/can-my-employer-see-zoom-private-chats</link>
+      <guid isPermaLink="true">https://workintelhub.com/blogs/can-my-employer-see-zoom-private-chats</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Zoom Team Chat DMs: yes, the account owner can read them. Private messages inside a meeting: the host cannot, but saves and archiving can keep them.</description>
+    </item>
+    <item>
+      <title>Can My Employer Read My Work Email?</title>
+      <link>https://workintelhub.com/blogs/can-my-employer-read-my-work-email</link>
+      <guid isPermaLink="true">https://workintelhub.com/blogs/can-my-employer-read-my-work-email</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Yes. Your employer can read, search and keep your work email, even deleted messages. What federal law allows, the notice states, and what to keep out of it.</description>
+    </item>
+    <item>
+      <title>Can My Employer See My WhatsApp on a Work Laptop?</title>
+      <link>https://workintelhub.com/blogs/can-my-employer-see-whatsapp-on-work-laptop</link>
+      <guid isPermaLink="true">https://workintelhub.com/blogs/can-my-employer-see-whatsapp-on-work-laptop</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <description>WhatsApp encryption stops anyone reading messages in transit, not software on the laptop that shows them. What a work laptop can see, and what it cannot.</description>
+    </item>
+    <item>
+      <title>Is Waiting Time Paid at Work?</title>
+      <link>https://workintelhub.com/blogs/is-waiting-time-paid</link>
+      <guid isPermaLink="true">https://workintelhub.com/blogs/is-waiting-time-paid</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Yes if you are engaged to wait, no if you are waiting to be engaged. How 29 CFR 785.15 and 785.16 work, plus on-call time and security screening.</description>
+    </item>
+    <item>
+      <title>Can My Employer See What I Do on a VPN?</title>
+      <link>https://workintelhub.com/blogs/can-my-employer-see-through-vpn</link>
+      <guid isPermaLink="true">https://workintelhub.com/blogs/can-my-employer-see-through-vpn</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <description>On the company VPN, yes: your traffic runs through their gateway. A personal VPN on a work laptop hides little, because the laptop&#x27;s own software sees first.</description>
+    </item>
+    <item>
+      <title>Is Changing Into a Uniform Paid Time?</title>
+      <link>https://workintelhub.com/blogs/is-changing-into-uniform-paid-time</link>
+      <guid isPermaLink="true">https://workintelhub.com/blogs/is-changing-into-uniform-paid-time</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Ordinary uniforms you can put on at home: no. Protective gear the job requires: usually yes, unless a union contract excludes it under 29 U.S.C. 203(o).</description>
+    </item>
+    <item>
+      <title>Is Travel Time Paid? Commute vs Work Travel Explained</title>
+      <link>https://workintelhub.com/blogs/is-travel-time-paid</link>
+      <guid isPermaLink="true">https://workintelhub.com/blogs/is-travel-time-paid</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Your daily commute is not paid. Travel between job sites, a same-day trip to another city and overnight travel in work hours usually are. The federal rules.</description>
+    </item>
+    <item>
+      <title>Do I Get Paid for Training Time?</title>
+      <link>https://workintelhub.com/blogs/is-training-time-paid</link>
+      <guid isPermaLink="true">https://workintelhub.com/blogs/is-training-time-paid</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Usually yes. Training is unpaid only if it is outside your hours, truly voluntary, not job related and involves no work. How the federal four-part test works.</description>
+    </item>
+    <item>
+      <title>How Do I Prove I Worked Unpaid Hours?</title>
+      <link>https://workintelhub.com/blogs/how-to-prove-unpaid-hours</link>
+      <guid isPermaLink="true">https://workintelhub.com/blogs/how-to-prove-unpaid-hours</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <description>With your own notes, emails, badge and system logs, and the employer&#x27;s records. How the Mt. Clemens rule helps when records are missing, deadlines, and a plan.</description>
+    </item>
+    <item>
+      <title>Can I Pay Employees for Scheduled Hours Instead of Actual Hours?</title>
+      <link>https://workintelhub.com/blogs/can-i-pay-scheduled-hours-instead-of-actual</link>
+      <guid isPermaLink="true">https://workintelhub.com/blogs/can-i-pay-scheduled-hours-instead-of-actual</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Yes, if it never pays less than the hours actually worked. How the fixed-schedule record rule, rounding and exceptions-based timekeeping work for employers.</description>
+    </item>
+    <item>
+      <title>Can My Employer Make Me Work Off the Clock?</title>
+      <link>https://workintelhub.com/blogs/can-my-employer-make-me-work-off-the-clock</link>
+      <guid isPermaLink="true">https://workintelhub.com/blogs/can-my-employer-make-me-work-off-the-clock</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <description>No, not if you are non-exempt. Even &#x27;voluntary&#x27; unpaid work must be paid. What counts as off-the-clock work, your retaliation protection, and how to complain.</description>
+    </item>
+    <item>
+      <title>Can My Employer Monitor Me Without Telling Me?</title>
+      <link>https://workintelhub.com/blogs/can-my-employer-monitor-me-without-telling-me</link>
+      <guid isPermaLink="true">https://workintelhub.com/blogs/can-my-employer-monitor-me-without-telling-me</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <description>In most states, yes, on company devices. Four states require notice, and secret audio recording, personal accounts and personal cars cross a legal line.</description>
+    </item>
+    <item>
+      <title>Can My Employer See I&#x27;m Job Hunting?</title>
+      <link>https://workintelhub.com/blogs/can-my-employer-see-im-job-hunting</link>
+      <guid isPermaLink="true">https://workintelhub.com/blogs/can-my-employer-see-im-job-hunting</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <description>On a work laptop, work email or office Wi-Fi, often yes. What LinkedIn&#x27;s Open to Work settings hide, what they don&#x27;t, and whether you can be fired for looking.</description>
+    </item>
+    <item>
+      <title>Can My Employer See My iMessages on a Work Mac?</title>
+      <link>https://workintelhub.com/blogs/can-my-employer-see-imessages-on-work-mac</link>
+      <guid isPermaLink="true">https://workintelhub.com/blogs/can-my-employer-see-imessages-on-work-mac</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Device management cannot read iMessages, but if your Apple Account syncs Messages to a work Mac, your history sits on their computer. What to check and change.</description>
+    </item>
+    <item>
+      <title>Can My Employer Monitor My Home Wi-Fi?</title>
+      <link>https://workintelhub.com/blogs/can-my-employer-monitor-home-wifi</link>
+      <guid isPermaLink="true">https://workintelhub.com/blogs/can-my-employer-monitor-home-wifi</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Usually not the network itself. Your employer sees what the work laptop does on your Wi-Fi, not your router or family devices. Plus the state notice laws.</description>
+    </item>
+    <item>
+      <title>Can I Be Fired for Forgetting to Clock In?</title>
+      <link>https://workintelhub.com/blogs/can-i-be-fired-for-forgetting-to-clock-in</link>
+      <guid isPermaLink="true">https://workintelhub.com/blogs/can-i-be-fired-for-forgetting-to-clock-in</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Yes, in most states repeated missed punches can lead to discipline or firing. But the hours you worked must still be paid. Where the lines are, for both sides.</description>
+    </item>
+    <item>
+      <title>Can You Fire Someone Based on Monitoring Data?</title>
+      <link>https://workintelhub.com/blogs/can-you-fire-someone-based-on-monitoring-data</link>
+      <guid isPermaLink="true">https://workintelhub.com/blogs/can-you-fire-someone-based-on-monitoring-data</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Usually yes, under at-will employment, but activity data alone is weak evidence. The discrimination, NLRA and wage risks, and how to investigate before you act.</description>
+    </item>
+    <item>
+      <title>Can My Employer See My Google Drive or OneDrive Files?</title>
+      <link>https://workintelhub.com/blogs/can-my-employer-see-my-cloud-files</link>
+      <guid isPermaLink="true">https://workintelhub.com/blogs/can-my-employer-see-my-cloud-files</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Work Drive or OneDrive: yes, admins can search, log and take over the files. Personal accounts: no, but a work laptop sees what you sync, open and upload.</description>
+    </item>
+    <item>
+      <title>Can My Employer Change My Timesheet?</title>
+      <link>https://workintelhub.com/blogs/can-my-employer-change-my-timesheet</link>
+      <guid isPermaLink="true">https://workintelhub.com/blogs/can-my-employer-change-my-timesheet</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Yes, to fix a genuine error. No, to cut hours you worked. When a timesheet edit is a lawful correction, when it is wage theft, and what to do about it.</description>
+    </item>
+    <item>
+      <title>Do I Get Paid for Time Booting Up My Computer?</title>
+      <link>https://workintelhub.com/blogs/is-boot-up-time-paid</link>
+      <guid isPermaLink="true">https://workintelhub.com/blogs/is-boot-up-time-paid</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Usually yes, if you are hourly and the computer is how you do the job. What 29 CFR 785 and 790, the de minimis rule and recent appeals cases say.</description>
+    </item>
+    <item>
+      <title>Do I Get Paid for Answering Emails After Hours?</title>
+      <link>https://workintelhub.com/blogs/do-i-get-paid-for-answering-emails-after-hours</link>
+      <guid isPermaLink="true">https://workintelhub.com/blogs/do-i-get-paid-for-answering-emails-after-hours</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Yes if you are hourly and your employer knows or should know you are doing it; exempt staff get no extra pay. What 29 CFR 785.11 to 785.13 require.</description>
+    </item>
     <item>
       <title>Website Blocking at Work: Categories, Schedules and Exceptions</title>
       <link>https://workintelhub.com/blogs/website-blocking-at-work</link>
