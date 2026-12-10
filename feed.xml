@@ -5,7 +5,7 @@
     <link>https://workintelhub.com/</link>
     <description>Practical guides on employee productivity, time tracking, time management, and employee monitoring.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 08 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://workintelhub.com/feed.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://workintelhub.com/images/logo.png</url>
@@ -13,6 +13,13 @@
       <link>https://workintelhub.com/</link>
     </image>
 
+    <item>
+      <title>How to Track Employees Working From Home: A 7-Step Setup</title>
+      <link>https://workintelhub.com/blogs/how-to-track-employees-working-from-home</link>
+      <guid isPermaLink="true">https://workintelhub.com/blogs/how-to-track-employees-working-from-home</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Track employees working from home in 7 steps: hours, attendance and output, the right method for each role, US wage rules, and what never to track.</description>
+    </item>
     <item>
       <title>Can You Be Fired for No Reason? At-Will Employment Explained</title>
       <link>https://workintelhub.com/blogs/can-you-be-fired-for-no-reason</link>
