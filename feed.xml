@@ -5,7 +5,7 @@
     <link>https://workintelhub.com/</link>
     <description>Practical guides on employee productivity, time tracking, time management, and employee monitoring.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 10 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://workintelhub.com/feed.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://workintelhub.com/images/logo.png</url>
@@ -13,6 +13,27 @@
       <link>https://workintelhub.com/</link>
     </image>
 
+    <item>
+      <title>Productivity vs Efficiency: The Difference, With Examples</title>
+      <link>https://workintelhub.com/blogs/productivity-vs-efficiency</link>
+      <guid isPermaLink="true">https://workintelhub.com/blogs/productivity-vs-efficiency</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Productivity is output per input; efficiency is how little you waste doing it. Formulas, worked examples, effectiveness, and how to improve both.</description>
+    </item>
+    <item>
+      <title>Standard Work: Definition, Template and Examples</title>
+      <link>https://workintelhub.com/blogs/standard-work</link>
+      <guid isPermaLink="true">https://workintelhub.com/blogs/standard-work</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <description>What standard work is in lean, its three elements (takt time, sequence, WIP), a free template, and examples for factory, office and healthcare.</description>
+    </item>
+    <item>
+      <title>Can You Be Fired While on FMLA? Retaliation and Your Rights</title>
+      <link>https://workintelhub.com/blogs/can-you-be-fired-while-on-fmla</link>
+      <guid isPermaLink="true">https://workintelhub.com/blogs/can-you-be-fired-while-on-fmla</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Not because of the leave. FMLA bans interference and retaliation, but layoffs and unrelated misconduct can still end a job. Proof, remedies and deadlines.</description>
+    </item>
     <item>
       <title>How to Track Employees Working From Home: A 7-Step Setup</title>
       <link>https://workintelhub.com/blogs/how-to-track-employees-working-from-home</link>
