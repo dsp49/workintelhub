@@ -155,7 +155,7 @@
           "name": "Can my employer watch my screen in real time?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Some tools allow it. Teramind and Kickidler offer live screen viewing, and IT remote-support tools can connect to your session, usually with a visible notification. Most time tracking tools (Hubstaff, Time Doctor, DeskTime, Insightful) capture periodic screenshots rather than a live feed."
+            "text": "Some tools allow it. Teramind and E-Monitor (on its Enterprise plan) offer live screen viewing, and IT remote-support tools can connect to your session, usually with a visible notification. Most time tracking tools (Hubstaff, Time Doctor, DeskTime, Insightful) capture periodic screenshots rather than a live feed."
           }
         },
         {
@@ -295,8 +295,8 @@
       </p>
       <ul>
         <li><strong>Periodic screenshots.</strong> Hubstaff takes up to three screenshots every ten minutes at the employer's chosen frequency, and can blur them or turn them off per user; employees can delete a screenshot if the setting allows, at the cost of the tracked time. Time Doctor captures screenshots on every plan at an interval the administrator sets, with blurring optional. DeskTime takes one random screenshot inside a window of 5, 10, 15 or 30 minutes on its Premium plan and can blur them. Insightful offers screenshots on demand or at intervals.</li>
-        <li><strong>Continuous video.</strong> Teramind records the screen continuously or on policy triggers and offers live viewing; Time Doctor's Premium plan adds video recording; Kickidler records screen video; Veriato and Controlio record and play back. Video is the most intrusive mode and the one least often disclosed clearly.</li>
-        <li><strong>Live view.</strong> Teramind, Kickidler and remote-support tools such as TeamViewer, AnyDesk and the remote-control features of Intune and Jamf allow a manager or technician to see your screen in real time. Support tools usually show a notification or ask permission; monitoring tools usually do not.</li>
+        <li><strong>Continuous video.</strong> Teramind records the screen continuously or on policy triggers and offers live viewing; Time Doctor's Premium plan adds video recording; E-Monitor offers continuous or on-demand recording; Veriato and Controlio record and play back. Video is the most intrusive mode and the one least often disclosed clearly.</li>
+        <li><strong>Live view.</strong> Teramind, E-Monitor and remote-support tools such as TeamViewer, AnyDesk and the remote-control features of Intune and Jamf allow a manager or technician to see your screen in real time. Support tools usually show a notification or ask permission; monitoring tools usually do not.</li>
         <li><strong>Application and website logs without images.</strong> ActivTrak records which applications and websites are active and for how long, classifies them as productive or not, and says it does not log keystrokes; screenshots are an optional, alarm-triggered feature. DeskTime's Pro plan and RescueTime work the same way. This is the most common form of monitoring and the least visible.</li>
         <li><strong>Activity scores.</strong> Hubstaff's activity level is the share of tracked seconds with any keyboard or mouse input; Time Doctor rates applications as productive or unproductive and flags mouse jigglers and irregular keyboard patterns. Neither measures work; both measure input.</li>
         <li><strong>Keystrokes.</strong> Teramind (above its Starter tier), Veriato, InterGuard and SentryPC can log keystrokes; Hubstaff, Time Doctor, ActivTrak, DeskTime and Insightful say they do not. Keystroke logging captures passwords typed into personal accounts, which is the point at which several courts have found liability; see our <a href="/blogs/can-my-employer-use-webcam-or-keylogger">webcam and keylogger</a> guide.</li>
@@ -313,7 +313,7 @@
       <h2 id="tell">How to tell if your screen is monitored</h2>
       <ol>
         <li><strong>Read the policy.</strong> The handbook, the acceptable use policy and the onboarding documents you signed usually say. In New York, Connecticut and Delaware the employer must have told you in writing.</li>
-        <li><strong>Look for the agent.</strong> On Windows, open Task Manager and the Services list, and Settings, then Apps, then Installed apps. On a Mac, open Activity Monitor and System Settings, then General, then Login Items and Extensions. Names to recognize: Hubstaff, Time Doctor (timedoctor2), ActivTrak (its agent runs as svctcom or scthost), Teramind (tmagent or Teramind Agent), DeskTime, Insightful or Workpuls, Veriato, Kickidler, Controlio, InterGuard, SentryPC. Some agents run under generic names; a process with high privileges and no obvious purpose is worth asking IT about.</li>
+        <li><strong>Look for the agent.</strong> On Windows, open Task Manager and the Services list, and Settings, then Apps, then Installed apps. On a Mac, open Activity Monitor and System Settings, then General, then Login Items and Extensions. Names to recognize: Hubstaff, Time Doctor (timedoctor2), ActivTrak (its agent runs as svctcom or scthost), Teramind (tmagent or Teramind Agent), DeskTime, Insightful or Workpuls, Veriato, E-Monitor (tcagent or emonitor-agent), Controlio, InterGuard, SentryPC. Some agents run under generic names; a process with high privileges and no obvious purpose is worth asking IT about.</li>
         <li><strong>Check management profiles.</strong> On Windows, Settings, then Accounts, then Access work or school shows whether the device is enrolled and lets you view the management policies applied. On a Mac, System Settings, then Privacy and Security, then Profiles lists the management profile. On both, Screen Recording permission lists in the privacy settings show which apps can capture the screen; on a Mac, System Settings, then Privacy and Security, then Screen and System Audio Recording is definitive, because macOS will not let an app capture the screen without appearing there.</li>
         <li><strong>Check the browser.</strong> In Chrome or Edge, chrome://management or edge://management states whether the browser is managed and what the administrator can see; chrome://policy lists the policies. A managed browser reports visited URLs if the administrator enables it.</li>
         <li><strong>Watch for the signs of live view.</strong> A mouse that moves on its own, a notification that a session has started, or a technician who knows what is on your screen without being told.</li>
@@ -387,7 +387,7 @@
       <ul>
         <li>On a company-owned computer, yes: monitoring software can take screenshots, record video, stream live and log applications and sites, and US law permits it on company equipment under a disclosed policy.</li>
         <li>On a personal computer with only a work account signed in, the employer sees activity inside the account and a managed browser, not your screen.</li>
-        <li>The tools differ: Hubstaff, Time Doctor and DeskTime take periodic screenshots; Teramind, Kickidler and Time Doctor Premium record video; ActivTrak, DeskTime Pro and RescueTime log applications without images.</li>
+        <li>The tools differ: Hubstaff, Time Doctor and DeskTime take periodic screenshots; Teramind, E-Monitor and Time Doctor Premium record video; ActivTrak, DeskTime Pro and RescueTime log applications without images.</li>
         <li>New York, Connecticut and Delaware require written notice of monitoring; no state gives private employees a right to refuse it; California bans bathroom monitoring and emotion-inferring AI from January 1, 2027.</li>
         <li>macOS Screen Recording permissions, Windows Access work or school settings, Task Manager or Activity Monitor and chrome://management show what is installed and managed.</li>
         <li>Your personal phone on cellular data, personal account contents you do not open on the device, and lawyer communications from a personal account remain private; logging into your personal accounts is a Stored Communications Act violation.</li>
@@ -425,7 +425,7 @@
         </details>
         <details>
           <summary>Can my employer watch my screen in real time?</summary>
-          <p>Some tools allow it. Teramind and Kickidler offer live screen viewing, and IT remote-support tools can connect to your session, usually with a visible notification. Most time tracking tools (Hubstaff, Time Doctor, DeskTime, Insightful) capture periodic screenshots rather than a live feed.</p>
+          <p>Some tools allow it. Teramind and E-Monitor (on its Enterprise plan) offer live screen viewing, and IT remote-support tools can connect to your session, usually with a visible notification. Most time tracking tools (Hubstaff, Time Doctor, DeskTime, Insightful) capture periodic screenshots rather than a live feed.</p>
         </details>
         <details>
           <summary>Is it legal for my employer to take screenshots of my screen?</summary>
