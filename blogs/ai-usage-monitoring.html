@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Usage Monitoring: How Employers Track Employee AI Use, Legally</title>
+  <meta name="author" content="Pavan">
+  <meta name="description" content="How employers monitor AI usage at work: admin consoles, network logs, DLP and sign-in data, what each can see, US notice laws and a 7-step rollout." />
+  <link rel="canonical" href="https://workintelhub.com/blogs/ai-usage-monitoring" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="WorkIntel Hub" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:url" content="https://workintelhub.com/blogs/ai-usage-monitoring" />
+  <meta property="og:title" content="AI Usage Monitoring: How Employers Track Employee AI Use, Legally" />
+  <meta property="og:description" content="How employers monitor AI usage at work: admin consoles, network logs, DLP and sign-in data, what each can see, US notice laws and a 7-step rollout." />
+  <meta property="og:image" content="https://workintelhub.com/images/blog/ai-usage-monitoring.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="article:published_time" content="2026-12-15T00:00:00+00:00" />
+  <meta property="article:modified_time" content="2026-12-15T00:00:00+00:00" />
+  <meta property="article:section" content="Employee Monitoring" />
+
+  <!-- Twitter / X -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="AI Usage Monitoring: How Employers Track Employee AI Use, Legally" />
+  <meta name="twitter:description" content="How employers monitor AI usage at work: admin consoles, network logs, DLP and sign-in data, what each can see, US notice laws and a 7-step rollout." />
+  <meta name="twitter:image" content="https://workintelhub.com/images/blog/ai-usage-monitoring.png" />
+
+  <!-- Icons & PWA -->
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <link rel="icon" type="image/png" sizes="96x96" href="/images/icon-96.png" />
+  <link rel="apple-touch-icon" href="/images/apple-touch-icon.png" />
+  <link rel="manifest" href="/site.webmanifest" />
+  <meta name="theme-color" content="#0b46e0" />
+
+  <link rel="alternate" type="application/rss+xml" title="WorkIntel Hub" href="https://workintelhub.com/feed.xml" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-C01G9V5B37"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-C01G9V5B37');
+  </script>
+
+  <!-- Structured data -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://workintelhub.com/#organization",
+      "sameAs": [
+        "https://www.linkedin.com/company/workintelhub/"
+      ],
+      "name": "WorkIntel Hub",
+      "url": "https://workintelhub.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://workintelhub.com/images/logo.png",
+        "width": 512,
+        "height": 512
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://workintelhub.com/authors/pavan#person",
+      "name": "Pavan",
+      "sameAs": [
+        "https://www.linkedin.com/in/telugu-durga-sai/"
+      ],
+      "url": "https://workintelhub.com/authors/pavan",
+      "jobTitle": "Editor, WorkIntel Hub",
+      "worksFor": {
+        "@id": "https://workintelhub.com/#organization"
+      }
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://workintelhub.com/blogs/ai-usage-monitoring#article",
+      "headline": "AI Usage Monitoring: How Employers Track Employee AI Use, Legally",
+      "description": "How employers monitor AI usage at work: admin consoles, network logs, DLP and sign-in data, what each can see, US notice laws and a 7-step rollout.",
+      "image": "https://workintelhub.com/images/blog/ai-usage-monitoring.png",
+      "datePublished": "2026-12-15T00:00:00+00:00",
+      "dateModified": "2026-12-15T00:00:00+00:00",
+      "author": {
+        "@id": "https://workintelhub.com/authors/pavan#person"
+      },
+      "publisher": {
+        "@id": "https://workintelhub.com/#organization"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://workintelhub.com/blogs/ai-usage-monitoring"
+      },
+      "articleSection": "Employee Monitoring",
+      "inLanguage": "en-US"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://workintelhub.com/blogs/ai-usage-monitoring#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://workintelhub.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Employee Monitoring",
+          "item": "https://workintelhub.com/topics/employee-monitoring"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "AI Usage Monitoring: How Employers Track Employee AI Use, Legally"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://workintelhub.com/blogs/ai-usage-monitoring#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is AI usage monitoring?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "AI usage monitoring is tracking how employees use AI tools at work: which tools, how often, and whether sensitive data is entered into them. Employers use admin consoles on company AI accounts, network and DNS logs, data loss prevention rules, sign-in records and expense data."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can employers monitor employee AI use?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, on company accounts, devices and networks, for business purposes. Connecticut, Delaware and New York require written notice of electronic monitoring, and California employees have rights under the CCPA to know what is collected. Employers cannot see the history of a personal AI account."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can my employer see my ChatGPT prompts?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "On a company business or enterprise account with audit or compliance features, administrators can retrieve prompts and responses. On a personal account, the employer sees only what its own device or network records, such as site visits and DLP alerts, unless a specific prompt collection policy is in place on a managed browser."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do companies detect shadow AI?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Mostly from DNS, firewall and web gateway logs that show connections to AI domains, plus single sign-on records, OAuth app grants and expense reports for personal AI subscriptions. DLP rules then catch sensitive data being pasted into unapproved tools."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Should employers block ChatGPT and other AI tools?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Blanket blocking without an approved alternative usually pushes AI use onto personal phones, where the employer has no visibility. A better approach is to provide an approved tool, block high-risk ones, and use DLP to stop sensitive data leaving."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do you measure AI adoption at work?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Track the share of licensed seats active weekly, teams with little or no use, and the business results the tools should improve, reported at team level. Add a short survey on where AI saves time. Usage counts alone show activity, not value."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+  <!-- Google AdSense -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2670082311993794"
+     crossorigin="anonymous"></script>
+</head>
+<body>
+
+<!-- BUILD:header -->
+  <header class="site-header">
+    <nav class="nav">
+      <a class="logo" href="/"><img src="/images/logo.png" alt="WorkIntel Hub" width="320" height="81" /></a>
+      <ul class="nav-links">
+        <li><a href="/topics/productivity">Productivity</a></li>
+        <li><a href="/topics/time-tracking">Time Tracking</a></li>
+        <li><a href="/topics/time-management">Time Management</a></li>
+        <li><a href="/topics/employee-monitoring">Monitoring</a></li>
+        <li><a href="/topics/hr">HR</a></li>
+        <li><a href="/lists/">Lists</a></li>
+        <li><a href="/statistics/">Statistics</a></li>
+        <li><a href="/guides/">Guides</a></li>
+        <li><a href="/glossary/">Glossary</a></li>
+      </ul>
+      <div class="nav-actions">
+        <a class="btn btn-sm" href="/#subscribe">Subscribe</a>
+      </div>
+    </nav>
+  </header>
+<!-- /BUILD:header -->
+
+  <main>
+    <article class="article">
+      <a class="back-link" href="/blogs/">&larr; Back to all articles</a>
+      <span class="tag">Employee Monitoring</span>
+      <h1>AI Usage Monitoring: How Employers Track Employee AI Use, Legally</h1>
+
+      <div class="byline">
+        <span class="avatar">P</span>
+        <span>
+          <a class="who" href="/authors/pavan" rel="author">Pavan</a><br />
+          <span class="when">December 15, 2026 &middot; 10 min read</span>
+        </span>
+      </div>
+
+      <figure class="hero-figure">
+        <img src="/images/blog/ai-usage-monitoring.png" alt="A dashboard of AI tool usage bars beside a shield" width="1200" height="630" />
+      </figure>
+
+<p>
+        <strong>AI usage monitoring</strong> means tracking how employees use AI tools such as ChatGPT, Claude,
+        Gemini and Copilot at work: which tools they use, how often, and whether sensitive data goes into them. Employers usually
+        combine four sources: the admin console of company AI accounts, network and DNS logs, data loss
+        prevention (DLP) rules on company devices, and sign-in and expense records. The approach that holds up
+        best, legally and with employees, is to monitor approved accounts and sensitive-data movement, report usage by team rather than by
+        person, and tell employees in writing exactly what is collected.
+      </p>
+      <p>
+        This guide covers what each method can and can't see, a seven-step rollout, the US notice laws that
+        apply, and the mistakes that turn AI monitoring into a trust problem.
+      </p>
+
+      <nav class="toc" aria-label="Table of contents">
+        <h2>In this article</h2>
+        <ol>
+          <li><a href="#why">Why employers monitor AI use</a></li>
+          <li><a href="#methods">Five ways to monitor AI usage</a></li>
+          <li><a href="#visibility">What each setup reveals</a></li>
+          <li><a href="#law">AI monitoring and US law</a></li>
+          <li><a href="#rollout">How to set up AI usage monitoring in 7 steps</a></li>
+          <li><a href="#avoid">What not to do</a></li>
+          <li><a href="#adoption">Measuring adoption without surveillance</a></li>
+          <li><a href="#key-takeaways">Key takeaways</a></li>
+          <li><a href="#faq">Frequently asked questions</a></li>
+        </ol>
+      </nav>
+
+      <h2 id="why">Why employers monitor AI use</h2>
+      <p>
+        AI use has spread faster than the rules for it. In Gallup's second-quarter 2026 survey, 52% of US employees used AI at work at least a few times a year,
+        and 15% used it daily. Only 25% said their employer had a clear AI plan. Employers usually monitor
+        for one of four reasons:
+      </p>
+      <div class="table-scroll">
+        <table>
+          <thead><tr><th>Goal</th><th>What you need to know</th><th>Best source</th></tr></thead>
+          <tbody>
+            <tr><td>Find unapproved ("shadow") AI</td><td>Which AI tools are in use, by how many people</td><td>DNS, gateway and sign-in logs</td></tr>
+            <tr><td>Protect confidential data</td><td>Whether customer, employee or source-code data is pasted or uploaded</td><td>DLP rules on devices and browsers</td></tr>
+            <tr><td>Meet legal and retention duties</td><td>What was asked and answered in company accounts</td><td>Audit logs and retention on business AI plans</td></tr>
+            <tr><td>Measure adoption and value</td><td>Active users, frequency, teams lagging behind</td><td>Usage analytics in the admin console, reported by team</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>
+        Start from the goal. Most employers need the first two, and few need to read individual prompts.
+        The numbers are in <a href="/blogs/ai-in-the-workplace-statistics">AI in the workplace statistics</a>.
+      </p>
+
+      <h2 id="methods">Five ways to monitor AI usage</h2>
+
+      <h3>1. Admin consoles on company AI accounts</h3>
+      <p>
+        Business and enterprise plans of the major AI assistants include an admin console with seat management
+        and usage reporting. Higher tiers can add audit logs, retention settings and eDiscovery or compliance
+        exports, which let administrators retrieve prompts and responses. Features differ by vendor and plan, so
+        check each vendor's current documentation; <a href="/blogs/ai-assistant-pricing-for-teams">AI assistant
+        pricing for teams</a> compares the plans.
+      </p>
+
+      <h3>2. Network and DNS logs</h3>
+      <p>
+        Firewalls, secure web gateways and DNS filters record which AI domains company devices and networks
+        connect to. That shows which tools are in use and roughly how much. It shows the domain, not what was
+        typed, unless the traffic is decrypted on the device. This is the main source for
+        <a href="/blogs/shadow-it-detection">shadow IT detection</a>.
+      </p>
+
+      <h3>3. Data loss prevention (DLP)</h3>
+      <p>
+        DLP rules on company laptops and managed browsers can detect when someone pastes or uploads sensitive
+        data, such as Social Security numbers, customer records or source code, into an AI site. They can then warn the
+        user, block the action or log it. This targets the real risk, data leaving the company, without recording
+        everything else. Capturing the full text of prompts usually needs a specific collection policy and a
+        managed browser.
+      </p>
+
+      <h3>4. Single sign-on and OAuth records</h3>
+      <p>
+        If AI tools sign in through company identity, sign-in logs show who uses which tool. Reviews of OAuth
+        grants show AI apps and browser extensions that employees have connected to company email, files or
+        calendars, which are often more risky than the chat itself.
+      </p>
+
+      <h3>5. Expense and procurement data</h3>
+      <p>
+        Personal AI subscriptions charged to company cards or reimbursed as expenses show which teams are buying
+        their own tools, often a sign the approved option doesn't meet their needs.
+      </p>
+
+      <h2 id="visibility">What each setup reveals</h2>
+      <div class="table-scroll">
+        <table>
+          <thead><tr><th>Setup</th><th>What the employer can see</th><th>What it can't</th></tr></thead>
+          <tbody>
+            <tr><td>Company business or enterprise AI account</td><td>Usage, and on plans with audit or compliance features, prompts and responses</td><td>Personal accounts</td></tr>
+            <tr><td>Personal AI account on a company laptop</td><td>AI site visits; DLP alerts on sensitive pastes; prompt text only with a collection policy</td><td>The personal account's history</td></tr>
+            <tr><td>Office network, unmanaged device</td><td>The AI domain visited</td><td>Content, unless traffic is decrypted on the device</td></tr>
+            <tr><td>Personal phone on mobile data</td><td>Nothing, unless the phone is enrolled in device management</td><td>Everything</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>
+        AI vendors don't hand personal account history to employers. The employee's view of the same question is in
+        <a href="/blogs/can-my-employer-see-if-i-use-chatgpt">can my employer see if I use ChatGPT</a>.
+      </p>
+
+      <h2 id="law">AI monitoring and US law</h2>
+      <p>
+        US law generally allows employers to monitor company accounts, devices and networks for business purposes.
+        A few rules shape how:
+      </p>
+      <ul>
+        <li><strong>Written notice.</strong> Connecticut, Delaware and New York require employers to give notice of electronic monitoring. Elsewhere, a clear acceptable use policy that names AI tools serves as notice. See <a href="/blogs/employee-monitoring-laws-by-state">employee monitoring laws by state</a> and the <a href="/blogs/connecticut-electronic-monitoring-law">Connecticut electronic monitoring law</a>.</li>
+        <li><strong>California privacy rights.</strong> The California Consumer Privacy Act covers employee personal information, so California employees have the right to know what is collected and why. See <a href="/blogs/california-ai-workplace-laws">California AI workplace laws</a>.</li>
+        <li><strong>Federal wiretap law.</strong> The Electronic Communications Privacy Act allows monitoring on company systems for business purposes or with consent. Personal accounts on personal devices are a different matter.</li>
+        <li><strong>Labor law.</strong> Monitoring that discourages employees from discussing pay or working conditions can raise issues under the National Labor Relations Act. Don't single out those conversations.</li>
+      </ul>
+      <p>This is general information, not legal advice; check state rules with employment counsel.</p>
+
+      <h2 id="rollout">How to set up AI usage monitoring in 7 steps</h2>
+      <ol>
+        <li><strong>Write the AI use policy first.</strong> List approved tools, data that must never be entered and how use is monitored. Start from the <a href="/blogs/ai-use-policy-template">employee AI use policy template</a>.</li>
+        <li><strong>Give people an approved tool.</strong> Monitoring without an approved option pushes AI use onto personal phones, where you can see nothing.</li>
+        <li><strong>Configure the admin console.</strong> Set retention, turn on the audit logging your legal duties require, and confirm the plan's data training settings; see <a href="/blogs/do-ai-chatbots-train-on-your-data">do AI chatbots train on your data</a>.</li>
+        <li><strong>Add DLP rules for your sensitive data types.</strong> Start in warn mode for a few weeks before blocking, so you learn what normal use looks like.</li>
+        <li><strong>Give written notice.</strong> Tell employees what is collected, who can see it, how long it is kept and what it is used for. The <a href="/blogs/employee-monitoring-policy-template">monitoring policy template</a> and <a href="/blogs/employee-monitoring-consent-form">consent form</a> help.</li>
+        <li><strong>Report by team, not by person.</strong> Share adoption and risk trends at team level. Limit individual review to specific incidents, with a documented reason.</li>
+        <li><strong>Review every quarter.</strong> Approve popular tools that pass review, block risky ones, and update the policy as plans and laws change.</li>
+      </ol>
+
+      <h2 id="avoid">What not to do</h2>
+      <ul>
+        <li><strong>Don't read every prompt by default.</strong> Collecting everything creates a store of sensitive data you must protect and may have to produce in litigation.</li>
+        <li><strong>Don't use AI text detectors for discipline.</strong> They are unreliable, with high false-positive rates for non-native English writers; OpenAI withdrew its own detector in 2023 for low accuracy.</li>
+        <li><strong>Don't rank people by AI usage.</strong> Heavy use isn't the same as productive use, and a leaderboard invites people to game it.</li>
+        <li><strong>Don't ban AI without an alternative.</strong> Blanket bans push use onto personal devices and remove visibility.</li>
+        <li><strong>Don't monitor secretly.</strong> Undisclosed monitoring breaks notice laws in some states and trust everywhere.</li>
+      </ul>
+
+      <h2 id="adoption">Measuring adoption without surveillance</h2>
+      <p>
+        If the goal is to see whether AI is helping, measure at team level: share of licensed seats active weekly,
+        teams with no use (who may need <a href="/blogs/ai-training-for-employees">training</a>), and the
+        business results the tools were bought to improve, such as response time or cycle time. Pair the numbers with a
+        short survey asking where AI saves time and where it gets in the way. Usage counts alone show activity, not value.
+      </p>
+
+      <h2 id="key-takeaways">Key takeaways</h2>
+      <ul>
+        <li>AI usage monitoring combines admin consoles, network logs, DLP, sign-in records and expense data.</li>
+        <li>Most employers need shadow AI discovery and sensitive-data protection, not a copy of every prompt.</li>
+        <li>Company AI accounts on higher plans can expose prompts to administrators; personal accounts can't be seen by the employer.</li>
+        <li>Connecticut, Delaware and New York require written notice of electronic monitoring; California employees have CCPA rights.</li>
+        <li>Write the policy and provide an approved tool before you monitor, and report by team rather than by person.</li>
+        <li>Avoid AI text detectors, usage leaderboards and secret monitoring.</li>
+      </ul>
+
+      <section class="faq" aria-labelledby="faq">
+        <h2 id="faq">Frequently asked questions</h2>
+        <details>
+          <summary>What is AI usage monitoring?</summary>
+          <p>AI usage monitoring is tracking how employees use AI tools at work: which tools, how often, and whether sensitive data is entered into them. Employers use admin consoles on company AI accounts, network and DNS logs, data loss prevention rules, sign-in records and expense data.</p>
+        </details>
+        <details>
+          <summary>Can employers monitor employee AI use?</summary>
+          <p>Yes, on company accounts, devices and networks, for business purposes. Connecticut, Delaware and New York require written notice of electronic monitoring, and California employees have rights under the CCPA to know what is collected. Employers cannot see the history of a personal AI account.</p>
+        </details>
+        <details>
+          <summary>Can my employer see my ChatGPT prompts?</summary>
+          <p>On a company business or enterprise account with audit or compliance features, administrators can retrieve prompts and responses. On a personal account, the employer sees only what its own device or network records, such as site visits and DLP alerts, unless a specific prompt collection policy is in place on a managed browser.</p>
+        </details>
+        <details>
+          <summary>How do companies detect shadow AI?</summary>
+          <p>Mostly from DNS, firewall and web gateway logs that show connections to AI domains, plus single sign-on records, OAuth app grants and expense reports for personal AI subscriptions. DLP rules then catch sensitive data being pasted into unapproved tools.</p>
+        </details>
+        <details>
+          <summary>Should employers block ChatGPT and other AI tools?</summary>
+          <p>Blanket blocking without an approved alternative usually pushes AI use onto personal phones, where the employer has no visibility. A better approach is to provide an approved tool, block high-risk ones, and use DLP to stop sensitive data leaving.</p>
+        </details>
+        <details>
+          <summary>How do you measure AI adoption at work?</summary>
+          <p>Track the share of licensed seats active weekly, teams with little or no use, and the business results the tools should improve, reported at team level. Add a short survey on where AI saves time. Usage counts alone show activity, not value.</p>
+        </details>
+      </section>
+
+      <div class="related">
+        <h2>Related reading</h2>
+        <ul>
+          <li><a href="/blogs/can-my-employer-see-if-i-use-chatgpt">Can My Employer See If I Use ChatGPT?</a></li>
+          <li><a href="/blogs/ai-use-policy-template">Employee AI Use Policy Template</a></li>
+          <li><a href="/blogs/shadow-it-detection">Shadow IT Detection</a></li>
+          <li><a href="/blogs/employee-monitoring-laws-by-state">Employee Monitoring Laws by State</a></li>
+        </ul>
+      </div>
+
+      <a class="back-link" href="/blogs/">&larr; Back to all articles</a>
+    </article>
+  </main>
+
+
+<!-- BUILD:footer -->
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <a class="logo" href="/"><img src="/images/logo-light.png" alt="WorkIntel Hub" width="320" height="81" /></a>
+          <p class="footer-blurb">
+            Productivity, time tracking, time management, and employee monitoring,
+            covered end to end for the people who manage the work.
+          </p>
+          <p class="footer-social"><a href="https://www.linkedin.com/company/workintelhub/" target="_blank" rel="noopener me">Follow on LinkedIn</a></p>
+        </div>
+        <div>
+          <h2>Topics</h2>
+          <ul>
+            <li><a href="/topics/productivity">Productivity</a></li>
+            <li><a href="/topics/time-tracking">Time Tracking</a></li>
+            <li><a href="/topics/time-management">Time Management</a></li>
+            <li><a href="/topics/employee-monitoring">Employee Monitoring</a></li>
+            <li><a href="/topics/hr">HR</a></li>
+            <li><a href="/topics/for-employees">For employees</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Site</h2>
+          <ul>
+            <li><a href="/blogs/">All articles</a></li>
+            <li><a href="/lists/">Tool reviews</a></li>
+            <li><a href="/glossary/">Glossary</a></li>
+            <li><a href="/topics/">All topics</a></li>
+            <li><a href="/about">About</a></li>
+            <li><a href="/editorial-policy">Editorial policy</a></li>
+            <li><a href="/contact">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Legal</h2>
+          <ul>
+            <li><a href="/privacy-policy">Privacy</a></li>
+            <li><a href="/terms">Terms</a></li>
+            <li><a href="/feed.xml">RSS</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 WorkIntel Hub. All rights reserved.</p>
+        <p><a href="/privacy-policy">Privacy</a> &middot; <a href="/terms">Terms</a> &middot; <a href="/editorial-policy">Editorial standards</a></p>
+      </div>
+    </div>
+  </footer>
+<!-- /BUILD:footer -->
+
+</body>
+</html>
