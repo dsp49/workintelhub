@@ -5,7 +5,7 @@
     <link>https://workintelhub.com/</link>
     <description>Practical guides on employee productivity, time tracking, time management, and employee monitoring.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 11 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://workintelhub.com/feed.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://workintelhub.com/images/logo.png</url>
@@ -13,6 +13,27 @@
       <link>https://workintelhub.com/</link>
     </image>
 
+    <item>
+      <title>How to Motivate Employees: 12 Methods That Work</title>
+      <link>https://workintelhub.com/blogs/how-to-motivate-employees</link>
+      <guid isPermaLink="true">https://workintelhub.com/blogs/how-to-motivate-employees</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <description>What really motivates people at work, 12 methods managers can use this week, 5 that backfire, and how to tell if motivation is improving.</description>
+    </item>
+    <item>
+      <title>Signs of a Micromanager: 12 Behaviors and What to Do</title>
+      <link>https://workintelhub.com/blogs/signs-of-a-micromanager</link>
+      <guid isPermaLink="true">https://workintelhub.com/blogs/signs-of-a-micromanager</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <description>12 signs of a micromanager, how it differs from close support, why managers do it, and practical steps for employees and for managers.</description>
+    </item>
+    <item>
+      <title>How to Delegate Tasks: 7 Steps and 5 Levels for Managers</title>
+      <link>https://workintelhub.com/blogs/how-to-delegate-tasks</link>
+      <guid isPermaLink="true">https://workintelhub.com/blogs/how-to-delegate-tasks</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <description>How to delegate tasks: what to hand off and what to keep, a 7-step method, the five levels of delegation, a brief you can copy, and mistakes to avoid.</description>
+    </item>
     <item>
       <title>Productivity vs Efficiency: The Difference, With Examples</title>
       <link>https://workintelhub.com/blogs/productivity-vs-efficiency</link>
