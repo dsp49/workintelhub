@@ -5,7 +5,7 @@
     <link>https://workintelhub.com/</link>
     <description>Practical guides on employee productivity, time tracking, time management, and employee monitoring.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 15 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://workintelhub.com/feed.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://workintelhub.com/images/logo.png</url>
@@ -14,11 +14,18 @@
     </image>
 
     <item>
-      <title>Cost-of-Living Adjustment (COLA): What It Is and How to Calculate It</title>
-      <link>https://workintelhub.com/blogs/cost-of-living-adjustment</link>
-      <guid isPermaLink="true">https://workintelhub.com/blogs/cost-of-living-adjustment</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-      <description>What a cost-of-living adjustment is, the COLA formula with examples, a calculator, how the 3.6% Social Security COLA for 2027 was set, and COLA clauses.</description>
+      <title>Post-Quantum Cryptography (PQC)</title>
+      <link>https://workintelhub.com/glossary/post-quantum-cryptography</link>
+      <guid isPermaLink="true">https://workintelhub.com/glossary/post-quantum-cryptography</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Post-quantum cryptography (PQC) is encryption and digital signature methods designed to stay secure against attacks from both classical and future quantum computers, replacing public-key algorithms such as RSA and elliptic-curve cryptography.</description>
+    </item>
+    <item>
+      <title>Quantum Computing</title>
+      <link>https://workintelhub.com/glossary/quantum-computing</link>
+      <guid isPermaLink="true">https://workintelhub.com/glossary/quantum-computing</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Quantum computing is computing that uses quantum bits (qubits), which can represent 0 and 1 at once and be entangled, to solve certain problems, such as molecular simulation or factoring large numbers, far faster than classical computers.</description>
     </item>
     <item>
       <title>AI Usage Monitoring: How Employers Track Employee AI Use, Legally</title>
