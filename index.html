@@ -39,6 +39,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="/styles.css?v=20261030" />
+  <link rel="stylesheet" href="/home.css?v=20261229" />
 
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-C01G9V5B37"></script>
@@ -94,6 +95,13 @@
 </head>
 <body>
 
+  <div class="hm-topbar">
+    <div class="wrap">
+      <span>Main tool guides: pricing checked <b>October 2026</b> &middot; <a href="/editorial-policy#tools">How we check</a></span>
+      <span class="hm-topbar__links"><a href="/about">About</a><a href="/editorial-policy">Editorial policy</a><a href="/contact">Contact</a></span>
+    </div>
+  </div>
+
   <!-- ================= Header ================= -->
   <!-- BUILD:header -->
   <header class="site-header">
@@ -119,166 +127,343 @@
 
   <main>
 
-    <!-- ================= Hero ================= -->
-    <section class="hero hero--simple">
-      <div class="wrap hero-grid">
-        <div class="hero-main">
-          <h1>Do Better <em>Work</em>.<br />
-            Get Real <em>Intel</em>.<br />
-            Find It All in One <em>Hub</em>.</h1>
-          <p class="lead">
-            Free calculators, templates and plain-language guides on
-            time tracking, employee monitoring, productivity, pay and HR compliance, written for the US workplace and checked against primary sources.
-          </p>
-          <div class="hero-cta">
-            <a class="btn" href="/blogs/hours-calculator">Try the work hours calculator</a>
-            <a class="btn btn-outline" href="/blogs/">Browse all guides</a>
+<!-- ================= Hero ================= -->
+<section class="hm-hero">
+  <div class="wrap hm-hero__grid">
+    <div>
+      <p class="hm-pill">Workforce intelligence for US managers</p>
+      <h1>Measure work <em>fairly</em>.<br />Lead people <em>better</em>.</h1>
+      <p class="lead">Free calculators, templates and plain-language guides on time tracking, employee monitoring, productivity, pay and HR compliance, written for the US workplace and checked against primary sources.</p>
+      <form class="hm-search" role="search" onsubmit="return wihSearch(this)">
+        <label class="visually-hidden" for="hm-q">Search guides</label>
+        <input id="hm-q" name="q" type="search" placeholder="Search guides, templates, reviews" autocomplete="off" />
+        <button class="btn" type="submit">Search</button>
+      </form>
+      <div class="hm-try">
+        <span>Try:</span>
+        <a class="hm-chip" href="/blogs/hours-calculator">Work hours calculator</a>
+        <a class="hm-chip" href="/blogs/employee-monitoring-laws-by-state">Monitoring laws by state</a>
+        <a class="hm-chip" href="/blogs/timesheet-template">Timesheet templates</a>
+        <a class="hm-chip" href="/blogs/minimum-wage-by-state-2026">Minimum wage 2026</a>
+      </div>
+      <ul class="hm-stats" aria-label="What the site holds">
+        <li><b>474</b><span>guides</span></li>
+        <li><b>184</b><span>free downloads</span></li>
+        <li><b>54</b><span>tool reviews and comparisons</span></li>
+      </ul>
+    </div>
+    <div class="hm-visual">
+      <a class="hm-float hm-float--tr" href="/blogs/employee-monitoring-laws-by-state"><b>Monitoring notice laws</b>The four states that have one</a>
+      <div class="hm-calc">
+        <div class="hm-calc__inner">
+          <div class="hm-calc__top"><b>Work hours calculator</b><span class="hm-free">Free</span></div>
+          <div class="hm-calc__row"><b>Mon</b><span>9:00 – 5:30</span><span>30m break</span><b>8h 00m</b></div>
+          <div class="hm-calc__row"><b>Tue</b><span>8:30 – 5:15</span><span>45m break</span><b>8h 00m</b></div>
+          <div class="hm-calc__row"><b>Wed</b><span>9:00 – 6:00</span><span>60m break</span><b>8h 00m</b></div>
+          <div class="hm-calc__total"><span>Example total</span><b>24h 00m</b></div>
+          <a class="btn" href="/blogs/hours-calculator">Open the calculator &rarr;</a>
+        </div>
+      </div>
+      <a class="hm-float hm-float--bl" href="/blogs/ai-use-policy-template"><small>TEMPLATE &middot; EDITOR&rsquo;S PICK</small><b>Employee AI Use Policy (2026)</b>Word &middot; PDF</a>
+    </div>
+  </div>
+  <div class="hm-handy">
+    <div class="wrap">
+      <b>Handy right now</b>
+      <a href="/blogs/ai-use-policy-template">Employee AI use policy template</a>
+      <a href="/blogs/minimum-wage-by-state-2026">Minimum wage by state 2026</a>
+      <a href="/blogs/performance-review-examples">60 performance review phrases</a>
+      <a href="/tools/hubstaff-alternatives">Hubstaff alternatives</a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= Start here ================= -->
+<section id="start" class="hm-sec">
+  <div class="wrap">
+    <div class="hm-head">
+      <div><p class="hm-eyebrow">Start here</p><h2 class="hm-h2">Guides for the decisions managers face</h2></div>
+      <a class="hm-more" href="/blogs/">See all 474 guides &rarr;</a>
+    </div>
+    <div class="hm-start">
+      <a class="hm-card hm-feature" href="/blogs/employee-monitoring-laws-by-state">
+        <img src="/images/blog/employee-monitoring-laws-by-state.png" alt="Employee Monitoring Laws by U.S. State: Notice Rules" width="1200" height="630" fetchpriority="high" />
+        <div class="hm-feature__body">
+          <span class="hm-tagline">Employee Monitoring &middot; 9 min read</span>
+          <b class="hm-title">Employee Monitoring Laws by U.S. State: Notice Rules</b>
+          <p>The four states with an electronic monitoring notice law, what each requires, the penalties, Connecticut&rsquo;s October 2026 change, and what applies everywhere else.</p>
+          <div class="hm-byline"><span class="hm-avatar" aria-hidden="true">P</span><span><b>Pavan</b><br />Reviewed for accuracy by Tarun Kumar Reddy</span></div>
+        </div>
+      </a>
+      <div class="hm-list">
+        <a href="/blogs/hours-calculator"><img src="/images/blog/hours-calculator.png" alt="" width="1200" height="630" loading="lazy" /><span><span class="hm-tagline">Time Tracking &middot; 6 min</span><b>Work Hours Calculator: Shifts, Breaks, Hours and Minutes</b><small>WorkIntel Hub editorial team</small></span></a>
+        <a href="/tools/best-time-tracking-software"><img src="/images/blog/best-time-tracking-software.png" alt="" width="1200" height="630" loading="lazy" /><span><span class="hm-tagline">Tool Reviews &middot; 20 min</span><b>Best Time Tracking Software: 12 Tools Reviewed (2026)</b><small>By Pavan</small></span></a>
+        <a href="/blogs/minimum-wage-by-state-2026"><img src="/images/blog/minimum-wage-by-state-2026.png" alt="" width="1200" height="630" loading="lazy" /><span><span class="hm-tagline">HR &middot; 10 min</span><b>Minimum Wage by State 2026: Every Rate and Next Increase</b><small>WorkIntel Hub editorial team</small></span></a>
+        <a href="/blogs/performance-review-examples"><img src="/images/blog/performance-review-examples.png" alt="" width="1200" height="630" loading="lazy" /><span><span class="hm-tagline">HR &middot; 10 min</span><b>Performance Review Examples: 60 Phrases and a Builder</b><small>WorkIntel Hub editorial team</small></span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= Tool finder ================= -->
+<section class="hm-sec hm-alt">
+  <div class="wrap hm-finder">
+    <div>
+      <p class="hm-eyebrow">Tool finder</p>
+      <h2 class="hm-h2">Not sure which tool fits your team?</h2>
+      <p>Answer three quick questions and we&rsquo;ll point you to the comparison guides worth reading first.</p>
+      <p class="hm-finder__note">Takes under a minute &middot; No sign-up needed</p>
+    </div>
+    <form class="hm-finder__box" id="hm-finder" onsubmit="return false">
+      <fieldset>
+        <legend>What do you need most?</legend>
+        <div class="hm-opts">
+          <label class="hm-opt"><input type="radio" name="need" value="tt" checked /><span>Time tracking</span></label>
+          <label class="hm-opt"><input type="radio" name="need" value="em" /><span>Employee monitoring</span></label>
+          <label class="hm-opt"><input type="radio" name="need" value="ci" /><span>Clock in / out</span></label>
+          <label class="hm-opt"><input type="radio" name="need" value="sc" /><span>Scheduling</span></label>
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend>Who is on the team?</legend>
+        <div class="hm-opts">
+          <label class="hm-opt"><input type="radio" name="team" value="sb" checked /><span>Small business</span></label>
+          <label class="hm-opt"><input type="radio" name="team" value="rm" /><span>Remote</span></label>
+          <label class="hm-opt"><input type="radio" name="team" value="fd" /><span>Field or contractors</span></label>
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend>Where are you now?</legend>
+        <div class="hm-opts">
+          <label class="hm-opt"><input type="radio" name="stage" value="new" checked /><span>Starting fresh</span></label>
+          <label class="hm-opt"><input type="radio" name="stage" value="price" /><span>Watching the price</span></label>
+          <label class="hm-opt"><input type="radio" name="stage" value="switch" /><span>Replacing a tool</span></label>
+        </div>
+      </fieldset>
+      <div class="hm-reads" aria-live="polite">
+        <b>Read these first</b>
+        <a id="hm-read1" href="/tools/best-time-tracking-software">Best Time Tracking Software: 12 Tools Reviewed &rarr;</a>
+        <a id="hm-read2" href="/tools/toggl-vs-clockify">Toggl Track vs Clockify: Price, Features and Free Plans &rarr;</a>
+      </div>
+    </form>
+  </div>
+</section>
+
+<!-- ================= Free tools ================= -->
+<section class="hm-sec hm-dark">
+  <div class="wrap">
+    <div class="hm-head">
+      <div><p class="hm-eyebrow">Free tools and templates</p><h2 class="hm-h2">Do the work, not the paperwork</h2></div>
+      <a class="hm-more" href="/guides/">Browse the how-to guides &rarr;</a>
+    </div>
+    <div class="hm-grid4">
+      <a class="hm-tool" href="/blogs/hours-calculator"><span class="hm-tool__icon" style="background:#0b46e0" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 7h8M8 12h2M14 12h2M8 16h2M14 16h2"/></svg></span><small>CALCULATOR</small><b>Work hours calculator</b><span>Shifts added up and unpaid breaks removed, in hours and minutes or decimal payroll hours.</span></a>
+      <a class="hm-tool" href="/blogs/timesheet-template"><span class="hm-tool__icon" style="background:#0b7a62" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M4 10h16M10 4v16"/></svg></span><small>TEMPLATE</small><b>5 free timesheet templates</b><span>Weekly, biweekly, monthly, project and overtime, in Excel, Word and PDF.</span></a>
+      <a class="hm-tool" href="/blogs/employee-monitoring-policy-template"><span class="hm-tool__icon" style="background:#a36f00" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><path d="M7 3h7l4 4v14H7z"/><path d="M10 12h5M10 16h5"/></svg></span><small>POLICY</small><b>Monitoring policy template</b><span>With the notice wording Connecticut, Delaware, Maine and New York require.</span></a>
+      <a class="hm-tool" href="/blogs/ai-use-policy-template"><span class="hm-tool__icon" style="background:#6a3de0" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><path d="M7 3h7l4 4v14H7z"/><path d="M10 12h5M10 16h5"/></svg></span><small>POLICY</small><b>Employee AI use policy</b><span>Twelve sections written out, in Word and PDF. No email required.</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= Compare tools ================= -->
+<section class="hm-sec">
+  <div class="wrap">
+    <div class="hm-compare">
+      <div>
+        <p class="hm-eyebrow">Compare tools</p>
+        <h2 class="hm-h2">Software reviews with dated pricing</h2>
+        <p>We read each vendor&rsquo;s own documentation and pricing pages, then tell you who each tool suits and what it really costs.</p>
+        <ul class="hm-checks">
+          <li>Pricing in these four guides checked October 2026</li>
+          <li>What each monitoring tool records, and the notice law</li>
+          <li>A chooser in every guide to narrow the list</li>
+        </ul>
+        <a class="btn btn-outline" href="/lists/">All tool reviews &rarr;</a>
+      </div>
+      <div class="hm-rows">
+        <a class="hm-card hm-row" href="/tools/best-time-tracking-software"><span class="hm-row__n">01</span><span class="hm-row__t"><b>Best time tracking software</b><span>Who each suits, what it costs and a chooser</span></span><span class="hm-badge">12 tools</span></a>
+        <a class="hm-card hm-row" href="/tools/best-employee-monitoring-software"><span class="hm-row__n">02</span><span class="hm-row__t"><b>Best employee monitoring software</b><span>What each records, and the legal lines</span></span><span class="hm-badge">12 tools</span></a>
+        <a class="hm-card hm-row" href="/tools/best-clock-in-clock-out-apps"><span class="hm-row__n">03</span><span class="hm-row__t"><b>Best clock in clock out apps</b><span>Punch methods, breaks, payroll and price</span></span><span class="hm-badge">12 apps</span></a>
+        <a class="hm-card hm-row" href="/tools/hubstaff-alternatives"><span class="hm-row__n">04</span><span class="hm-row__t"><b>Hubstaff alternatives</b><span>Matched to the reason you are leaving</span></span><span class="hm-badge">9 tools</span></a>
+      </div>
+    </div>
+    <div class="hm-cats">
+      <b>Browse by category</b>
+      <a class="hm-chip" href="/tools/best-free-time-tracking-software">Free time tracking</a>
+      <a class="hm-chip" href="/tools/best-employee-attendance-tracking-software">Attendance tracking</a>
+      <a class="hm-chip" href="/tools/best-shift-scheduling-software">Shift scheduling</a>
+      <a class="hm-chip" href="/tools/best-pto-tracking-software">PTO tracking</a>
+      <a class="hm-chip" href="/tools/best-hr-software">HR software</a>
+      <a class="hm-chip" href="/tools/best-workforce-management-software">Workforce management</a>
+      <a class="hm-chip" href="/tools/best-people-analytics-software">People analytics</a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= Topics ================= -->
+<section id="topics" class="hm-sec hm-alt">
+  <div class="wrap">
+    <div class="hm-center" style="margin-bottom:1.75rem"><p class="hm-eyebrow">Explore by topic</p><h2 class="hm-h2">Find your way in</h2></div>
+    <div class="hm-grid3">
+      <a class="hm-card hm-topic" href="/topics/productivity"><span class="hm-topic__i" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 19V9M10 19V5M16 19v-7M22 19H2"/></svg></span><span><b>Productivity</b><span>Boost output without burning the team out</span></span></a>
+      <a class="hm-card hm-topic" href="/topics/time-tracking"><span class="hm-topic__i" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/></svg></span><span><b>Time Tracking</b><span>Know where the hours actually go</span></span></a>
+      <a class="hm-card hm-topic" href="/topics/employee-monitoring"><span class="hm-topic__i" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></span><span><b>Employee Monitoring</b><span>Insight that keeps trust and ethics intact</span></span></a>
+      <a class="hm-card hm-topic" href="/topics/hr"><span class="hm-topic__i" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M7 3h7l4 4v14H7z"/><path d="M10 12h5M10 16h5"/></svg></span><span><b>HR</b><span>Templates, policies, letters and the law behind them</span></span></a>
+      <a class="hm-card hm-topic" href="/topics/time-management"><span class="hm-topic__i" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></span><span><b>Time Management</b><span>Plan, prioritize and protect deep focus</span></span></a>
+      <a class="hm-card hm-topic" href="/topics/engagement-and-retention"><span class="hm-topic__i" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-3 3-5 6-5s6 2 6 5M16 5a3 3 0 010 6M21 20c0-2-1-4-3-5"/></svg></span><span><b>Engagement &amp; Retention</b><span>Keep people, without budget authority</span></span></a>
+      <a class="hm-card hm-topic" href="/topics/burnout-and-wellbeing"><span class="hm-topic__i" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 20s-7-4.5-7-10a4 4 0 017-2.6A4 4 0 0119 10c0 5.5-7 10-7 10z"/></svg></span><span><b>Burnout &amp; Wellbeing</b><span>Spot the conditions before people leave</span></span></a>
+      <a class="hm-card hm-topic" href="/lists/"><span class="hm-topic__i" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M9 6h11M9 12h11M9 18h11M4 6h.01M4 12h.01M4 18h.01"/></svg></span><span><b>Tool Reviews</b><span>Listicles and alternatives guides with dated pricing</span></span></a>
+      <a class="hm-card hm-topic hm-topic--hi" href="/topics/for-employees"><span class="hm-topic__i" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6z"/></svg></span><span><b>For Employees</b><span>Your rights on tracking, pay and time off</span></span></a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= Glossary ================= -->
+<section class="hm-sec">
+  <div class="wrap">
+    <div class="hm-head">
+      <div><p class="hm-eyebrow">Know the terms</p><h2 class="hm-h2">Workplace jargon, in plain English</h2><p>What the word means, what the rule actually says, and what people commonly confuse it with.</p></div>
+      <a class="hm-more" href="/glossary/">Open the full glossary &rarr;</a>
+    </div>
+    <div class="hm-grid3">
+      <a class="hm-card hm-term" href="/glossary/exempt-vs-non-exempt"><b>Exempt vs non-exempt</b><span>Whether the FLSA&rsquo;s overtime and minimum wage rules cover you. Non-exempt staff earn at least time and a half past 40 hours a week.</span></a>
+      <a class="hm-card hm-term" href="/glossary/regular-rate-of-pay"><b>Regular rate of pay</b><span>The hourly rate overtime is calculated on, including most bonuses, commissions and premiums.</span></a>
+      <a class="hm-card hm-term" href="/glossary/comp-time"><b>Comp time</b><span>Paid time off given instead of overtime pay. Under the FLSA, only public agencies may offer it.</span></a>
+      <a class="hm-card hm-term" href="/glossary/geofencing"><b>Geofencing</b><span>A virtual boundary around a real place, used for example to allow clock-ins only on site.</span></a>
+      <a class="hm-card hm-term" href="/glossary/shadow-ai"><b>Shadow AI</b><span>Using AI tools for work without the employer&rsquo;s knowledge, approval or governance.</span></a>
+      <a class="hm-card hm-term" href="/glossary/quiet-firing"><b>Quiet firing</b><span>Making a job unpleasant enough that someone resigns, instead of addressing performance directly.</span></a>
+    </div>
+    <div class="hm-moreterms">
+      <b>More terms:</b>
+      <a href="/glossary/algorithmic-management">Algorithmic management</a>
+      <a href="/glossary/billable-hours">Billable hours</a>
+      <a href="/glossary/deep-work">Deep work</a>
+      <a href="/glossary/enps">eNPS</a>
+      <a href="/glossary/pay-compression">Pay compression</a>
+      <a href="/glossary/presenteeism">Presenteeism</a>
+      <a href="/glossary/shift-differential">Shift differential</a>
+      <a href="/glossary/turnover-rate">Turnover rate</a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= Who writes this ================= -->
+<section class="hm-sec hm-alt">
+  <div class="wrap">
+    <div class="hm-head">
+      <div><p class="hm-eyebrow">Who writes this</p><h2 class="hm-h2">Named people, checked sources</h2><p>Every statistic is checked against its primary source before publication, and every statute is linked to the official text. <a href="/about">About WorkIntel Hub &rarr;</a></p></div>
+    </div>
+    <div class="hm-grid2">
+      <div class="hm-person">
+        <div class="hm-person__top"><span class="hm-avatar" aria-hidden="true">P</span><span><b>Pavan</b><span>Editor, WorkIntel Hub</span></span></div>
+        <p>Writes the site&rsquo;s long-form guides and tool reviews, builds the calculators and checklists inside them, and maintains the state-by-state law tables.</p>
+        <div class="hm-tags"><span>Wage and hour rules</span><span>Monitoring law</span><span>HR documentation</span></div>
+        <a href="/authors/pavan">More by Pavan &rarr;</a>
+      </div>
+      <div class="hm-person">
+        <div class="hm-person__top"><img class="hm-avatar" src="/images/authors/tarun.webp" alt="Tarun Kumar Reddy" width="52" height="52" loading="lazy" style="object-fit:cover;padding:0" /><span><b>Tarun Kumar Reddy</b><span>Writer and Accuracy Reviewer</span></span></div>
+        <p>Writes the employee-side guides on workplace monitoring and privacy, and reviews the site&rsquo;s monitoring coverage for accuracy.</p>
+        <div class="hm-tags"><span>Workplace privacy</span><span>Monitoring software</span><span>Sick leave rules</span></div>
+        <a href="/authors/tarun">More by Tarun &rarr;</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= Subscribe ================= -->
+<section id="subscribe" class="hm-sec">
+  <div class="wrap">
+    <div class="hm-brief">
+      <div>
+        <p class="hm-eyebrow">The workforce intelligence brief</p>
+        <h2 class="hm-h2">Measure work without micromanaging it.</h2>
+        <p>One email a week: the best new guides on productivity, tracking, and fair measurement. No spam, unsubscribe anytime.</p>
+        <form method="post" class="subscribe-form" id="subscribe-form" novalidate>
+          <label class="visually-hidden" for="subscribe-name">Name</label>
+          <input type="text" id="subscribe-name" name="name" placeholder="Your name (optional)" autocomplete="name" maxlength="100">
+          <label class="visually-hidden" for="subscribe-email">Email address</label>
+          <input type="email" id="subscribe-email" name="email" placeholder="you@company.com" autocomplete="email" required />
+          <!-- Left empty by humans, filled by bots. Hidden from both sight and screen readers. -->
+          <div class="hp" aria-hidden="true">
+            <label for="subscribe-website">Leave this field empty</label>
+            <input type="text" id="subscribe-website" name="website" tabindex="-1" autocomplete="off" />
           </div>
-          <ul class="hero-stats" aria-label="What the site holds">
-            <li><b>323</b><span>guides</span></li>
-            <li><b>184</b><span>free downloads</span></li>
-            <li><b>53</b><span>tool reviews</span></li>
-          </ul>
-        </div>
-        <aside class="compare" aria-labelledby="compare-title">
-          <p class="compare__eyebrow">Compare tools</p>
-          <h2 id="compare-title" class="compare__title">Pricing checked October 2026</h2>
-          <ol class="compare__list">
-            <li><a href="/tools/best-time-tracking-software"><span class="compare__num">1</span><span><b>Best time tracking software</b><small>12 tools, free plans, a chooser</small></span><span class="compare__arrow">&rarr;</span></a></li>
-            <li><a href="/tools/best-employee-monitoring-software"><span class="compare__num">2</span><span><b>Best employee monitoring software</b><small>12 tools, what each records, the notice law</small></span><span class="compare__arrow">&rarr;</span></a></li>
-            <li><a href="/tools/best-clock-in-clock-out-apps"><span class="compare__num">3</span><span><b>Best clock in clock out apps</b><small>12 apps, GPS, kiosks, payroll links</small></span><span class="compare__arrow">&rarr;</span></a></li>
-            <li><a href="/tools/hubstaff-alternatives"><span class="compare__num">4</span><span><b>Hubstaff alternatives</b><small>9 tools matched to why you are leaving</small></span><span class="compare__arrow">&rarr;</span></a></li>
-          </ol>
-          <a class="compare__more" href="/lists/">All 45 tool reviews and alternatives &rarr;</a>
-        </aside>
-      </div>
-    </section>
-
-    <!-- ================= Start here ================= -->
-    <section id="start" class="section">
-      <div class="wrap">
-        <div class="section-head">
-          <h2 class="section-title">Start here</h2>
-          <a class="section-link" href="/blogs/">See all guides &rarr;</a>
-        </div>
-        <div class="grid-3">
-          <article class="card">
-            <a href="/blogs/hours-calculator" aria-hidden="true" tabindex="-1"><img class="card-media" src="/images/blog/hours-calculator.png" alt="Work Hours Calculator: Shifts, Breaks, Hours and Minutes" width="1200" height="630" loading="eager" decoding="async" /></a>
-            <span class="tag">Time Tracking</span>
-            <h3><a href="/blogs/hours-calculator">Work Hours Calculator: Shifts, Breaks, Hours and Minutes</a></h3>
-            <p>Free work hours calculator: hours between two times with unpaid breaks removed, multiple shifts added, and the answer in hours and minutes and decimal payroll hours.</p>
-            <span class="meta">September 17, 2026 · 6 min read</span>
-          </article>
-          <article class="card">
-            <a href="/blogs/employee-monitoring-laws-by-state" aria-hidden="true" tabindex="-1"><img class="card-media" src="/images/blog/employee-monitoring-laws-by-state.png" alt="Employee Monitoring Laws by U.S. State: Notice Rules" width="1200" height="630" loading="eager" decoding="async" /></a>
-            <span class="tag">Employee Monitoring</span>
-            <h3><a href="/blogs/employee-monitoring-laws-by-state">Employee Monitoring Laws by U.S. State: Notice Rules</a></h3>
-            <p>The four states with an electronic monitoring notice law, what each requires, the penalties, Connecticut's October 2026 change, and what applies everywhere else.</p>
-            <span class="meta">August 21, 2026 · 9 min read</span>
-          </article>
-          <article class="card">
-            <a href="/tools/best-time-tracking-software" aria-hidden="true" tabindex="-1"><img class="card-media" src="/images/blog/best-time-tracking-software.png" alt="Best Time Tracking Software: 12 Tools Reviewed (2026)" width="1200" height="630" loading="eager" decoding="async" /></a>
-            <span class="tag">Tools</span>
-            <h3><a href="/tools/best-time-tracking-software">Best Time Tracking Software: 12 Tools Reviewed (2026)</a></h3>
-            <p>Twelve time tracking tools reviewed by who they suit, how entries get made and what they cost, with pricing checked in October 2026 and a chooser.</p>
-            <span class="meta">October 6, 2026 · 20 min read</span>
-          </article>
-          <article class="card">
-            <a href="/tools/best-employee-monitoring-software" aria-hidden="true" tabindex="-1"><img class="card-media" src="/images/blog/best-employee-monitoring-software.png" alt="Best Employee Monitoring Software: 12 Tools Reviewed (2026)" width="1200" height="630" loading="lazy" decoding="async" /></a>
-            <span class="tag">Tools</span>
-            <h3><a href="/tools/best-employee-monitoring-software">Best Employee Monitoring Software: 12 Tools Reviewed (2026)</a></h3>
-            <p>Twelve employee monitoring tools reviewed by what each captures, who it suits and what it costs, with pricing checked in October 2026, a chooser and the legal lines.</p>
-            <span class="meta">October 6, 2026 · 22 min read</span>
-          </article>
-          <article class="card">
-            <a href="/blogs/timesheet-template" aria-hidden="true" tabindex="-1"><img class="card-media" src="/images/blog/timesheet-template.png" alt="5 Free Timesheet Templates (Excel, Word and PDF)" width="1200" height="630" loading="lazy" decoding="async" /></a>
-            <span class="tag">Time Tracking</span>
-            <h3><a href="/blogs/timesheet-template">5 Free Timesheet Templates (Excel, Word and PDF)</a></h3>
-            <p>Five free timesheet templates in Excel, Word and PDF: weekly, biweekly, monthly, project and overtime, with hours that calculate themselves and the overtime rules.</p>
-            <span class="meta">August 31, 2026 · 10 min read</span>
-          </article>
-          <article class="card">
-            <a href="/blogs/minimum-wage-by-state-2026" aria-hidden="true" tabindex="-1"><img class="card-media" src="/images/blog/minimum-wage-by-state-2026.png" alt="Minimum Wage by State 2026: Every Rate and Next Increase" width="1200" height="630" loading="lazy" decoding="async" /></a>
-            <span class="tag">HR</span>
-            <h3><a href="/blogs/minimum-wage-by-state-2026">Minimum Wage by State 2026: Every Rate and Next Increase</a></h3>
-            <p>The 2026 minimum wage in all 50 states and DC with effective dates, tipped cash wages, scheduled increases and major city rates, plus a weekly and annual pay lookup.</p>
-            <span class="meta">September 25, 2026 · 10 min read</span>
-          </article>
-          <article class="card">
-            <a href="/blogs/employee-monitoring-policy-template" aria-hidden="true" tabindex="-1"><img class="card-media" src="/images/blog/employee-monitoring-policy-template.png" alt="Employee Monitoring Policy Template (Free, US)" width="1200" height="630" loading="lazy" decoding="async" /></a>
-            <span class="tag">Employee Monitoring</span>
-            <h3><a href="/blogs/employee-monitoring-policy-template">Employee Monitoring Policy Template (Free, US)</a></h3>
-            <p>A copy-paste employee monitoring policy template with the notice wording Connecticut, Delaware, Maine and New York require, and notes on what to fill in.</p>
-            <span class="meta">August 28, 2026 · 10 min read</span>
-          </article>
-          <article class="card">
-            <a href="/blogs/performance-review-examples" aria-hidden="true" tabindex="-1"><img class="card-media" src="/images/blog/performance-review-examples.png" alt="Performance Review Examples: 60 Phrases and a Builder" width="1200" height="630" loading="lazy" decoding="async" /></a>
-            <span class="tag">HR</span>
-            <h3><a href="/blogs/performance-review-examples">Performance Review Examples: 60 Phrases and a Builder</a></h3>
-            <p>Sixty performance review phrases across six competencies and five ratings, a builder that assembles a review with evidence lines, and the rules that keep it fair.</p>
-            <span class="meta">September 29, 2026 · 10 min read</span>
-          </article>
-          <article class="card">
-            <a href="/blogs/ai-use-policy-template" aria-hidden="true" tabindex="-1"><img class="card-media" src="/images/blog/ai-use-policy-template.png" alt="Employee AI Use Policy Template (2026): Free Word and PDF" width="1200" height="630" loading="lazy" decoding="async" /></a>
-            <span class="tag">HR</span>
-            <h3><a href="/blogs/ai-use-policy-template">Employee AI Use Policy Template (2026): Free Word and PDF</a></h3>
-            <p>A twelve-section AI use policy for US employers with the wording written out, the laws behind each clause dated, and free Word and PDF files. No email required.</p>
-            <span class="meta">October 19, 2026 · 14 min read</span>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- ================= Topics ================= -->
-    <section id="topics" class="section section-alt">
-      <div class="wrap">
-        <div class="section-head">
-          <h2 class="section-title">Explore by topic</h2>
-        </div>
-        <div class="topic-grid">
-          <a class="topic" href="/topics/productivity"><h3>Productivity</h3><p>Boost output without burning the team out.</p><span class="count">Read the topic &rarr;</span></a>
-          <a class="topic" href="/topics/time-tracking"><h3>Time Tracking</h3><p>Know where the hours actually go.</p><span class="count">Read the topic &rarr;</span></a>
-          <a class="topic" href="/topics/hr"><h3>HR</h3><p>Templates, policies, letters and the law behind them.</p><span class="count">Read the topic &rarr;</span></a>
-          <a class="topic" href="/topics/employee-monitoring"><h3>Employee Monitoring</h3><p>Insight that keeps trust and ethics intact.</p><span class="count">Read the topic &rarr;</span></a>
-          <a class="topic" href="/topics/time-management"><h3>Time Management</h3><p>Plan, prioritize, and protect deep focus.</p><span class="count">Read the topic &rarr;</span></a>
-          <a class="topic" href="/topics/engagement-and-retention"><h3>Engagement &amp; Retention</h3><p>Keep people, without budget authority.</p><span class="count">Read the topic &rarr;</span></a>
-          <a class="topic" href="/topics/burnout-and-wellbeing"><h3>Burnout &amp; Wellbeing</h3><p>Spot the conditions before people leave.</p><span class="count">Read the topic &rarr;</span></a>
-          <a class="topic" href="/lists/"><h3>Tool Reviews</h3><p>Listicles and alternatives guides with dated pricing.</p><span class="count">See the lists &rarr;</span></a>
-        </div>
-      </div>
-    </section>
-
-<section id="subscribe" class="band">
-      <div class="wrap band-grid">
-        <div>
-          <h2>Get the workforce intelligence brief</h2>
-          <p>
-            One email a week: the best new guides on productivity, tracking, and fair
-            measurement. No spam, unsubscribe anytime.
-          </p>
-        </div>
-        <div>
-          <form method="post" class="subscribe-form" id="subscribe-form" novalidate>
-            <label class="visually-hidden" for="subscribe-name">Name</label>
-            <input type="text" id="subscribe-name" name="name" placeholder="Your name (optional)"
-                   autocomplete="name" maxlength="100">
-            <label class="visually-hidden" for="subscribe-email">Email address</label>
-            <input type="email" id="subscribe-email" name="email" placeholder="you@company.com"
-                   autocomplete="email" required />
-            <!-- Left empty by humans, filled by bots. Hidden from both sight and screen readers. -->
-            <div class="hp" aria-hidden="true">
-              <label for="subscribe-website">Leave this field empty</label>
-              <input type="text" id="subscribe-website" name="website" tabindex="-1" autocomplete="off" />
-            </div>
-            <input type="hidden" name="tag" value="homepage">
+          <input type="hidden" name="tag" value="homepage">
           <input type="hidden" name="embed" value="1">
-          <button class="btn btn-invert" type="submit">Subscribe</button>
-          </form>
-          <p class="subscribe-status" role="status" aria-live="polite"></p>
-          <p class="fineprint">Join managers who want to measure work without micromanaging it.</p>
-        </div>
+          <button class="btn" type="submit">Subscribe</button>
+        </form>
+        <p class="subscribe-status" role="status" aria-live="polite"></p>
       </div>
-    </section>
+      <div class="hm-inbox">
+        <b>What lands in your inbox</b>
+        <ul><li>New productivity guides</li><li>Time tracking and monitoring</li><li>Fair ways to measure work</li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= Recently published ================= -->
+<section class="hm-sec" style="padding-top:0">
+  <div class="wrap">
+    <div class="hm-head">
+      <div><p class="hm-eyebrow">Recently published</p><h2 class="hm-h2">Newer guides worth a read</h2></div>
+      <a class="hm-more" href="/blogs/">All articles &rarr;</a>
+    </div>
+    <div class="hm-grid3">
+      <a class="hm-card hm-recent" href="/tools/best-time-tracking-software-for-multiple-contractors"><span class="hm-recent__top"><span>01</span><span class="hm-kind">Review</span></span><b>9 Best Time Tracking Software for Multiple Contractors</b><span>Compared on identity checks, GPS geofencing, offline clock-in and job costing.</span><small>Pavan &middot; December 21, 2026</small></a>
+      <a class="hm-card hm-recent" href="/blogs/work-life-balance"><span class="hm-recent__top"><span>02</span><span class="hm-kind">Guide</span></span><b>Work-Life Balance: 2026 Data and 20 Ways to Improve It</b><span>What the latest US surveys show, and the policies that actually move it.</span><small>Pavan &middot; December 21, 2026</small></a>
+      <a class="hm-card hm-recent" href="/blogs/ai-usage-monitoring"><span class="hm-recent__top"><span>03</span><span class="hm-kind">Guide</span></span><b>AI Usage Monitoring: How Employers Track Employee AI Use, Legally</b><span>What each method can see, the US notice laws and a 7-step rollout.</span><small>Pavan &middot; December 15, 2026</small></a>
+      <a class="hm-card hm-recent" href="/blogs/overtime-statistics"><span class="hm-recent__top"><span>04</span><span class="hm-kind">Statistics</span></span><b>Overtime Statistics 2026: Hours, Pay, Violations and Health</b><span>How many Americans work overtime, back wages, and what long hours do to health.</span><small>Pavan &middot; November 13, 2026</small></a>
+      <a class="hm-card hm-recent" href="/blogs/recording-conversations-at-work-laws-by-state"><span class="hm-recent__top"><span>05</span><span class="hm-kind">State law</span></span><b>Recording Conversations at Work: Consent Laws by State</b><span>One-party and all-party consent rules in every state, and the penalties.</span><small>Pavan &middot; November 12, 2026</small></a>
+      <a class="hm-card hm-recent" href="/tools/best-pto-tracking-software"><span class="hm-recent__top"><span>06</span><span class="hm-kind">Review</span></span><b>Best PTO Tracking Software: 12 Tools Compared</b><span>Accrual rules, carryover, approvals, payroll sync and November 2026 pricing.</span><small>Pavan &middot; November 9, 2026</small></a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= For employees ================= -->
+<section class="hm-sec" style="padding-top:0">
+  <div class="wrap">
+    <div class="hm-rights">
+      <div>
+        <p class="hm-eyebrow">For employees</p>
+        <h2 class="hm-h2">Being tracked at work? Know your rights.</h2>
+        <p>Plain answers on monitoring, pay and time off, for the people on the other side of the dashboard.</p>
+        <a class="btn" href="/topics/for-employees">Visit the employee hub &rarr;</a>
+      </div>
+      <ul>
+        <li><a href="/blogs/can-my-employer-see-my-screen">Can my employer see my screen?</a></li>
+        <li><a href="/blogs/can-my-employer-monitor-me-after-hours">Can my employer monitor me after hours?</a></li>
+        <li><a href="/blogs/mandatory-overtime-laws-by-state">Can I be forced to work overtime?</a></li>
+        <li><a href="/blogs/can-my-employer-track-my-laptop-location">Can my employer track my laptop location?</a></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ================= How we work ================= -->
+<section class="hm-sec" style="padding-top:0">
+  <div class="wrap hm-grid3">
+    <div class="hm-trust"><h3>How we check tools</h3><p>We check features and pricing against the vendor&rsquo;s own current documentation, and we date the check.</p><a href="/editorial-policy#tools">Our method &rarr;</a></div>
+    <div class="hm-trust"><h3>Sources you can open</h3><p>Every statistic links to its primary source, and every statute links to the official text.</p><a href="/editorial-policy#sourcing">Editorial policy &rarr;</a></div>
+    <div class="hm-trust"><h3>Corrections in the open</h3><p>Substantive corrections carry a dated note on the page saying what changed and why.</p><a href="/contact">Report an error &rarr;</a></div>
+  </div>
+</section>
+
+<!-- ================= Stay connected ================= -->
+<section class="hm-sec" style="padding-top:0">
+  <div class="wrap">
+    <div class="hm-stay">
+      <p class="hm-eyebrow">Stay connected</p>
+      <h2 class="hm-h2">Stay ahead of the next rule change</h2>
+      <p>Wage rates, notice laws and tool prices keep changing. Get the guides that explain what changed and what to do about it.</p>
+      <div class="hm-stay__cta">
+        <a class="btn" href="#subscribe">Get the weekly brief</a>
+        <a class="btn btn-outline" href="/blogs/">Browse all guides</a>
+        <a class="hm-more" href="https://www.linkedin.com/company/workintelhub/" target="_blank" rel="noopener">Follow on LinkedIn &rarr;</a>
+      </div>
+    </div>
+  </div>
+</section>
 
   </main>
 
@@ -395,5 +580,33 @@
     });
   })();
 </script>
+  <script>
+  (function () {
+    var f = document.getElementById("hm-finder");
+    if (!f) return;
+    var T = {
+      tt: ["/tools/best-time-tracking-software", "Best Time Tracking Software: 12 Tools Reviewed"],
+      em: ["/tools/best-employee-monitoring-software", "Best Employee Monitoring Software: 12 Tools Reviewed"],
+      ci: ["/tools/best-clock-in-clock-out-apps", "Best Clock In Clock Out Apps: 12 Apps Compared"],
+      sc: ["/tools/best-shift-scheduling-software", "Best Shift Scheduling Software"]
+    };
+    var SECOND = {
+      tt: { sb: ["/tools/toggl-vs-clockify", "Toggl Track vs Clockify: Price, Features and Free Plans"], rm: ["/tools/toggl-vs-clockify", "Toggl Track vs Clockify: Price, Features and Free Plans"] },
+      em: { sb: ["/blogs/employee-monitoring-laws-by-state", "Employee Monitoring Laws by U.S. State"], rm: ["/blogs/employee-monitoring-laws-by-state", "Employee Monitoring Laws by U.S. State"] },
+      ci: { sb: ["/blogs/buddy-punching", "Buddy Punching: What It Is and How to Stop It"], rm: ["/blogs/buddy-punching", "Buddy Punching: What It Is and How to Stop It"] },
+      sc: { sb: ["/tools/best-employee-attendance-tracking-software", "Best Employee Attendance Tracking Software"], rm: ["/tools/best-employee-attendance-tracking-software", "Best Employee Attendance Tracking Software"] }
+    };
+    var FIELD = ["/tools/best-time-tracking-software-for-multiple-contractors", "9 Best Time Tracking Software for Multiple Contractors"];
+    var CHEAP = ["/tools/best-free-time-tracking-software", "Best Free Time Tracking Software"];
+    var SWITCH = ["/tools/hubstaff-alternatives", "Hubstaff Alternatives: 9 Tools Matched to Why You Are Leaving"];
+    function set(id, v) { var a = document.getElementById(id); a.href = v[0]; a.textContent = v[1] + " \u2192"; }
+    function update() {
+      var need = f.need.value, team = f.team.value, stage = f.stage.value;
+      var second = team === "fd" ? FIELD : stage === "price" ? CHEAP : stage === "switch" ? SWITCH : SECOND[need][team];
+      set("hm-read1", T[need]); set("hm-read2", second);
+    }
+    f.addEventListener("change", update);
+  })();
+  </script>
 </body>
 </html>
