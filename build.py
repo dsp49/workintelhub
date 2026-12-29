@@ -232,6 +232,67 @@ def report_avatars():
         ", ".join("%s falls back to initial" % s for s in missing)))
 
 
+# --- home page auto blocks: counts and recently published ------------------
+import html as _html
+from email.utils import parsedate_to_datetime as _pdt
+
+def _count_guides():
+    return len([f for f in os.listdir(os.path.join(ROOT, "blogs")) if f.endswith(".html") and f != "index.html"])
+
+def _count_downloads():
+    return sum(len(fs) for _, _, fs in os.walk(os.path.join(ROOT, "downloads")))
+
+def _count_reviews():
+    m = re.search(r"All (\d+) lists", read(os.path.join(ROOT, "lists", "index.html")))
+    return int(m.group(1)) if m else None
+
+def _kind(path):
+    if path.startswith("tools/"):
+        return "Review"
+    if path.startswith("glossary/"):
+        return "Glossary"
+    if "statistics" in path:
+        return "Statistics"
+    if "by-state" in path:
+        return "State law"
+    if "template" in path:
+        return "Template"
+    return "Guide"
+
+def _author(path):
+    f = os.path.join(ROOT, path + ".html")
+    if os.path.isfile(f):
+        m = re.search(r'<meta name="author" content="([^"]+)"', read(f))
+        if m:
+            return m.group(1)
+    return "WorkIntel Hub"
+
+def _recent_cards(n=6):
+    feed = read(os.path.join(ROOT, "feed.xml"))
+    out = []
+    for i, it in enumerate(re.findall(r"<item>(.*?)</item>", feed, re.S)[:n], 1):
+        g = lambda tag: _html.unescape(re.search(r"<%s>(.*?)</%s>" % (tag, tag), it, re.S).group(1).strip())
+        link, title, desc = g("link"), g("title"), g("description")
+        path = link.replace("https://workintelhub.com/", "").strip("/")
+        title = re.sub(r"\s*\(20\d\d\)$", "", title)
+        d = _pdt(g("pubDate"))
+        date = "%s %d, %d" % (d.strftime("%B"), d.day, d.year)
+        e = _html.escape
+        out.append('      <a class="hm-card hm-recent" href="/%s"><span class="hm-recent__top"><span>%02d</span>'
+                   '<span class="hm-kind">%s</span></span><b>%s</b><span>%s</span><small>%s &middot; %s</small></a>'
+                   % (path, i, _kind(path), e(title), e(desc), e(_author(path)), date))
+    return "\n".join(out)
+
+def home_auto(html):
+    vals = {"guides": _count_guides(), "downloads": _count_downloads(), "reviews": _count_reviews()}
+    for k, v in vals.items():
+        if v is not None:
+            html = re.sub(r"(<!-- AUTO:%s -->).*?(<!-- /AUTO:%s -->)" % (k, k), r"\g<1>%s\g<2>" % v, html, flags=re.S)
+    html = re.sub(r"(<!-- AUTO:recent -->).*?(<!-- /AUTO:recent -->)",
+                  lambda m: m.group(1) + "\n" + _recent_cards() + "\n" + m.group(2), html, flags=re.S)
+    return html
+
+
 def main():
     check = "--check" in sys.argv
     header = read(os.path.join(ROOT, "partials", "header.html"))
@@ -247,6 +308,8 @@ def main():
                                r'<footer class="site-footer">.*?</footer>')
         html = sync_avatars(html)
         rel = os.path.relpath(path, ROOT).replace("\\", "/")
+        if rel == "index.html":
+            html = home_auto(html)
         if "MISSING" in (h_state, f_state):
             missing.append("%s (header=%s footer=%s)" % (rel, h_state, f_state))
         if html != original:
